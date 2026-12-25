@@ -1,0 +1,989 @@
+[
+  {
+    "name": "Lec 2 - Architechture and HTML.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/Week 2 - Architechture and HTML/Lec 2 - Architechture and HTML.pdf",
+    "id": "1dswWjrAOOyYcvwFtv8DA_TBWmItrdVYn",
+    "previewUrl": "https://drive.google.com/file/d/1dswWjrAOOyYcvwFtv8DA_TBWmItrdVYn/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1dswWjrAOOyYcvwFtv8DA_TBWmItrdVYn"
+  },
+  {
+    "name": "Lec 6 - JavaScript-2 & AJAX.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/Week 6 - JavaScript-2 & AJAX/Lec 6 - JavaScript-2 & AJAX.pdf",
+    "id": "1oem8G_L9aesrXMfkH4ht9QKgFsuzEq6X",
+    "previewUrl": "https://drive.google.com/file/d/1oem8G_L9aesrXMfkH4ht9QKgFsuzEq6X/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1oem8G_L9aesrXMfkH4ht9QKgFsuzEq6X"
+  },
+  {
+    "name": "Lec 0 - Course Overview.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/Week 1 - Internet Protocols/Lec 0 - Course Overview.pdf",
+    "id": "1vEz1mZCeuQK3Jr-9QZJudcJVFPsaQD6t",
+    "previewUrl": "https://drive.google.com/file/d/1vEz1mZCeuQK3Jr-9QZJudcJVFPsaQD6t/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1vEz1mZCeuQK3Jr-9QZJudcJVFPsaQD6t"
+  },
+  {
+    "name": "Lec 1 - Internet Protocols.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/Week 1 - Internet Protocols/Lec 1 - Internet Protocols.pdf",
+    "id": "1UicOxhdHBJDBwU0QE6waJEB185Lijoq_",
+    "previewUrl": "https://drive.google.com/file/d/1UicOxhdHBJDBwU0QE6waJEB185Lijoq_/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1UicOxhdHBJDBwU0QE6waJEB185Lijoq_"
+  },
+  {
+    "name": "Lec 0 - Course Overview.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/All Weeks Slides/Lec 0 - Course Overview.pdf",
+    "id": "10RkF_TjRhwa2a2UkvN7y25GA5COPx3IU",
+    "previewUrl": "https://drive.google.com/file/d/10RkF_TjRhwa2a2UkvN7y25GA5COPx3IU/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=10RkF_TjRhwa2a2UkvN7y25GA5COPx3IU"
+  },
+  {
+    "name": "Lec 1 - Internet Protocols.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/All Weeks Slides/Lec 1 - Internet Protocols.pdf",
+    "id": "19D0pz9AMrj0UjQ8ks8wG4ABeeDTJ4XeO",
+    "previewUrl": "https://drive.google.com/file/d/19D0pz9AMrj0UjQ8ks8wG4ABeeDTJ4XeO/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=19D0pz9AMrj0UjQ8ks8wG4ABeeDTJ4XeO"
+  },
+  {
+    "name": "Lec 5 - Javascript-1.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/All Weeks Slides/Lec 5 - Javascript-1.pdf",
+    "id": "1HCKcJbLpczb05aQtUGTURFS_lVWAv5Rx",
+    "previewUrl": "https://drive.google.com/file/d/1HCKcJbLpczb05aQtUGTURFS_lVWAv5Rx/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1HCKcJbLpczb05aQtUGTURFS_lVWAv5Rx"
+  },
+  {
+    "name": "Lec 2 - Architechture and HTML.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/All Weeks Slides/Lec 2 - Architechture and HTML.pdf",
+    "id": "1HfXLUWwpki7t0_gvLDUWMboUoVJrwXmx",
+    "previewUrl": "https://drive.google.com/file/d/1HfXLUWwpki7t0_gvLDUWMboUoVJrwXmx/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1HfXLUWwpki7t0_gvLDUWMboUoVJrwXmx"
+  },
+  {
+    "name": "Lec 6 - JavaScript-2 & AJAX.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/All Weeks Slides/Lec 6 - JavaScript-2 & AJAX.pdf",
+    "id": "1K4jjcC-UU4tiPBMXroR8NFXlPsW_yR7P",
+    "previewUrl": "https://drive.google.com/file/d/1K4jjcC-UU4tiPBMXroR8NFXlPsW_yR7P/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1K4jjcC-UU4tiPBMXroR8NFXlPsW_yR7P"
+  },
+  {
+    "name": "Lec 4 - CSS.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/All Weeks Slides/Lec 4 - CSS.pdf",
+    "id": "1XlvuHKlTWbE0xA62Vxp7QHc4coBqB7yF",
+    "previewUrl": "https://drive.google.com/file/d/1XlvuHKlTWbE0xA62Vxp7QHc4coBqB7yF/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1XlvuHKlTWbE0xA62Vxp7QHc4coBqB7yF"
+  },
+  {
+    "name": "Lec 3 - HTML Document Object Model.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/All Weeks Slides/Lec 3 - HTML Document Object Model.pdf",
+    "id": "1qVF2BH1xqxTG1ZrRYzKDuUvSwGhUy8pG",
+    "previewUrl": "https://drive.google.com/file/d/1qVF2BH1xqxTG1ZrRYzKDuUvSwGhUy8pG/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1qVF2BH1xqxTG1ZrRYzKDuUvSwGhUy8pG"
+  },
+  {
+    "name": "Lec 3 - HTML Document Object Model.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/Week 3 - HTML Document Object Model/Lec 3 - HTML Document Object Model.pdf",
+    "id": "1P6DEpnm59bfWX07UNIEuxBYHvY5-A4zP",
+    "previewUrl": "https://drive.google.com/file/d/1P6DEpnm59bfWX07UNIEuxBYHvY5-A4zP/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1P6DEpnm59bfWX07UNIEuxBYHvY5-A4zP"
+  },
+  {
+    "name": "Lec 4 - CSS.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/Week 4 - CSS/Lec 4 - CSS.pdf",
+    "id": "1ckMERw81JKci4uGNhwdu_Km8D0fxjbBP",
+    "previewUrl": "https://drive.google.com/file/d/1ckMERw81JKci4uGNhwdu_Km8D0fxjbBP/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1ckMERw81JKci4uGNhwdu_Km8D0fxjbBP"
+  },
+  {
+    "name": "Lec 5 - Javascript-1.pdf",
+    "path": "pdfs/web lectures00/1. Front-End/Week 5 - Javascript-1/Lec 5 - Javascript-1.pdf",
+    "id": "1z8QVc1WPiSMIl7QX927x_GfYJFzAp2Ct",
+    "previewUrl": "https://drive.google.com/file/d/1z8QVc1WPiSMIl7QX927x_GfYJFzAp2Ct/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1z8QVc1WPiSMIl7QX927x_GfYJFzAp2Ct"
+  },
+  {
+    "name": "Lec 3 - OOP & File Handling.pdf",
+    "path": "pdfs/web lectures00/2. Back-End/Lec 3 - OOP & File Handling.pdf",
+    "id": "1AfqQt7ettT1SUDpw-VBGRNDmegL1aq11",
+    "previewUrl": "https://drive.google.com/file/d/1AfqQt7ettT1SUDpw-VBGRNDmegL1aq11/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1AfqQt7ettT1SUDpw-VBGRNDmegL1aq11"
+  },
+  {
+    "name": "Lec 8 - Django Models, Database, Migrations & Admin.pdf",
+    "path": "pdfs/web lectures00/2. Back-End/Lec 8 - Django Models, Database, Migrations & Admin.pdf",
+    "id": "1qPCDkPbhWsZxqeEB2_595aRy57qeIU6T",
+    "previewUrl": "https://drive.google.com/file/d/1qPCDkPbhWsZxqeEB2_595aRy57qeIU6T/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1qPCDkPbhWsZxqeEB2_595aRy57qeIU6T"
+  },
+  {
+    "name": "Lec 7 - Django Templates & Dynamic Pages.pdf",
+    "path": "pdfs/web lectures00/2. Back-End/Lec 7 - Django Templates & Dynamic Pages.pdf",
+    "id": "1c1I1icY-kWFl-dCNZ-RdR71EzHwAK6tU",
+    "previewUrl": "https://drive.google.com/file/d/1c1I1icY-kWFl-dCNZ-RdR71EzHwAK6tU/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1c1I1icY-kWFl-dCNZ-RdR71EzHwAK6tU"
+  },
+  {
+    "name": "Lec 6 - Django Apps, URLs & Views.pdf",
+    "path": "pdfs/web lectures00/2. Back-End/Lec 6 - Django Apps, URLs & Views.pdf",
+    "id": "1hhiTFgkx9XjcTbWt0cR2TTQJjCGCL2LN",
+    "previewUrl": "https://drive.google.com/file/d/1hhiTFgkx9XjcTbWt0cR2TTQJjCGCL2LN/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1hhiTFgkx9XjcTbWt0cR2TTQJjCGCL2LN"
+  },
+  {
+    "name": "Lec 4 - Web Basics, HTTP, URLs & Status Codes.pdf",
+    "path": "pdfs/web lectures00/2. Back-End/Lec 4 - Web Basics, HTTP, URLs & Status Codes.pdf",
+    "id": "1cp3IvPcBVjzj324MTdiAiyyYeCywiFOx",
+    "previewUrl": "https://drive.google.com/file/d/1cp3IvPcBVjzj324MTdiAiyyYeCywiFOx/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1cp3IvPcBVjzj324MTdiAiyyYeCywiFOx"
+  },
+  {
+    "name": "Lec 5 - Getting Started with Django.pdf",
+    "path": "pdfs/web lectures00/2. Back-End/Lec 5 - Getting Started with Django.pdf",
+    "id": "1N8jI0AHdywdLns3lvhSYzMYctndy2On_",
+    "previewUrl": "https://drive.google.com/file/d/1N8jI0AHdywdLns3lvhSYzMYctndy2On_/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1N8jI0AHdywdLns3lvhSYzMYctndy2On_"
+  },
+  {
+    "name": "Lec 1 - Intro.pdf",
+    "path": "pdfs/web lectures00/2. Back-End/Lec 1 - Intro.pdf",
+    "id": "1dgpDhmjsMH1gQrLGu3_jlrzMV6uP0U7b",
+    "previewUrl": "https://drive.google.com/file/d/1dgpDhmjsMH1gQrLGu3_jlrzMV6uP0U7b/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1dgpDhmjsMH1gQrLGu3_jlrzMV6uP0U7b"
+  },
+  {
+    "name": "Lec 2 - Python Essentials.pdf",
+    "path": "pdfs/web lectures00/2. Back-End/Lec 2 - Python Essentials.pdf",
+    "id": "1Rmrxh-28VDQZhUbmOevP2dCqKZJOqUhS",
+    "previewUrl": "https://drive.google.com/file/d/1Rmrxh-28VDQZhUbmOevP2dCqKZJOqUhS/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1Rmrxh-28VDQZhUbmOevP2dCqKZJOqUhS"
+  },
+  {
+    "name": "19- OOPModels.pdf",
+    "path": "pdfs/1- oop Lectures/19- OOPModels.pdf",
+    "id": "1eEdqNjkBcdUdCJJQhG17VquOBUKu1M7S",
+    "previewUrl": "https://drive.google.com/file/d/1eEdqNjkBcdUdCJJQhG17VquOBUKu1M7S/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1eEdqNjkBcdUdCJJQhG17VquOBUKu1M7S"
+  },
+  {
+    "name": "18- Exceptions.pdf",
+    "path": "pdfs/1- oop Lectures/18- Exceptions.pdf",
+    "id": "1rkI62HgKAACNjvu6jH_9S_d2a3bKXQR2",
+    "previewUrl": "https://drive.google.com/file/d/1rkI62HgKAACNjvu6jH_9S_d2a3bKXQR2/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1rkI62HgKAACNjvu6jH_9S_d2a3bKXQR2"
+  },
+  {
+    "name": "17- ModernCPP.pdf",
+    "path": "pdfs/1- oop Lectures/17- ModernCPP.pdf",
+    "id": "1SffLqbcX7GG62k6IWIpwvYufIiiRo8P4",
+    "previewUrl": "https://drive.google.com/file/d/1SffLqbcX7GG62k6IWIpwvYufIiiRo8P4/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1SffLqbcX7GG62k6IWIpwvYufIiiRo8P4"
+  },
+  {
+    "name": "16- Const.pdf",
+    "path": "pdfs/1- oop Lectures/16- Const.pdf",
+    "id": "1mwZfmhO_uobgL3vaMqedsB4mKMhHVJDC",
+    "previewUrl": "https://drive.google.com/file/d/1mwZfmhO_uobgL3vaMqedsB4mKMhHVJDC/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1mwZfmhO_uobgL3vaMqedsB4mKMhHVJDC"
+  },
+  {
+    "name": "15- STL-III.pdf",
+    "path": "pdfs/1- oop Lectures/15- STL-III.pdf",
+    "id": "1IYvvDvuduQ2gUTrj8nE74dsOeIMhW0rx",
+    "previewUrl": "https://drive.google.com/file/d/1IYvvDvuduQ2gUTrj8nE74dsOeIMhW0rx/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1IYvvDvuduQ2gUTrj8nE74dsOeIMhW0rx"
+  },
+  {
+    "name": "14- STL-II.pdf",
+    "path": "pdfs/1- oop Lectures/14- STL-II.pdf",
+    "id": "1Ng24D65IQ4fZO3kf4elRUo4gTB88o64r",
+    "previewUrl": "https://drive.google.com/file/d/1Ng24D65IQ4fZO3kf4elRUo4gTB88o64r/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1Ng24D65IQ4fZO3kf4elRUo4gTB88o64r"
+  },
+  {
+    "name": "13- STL-I.pdf",
+    "path": "pdfs/1- oop Lectures/13- STL-I.pdf",
+    "id": "1Bsi81cGC_MlFy1JuDeEfmArUiOGXSAi3",
+    "previewUrl": "https://drive.google.com/file/d/1Bsi81cGC_MlFy1JuDeEfmArUiOGXSAi3/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1Bsi81cGC_MlFy1JuDeEfmArUiOGXSAi3"
+  },
+  {
+    "name": "12- Backtracking.pdf",
+    "path": "pdfs/1- oop Lectures/12- Backtracking.pdf",
+    "id": "1vKbrpJsQK39gqMNSsfANfLZ_HhQk8s1b",
+    "previewUrl": "https://drive.google.com/file/d/1vKbrpJsQK39gqMNSsfANfLZ_HhQk8s1b/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1vKbrpJsQK39gqMNSsfANfLZ_HhQk8s1b"
+  },
+  {
+    "name": "11- Recursion.pdf",
+    "path": "pdfs/1- oop Lectures/11- Recursion.pdf",
+    "id": "1BbLnT51ye7qATwFdkr1Qf8fffRcVdEab",
+    "previewUrl": "https://drive.google.com/file/d/1BbLnT51ye7qATwFdkr1Qf8fffRcVdEab/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1BbLnT51ye7qATwFdkr1Qf8fffRcVdEab"
+  },
+  {
+    "name": "10- Templates.pdf",
+    "path": "pdfs/1- oop Lectures/10- Templates.pdf",
+    "id": "1GB5M2KquD9bYBQHVZa69A2egtgIj9iIg",
+    "previewUrl": "https://drive.google.com/file/d/1GB5M2KquD9bYBQHVZa69A2egtgIj9iIg/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1GB5M2KquD9bYBQHVZa69A2egtgIj9iIg"
+  },
+  {
+    "name": "9- OOP-VI.pdf",
+    "path": "pdfs/1- oop Lectures/9- OOP-VI.pdf",
+    "id": "1HCO4ZNRknoZOALc--ziovZZTN4U0jd9O",
+    "previewUrl": "https://drive.google.com/file/d/1HCO4ZNRknoZOALc--ziovZZTN4U0jd9O/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1HCO4ZNRknoZOALc--ziovZZTN4U0jd9O"
+  },
+  {
+    "name": "8- OOP-V.pdf",
+    "path": "pdfs/1- oop Lectures/8- OOP-V.pdf",
+    "id": "1fmY8QdJpkWcXBR2AGWg1DThglOXJtVg6",
+    "previewUrl": "https://drive.google.com/file/d/1fmY8QdJpkWcXBR2AGWg1DThglOXJtVg6/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1fmY8QdJpkWcXBR2AGWg1DThglOXJtVg6"
+  },
+  {
+    "name": "7- OOP-IV.pdf",
+    "path": "pdfs/1- oop Lectures/7- OOP-IV.pdf",
+    "id": "1tlOjFlrtXCaoyibYPE-VOjhhxVyvnA-s",
+    "previewUrl": "https://drive.google.com/file/d/1tlOjFlrtXCaoyibYPE-VOjhhxVyvnA-s/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1tlOjFlrtXCaoyibYPE-VOjhhxVyvnA-s"
+  },
+  {
+    "name": "6- OOP-III.pdf",
+    "path": "pdfs/1- oop Lectures/6- OOP-III.pdf",
+    "id": "18ks4OgLbBzGvMvYEpbq3ErHD44RpJDbb",
+    "previewUrl": "https://drive.google.com/file/d/18ks4OgLbBzGvMvYEpbq3ErHD44RpJDbb/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=18ks4OgLbBzGvMvYEpbq3ErHD44RpJDbb"
+  },
+  {
+    "name": "3- CPP Pointers.pdf",
+    "path": "pdfs/1- oop Lectures/3- CPP Pointers.pdf",
+    "id": "1UZoMiD03wnU4m-ZhzwM7dMNP7wqGZ8i6",
+    "previewUrl": "https://drive.google.com/file/d/1UZoMiD03wnU4m-ZhzwM7dMNP7wqGZ8i6/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1UZoMiD03wnU4m-ZhzwM7dMNP7wqGZ8i6"
+  },
+  {
+    "name": "2- CPP Structures.pdf",
+    "path": "pdfs/1- oop Lectures/2- CPP Structures.pdf",
+    "id": "1KX3Ejk44Vj8KI2qg8WeS-f69D7HFaVqr",
+    "previewUrl": "https://drive.google.com/file/d/1KX3Ejk44Vj8KI2qg8WeS-f69D7HFaVqr/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1KX3Ejk44Vj8KI2qg8WeS-f69D7HFaVqr"
+  },
+  {
+    "name": "5- OOP-II.pdf",
+    "path": "pdfs/1- oop Lectures/5- OOP-II.pdf",
+    "id": "1SB19gus0CNzEz4ZH7lreC-MFoI8xlOx_",
+    "previewUrl": "https://drive.google.com/file/d/1SB19gus0CNzEz4ZH7lreC-MFoI8xlOx_/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1SB19gus0CNzEz4ZH7lreC-MFoI8xlOx_"
+  },
+  {
+    "name": "4- OOP-I.pdf",
+    "path": "pdfs/1- oop Lectures/4- OOP-I.pdf",
+    "id": "1xRASTEN5H_NW4uDF2K60j_Onn8FG_U7E",
+    "previewUrl": "https://drive.google.com/file/d/1xRASTEN5H_NW4uDF2K60j_Onn8FG_U7E/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1xRASTEN5H_NW4uDF2K60j_Onn8FG_U7E"
+  },
+  {
+    "name": "1- Intro.pdf",
+    "path": "pdfs/1- oop Lectures/1- Intro.pdf",
+    "id": "1NkxeEP7JX-P60qoWhm5qpGr1jGxDXa6J",
+    "previewUrl": "https://drive.google.com/file/d/1NkxeEP7JX-P60qoWhm5qpGr1jGxDXa6J/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1NkxeEP7JX-P60qoWhm5qpGr1jGxDXa6J"
+  },
+  {
+    "name": "- Full Summary By (Eng. Nada Nabil).pdf",
+    "path": "pdfs/logic summry/- Full Summary By (Eng. Nada Nabil).pdf",
+    "id": "12LJtv-Rvhxl8NcPt5F42ZVJNkNZxoUZX",
+    "previewUrl": "https://drive.google.com/file/d/12LJtv-Rvhxl8NcPt5F42ZVJNkNZxoUZX/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=12LJtv-Rvhxl8NcPt5F42ZVJNkNZxoUZX"
+  },
+  {
+    "name": "Logic (first 3 lectures).pdf",
+    "path": "pdfs/logic summry/Logic (first 3 lectures).pdf",
+    "id": "10COxaUyX34HG9aY7PgyLVVTfK6PXwfyK",
+    "previewUrl": "https://drive.google.com/file/d/10COxaUyX34HG9aY7PgyLVVTfK6PXwfyK/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=10COxaUyX34HG9aY7PgyLVVTfK6PXwfyK"
+  },
+  {
+    "name": "Characteristics and Excitation tables.pdf",
+    "path": "pdfs/logic summry/Characteristics and Excitation tables.pdf",
+    "id": "1I-O1KC4IpXb2UhKxB8JChfHIc7taIPDO",
+    "previewUrl": "https://drive.google.com/file/d/1I-O1KC4IpXb2UhKxB8JChfHIc7taIPDO/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1I-O1KC4IpXb2UhKxB8JChfHIc7taIPDO"
+  },
+  {
+    "name": "Logic till [Tabular].pdf",
+    "path": "pdfs/logic summry/Logic till [Tabular].pdf",
+    "id": "1u8hYoACQBVxOSHJMzxLGqisUwuJsSiN8",
+    "previewUrl": "https://drive.google.com/file/d/1u8hYoACQBVxOSHJMzxLGqisUwuJsSiN8/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1u8hYoACQBVxOSHJMzxLGqisUwuJsSiN8"
+  },
+  {
+    "name": "Logic till before [Kmap].pdf",
+    "path": "pdfs/logic summry/Logic till before [Kmap].pdf",
+    "id": "1NVwD2fGKrTAeZIs3EGqKgKtHrHh6gmx6",
+    "previewUrl": "https://drive.google.com/file/d/1NVwD2fGKrTAeZIs3EGqKgKtHrHh6gmx6/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1NVwD2fGKrTAeZIs3EGqKgKtHrHh6gmx6"
+  },
+  {
+    "name": "BCD Addition and Subtraction.pdf",
+    "path": "pdfs/logic summry/BCD Addition and Subtraction.pdf",
+    "id": "1Xcny86TE7iJ11p3Y4dYm2LBAoigI9jss",
+    "previewUrl": "https://drive.google.com/file/d/1Xcny86TE7iJ11p3Y4dYm2LBAoigI9jss/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1Xcny86TE7iJ11p3Y4dYm2LBAoigI9jss"
+  },
+  {
+    "name": "Summary 4.pdf",
+    "path": "pdfs/logic summaries/Summary 4.pdf",
+    "id": "1NfZiKmx_o-Lk5uyfDfZFB827liQc-Pat",
+    "previewUrl": "https://drive.google.com/file/d/1NfZiKmx_o-Lk5uyfDfZFB827liQc-Pat/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1NfZiKmx_o-Lk5uyfDfZFB827liQc-Pat"
+  },
+  {
+    "name": "Summary 6.pdf",
+    "path": "pdfs/logic summaries/Summary 6.pdf",
+    "id": "1WNh9Iiunw2LL-rIiSBQqLHjRoyDS51GP",
+    "previewUrl": "https://drive.google.com/file/d/1WNh9Iiunw2LL-rIiSBQqLHjRoyDS51GP/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1WNh9Iiunw2LL-rIiSBQqLHjRoyDS51GP"
+  },
+  {
+    "name": "Summary 1.pdf",
+    "path": "pdfs/logic summaries/Summary 1.pdf",
+    "id": "1BG-M-szY_AHjHbUbYLKrXRLADlh-7bai",
+    "previewUrl": "https://drive.google.com/file/d/1BG-M-szY_AHjHbUbYLKrXRLADlh-7bai/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1BG-M-szY_AHjHbUbYLKrXRLADlh-7bai"
+  },
+  {
+    "name": "Summary 3.pdf",
+    "path": "pdfs/logic summaries/Summary 3.pdf",
+    "id": "15bqSC79h8NeS9r3NXHEtgv1vUzwJFwiC",
+    "previewUrl": "https://drive.google.com/file/d/15bqSC79h8NeS9r3NXHEtgv1vUzwJFwiC/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=15bqSC79h8NeS9r3NXHEtgv1vUzwJFwiC"
+  },
+  {
+    "name": "Summary 2.pdf",
+    "path": "pdfs/logic summaries/Summary 2.pdf",
+    "id": "1Yep0I7XZCv45tLSIeBSRzY2In4pKX4wV",
+    "previewUrl": "https://drive.google.com/file/d/1Yep0I7XZCv45tLSIeBSRzY2In4pKX4wV/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1Yep0I7XZCv45tLSIeBSRzY2In4pKX4wV"
+  },
+  {
+    "name": "Summary 5.pdf",
+    "path": "pdfs/logic summaries/Summary 5.pdf",
+    "id": "1He9O_1R_SCy3Z-HODaW5WOMiY5uAurW0",
+    "previewUrl": "https://drive.google.com/file/d/1He9O_1R_SCy3Z-HODaW5WOMiY5uAurW0/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1He9O_1R_SCy3Z-HODaW5WOMiY5uAurW0"
+  },
+  {
+    "name": "Lecture 6.pdf",
+    "path": "pdfs/logic lectures/Lecture 6.pdf",
+    "id": "1qfVet-66SHSeiUpA1brB7YJoqTSE5Ow-",
+    "previewUrl": "https://drive.google.com/file/d/1qfVet-66SHSeiUpA1brB7YJoqTSE5Ow-/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1qfVet-66SHSeiUpA1brB7YJoqTSE5Ow-"
+  },
+  {
+    "name": "Lecture 7.pdf",
+    "path": "pdfs/logic lectures/Lecture 7.pdf",
+    "id": "1GhIRorC_edOKdrEh3EgXOn1psmeOUnLY",
+    "previewUrl": "https://drive.google.com/file/d/1GhIRorC_edOKdrEh3EgXOn1psmeOUnLY/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1GhIRorC_edOKdrEh3EgXOn1psmeOUnLY"
+  },
+  {
+    "name": "Lecture 3.pdf",
+    "path": "pdfs/logic lectures/Lecture 3.pdf",
+    "id": "1K8M3Jt_rIrilgJYsikUGP2kA8o-oEc-U",
+    "previewUrl": "https://drive.google.com/file/d/1K8M3Jt_rIrilgJYsikUGP2kA8o-oEc-U/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1K8M3Jt_rIrilgJYsikUGP2kA8o-oEc-U"
+  },
+  {
+    "name": "Lecture 8.pdf",
+    "path": "pdfs/logic lectures/Lecture 8.pdf",
+    "id": "1zzfAMlCz5lu_C7ifQTUf7v4kB2NYbI2Z",
+    "previewUrl": "https://drive.google.com/file/d/1zzfAMlCz5lu_C7ifQTUf7v4kB2NYbI2Z/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1zzfAMlCz5lu_C7ifQTUf7v4kB2NYbI2Z"
+  },
+  {
+    "name": "Lecture 1.pdf",
+    "path": "pdfs/logic lectures/Lecture 1.pdf",
+    "id": "1j7-SpIp48LrQcFyRpygDsUIdlNIYDZF-",
+    "previewUrl": "https://drive.google.com/file/d/1j7-SpIp48LrQcFyRpygDsUIdlNIYDZF-/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1j7-SpIp48LrQcFyRpygDsUIdlNIYDZF-"
+  },
+  {
+    "name": "Lecture 2.pdf",
+    "path": "pdfs/logic lectures/Lecture 2.pdf",
+    "id": "1nColjDnI55NZAkIHPCKEfY7uNGio8rHZ",
+    "previewUrl": "https://drive.google.com/file/d/1nColjDnI55NZAkIHPCKEfY7uNGio8rHZ/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1nColjDnI55NZAkIHPCKEfY7uNGio8rHZ"
+  },
+  {
+    "name": "Lecture 9.pdf",
+    "path": "pdfs/logic lectures/Lecture 9.pdf",
+    "id": "1vICW-h4LV5_6f991LfWZarTSMNkRaM7B",
+    "previewUrl": "https://drive.google.com/file/d/1vICW-h4LV5_6f991LfWZarTSMNkRaM7B/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1vICW-h4LV5_6f991LfWZarTSMNkRaM7B"
+  },
+  {
+    "name": "Lecture 4.pdf",
+    "path": "pdfs/logic lectures/Lecture 4.pdf",
+    "id": "1lMsflIgh_TQ8t5wYElwzzDkgG7oKAaPN",
+    "previewUrl": "https://drive.google.com/file/d/1lMsflIgh_TQ8t5wYElwzzDkgG7oKAaPN/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1lMsflIgh_TQ8t5wYElwzzDkgG7oKAaPN"
+  },
+  {
+    "name": "Lecture 17.pdf",
+    "path": "pdfs/logic lectures/Lecture 17.pdf",
+    "id": "1-5dnjGhx0csSyztppfBcyBeWKh3KwdJe",
+    "previewUrl": "https://drive.google.com/file/d/1-5dnjGhx0csSyztppfBcyBeWKh3KwdJe/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1-5dnjGhx0csSyztppfBcyBeWKh3KwdJe"
+  },
+  {
+    "name": "Lecture 15.pdf",
+    "path": "pdfs/logic lectures/Lecture 15.pdf",
+    "id": "1bq6jhf1YRG1Ad1REV8JEBw1nvY4tXjag",
+    "previewUrl": "https://drive.google.com/file/d/1bq6jhf1YRG1Ad1REV8JEBw1nvY4tXjag/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1bq6jhf1YRG1Ad1REV8JEBw1nvY4tXjag"
+  },
+  {
+    "name": "Lecture 13.pdf",
+    "path": "pdfs/logic lectures/Lecture 13.pdf",
+    "id": "1UJgsSqhliZtvAlN5QQKHSq8wz17MwkT1",
+    "previewUrl": "https://drive.google.com/file/d/1UJgsSqhliZtvAlN5QQKHSq8wz17MwkT1/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1UJgsSqhliZtvAlN5QQKHSq8wz17MwkT1"
+  },
+  {
+    "name": "Lecture 10.pdf",
+    "path": "pdfs/logic lectures/Lecture 10.pdf",
+    "id": "13QUxum8Fe9svDlP4hmmH8mdjxZ8CuAGg",
+    "previewUrl": "https://drive.google.com/file/d/13QUxum8Fe9svDlP4hmmH8mdjxZ8CuAGg/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=13QUxum8Fe9svDlP4hmmH8mdjxZ8CuAGg"
+  },
+  {
+    "name": "Lecture 11.pdf",
+    "path": "pdfs/logic lectures/Lecture 11.pdf",
+    "id": "1eM6p0WBnR9sn9R3laBD2T9oGc9eB-nj_",
+    "previewUrl": "https://drive.google.com/file/d/1eM6p0WBnR9sn9R3laBD2T9oGc9eB-nj_/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1eM6p0WBnR9sn9R3laBD2T9oGc9eB-nj_"
+  },
+  {
+    "name": "Lecture 12.pdf",
+    "path": "pdfs/logic lectures/Lecture 12.pdf",
+    "id": "1nMN4PnN5kLLYSpEi9PAZ-sLE8JmiwQqQ",
+    "previewUrl": "https://drive.google.com/file/d/1nMN4PnN5kLLYSpEi9PAZ-sLE8JmiwQqQ/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1nMN4PnN5kLLYSpEi9PAZ-sLE8JmiwQqQ"
+  },
+  {
+    "name": "Lecture 5.pdf",
+    "path": "pdfs/logic lectures/Lecture 5.pdf",
+    "id": "11X9bylXmYNKaDXWe0ffdWp_ss7ppI-px",
+    "previewUrl": "https://drive.google.com/file/d/11X9bylXmYNKaDXWe0ffdWp_ss7ppI-px/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=11X9bylXmYNKaDXWe0ffdWp_ss7ppI-px"
+  },
+  {
+    "name": "Lecture 16.pdf",
+    "path": "pdfs/logic lectures/Lecture 16.pdf",
+    "id": "1MUNapeFOr-Lbd-7yEkh8IpZK24XszVC1",
+    "previewUrl": "https://drive.google.com/file/d/1MUNapeFOr-Lbd-7yEkh8IpZK24XszVC1/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1MUNapeFOr-Lbd-7yEkh8IpZK24XszVC1"
+  },
+  {
+    "name": "Lecture 14.pdf",
+    "path": "pdfs/logic lectures/Lecture 14.pdf",
+    "id": "1tkX7pF_OWYvFh9vLm_DeQFs9k_Ch63mP",
+    "previewUrl": "https://drive.google.com/file/d/1tkX7pF_OWYvFh9vLm_DeQFs9k_Ch63mP/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1tkX7pF_OWYvFh9vLm_DeQFs9k_Ch63mP"
+  },
+  {
+    "name": "Lecture 18.pdf",
+    "path": "pdfs/logic lectures/Lecture 18.pdf",
+    "id": "1dMFxW2B1bPSQAukgKlFTJquRQfNfqs44",
+    "previewUrl": "https://drive.google.com/file/d/1dMFxW2B1bPSQAukgKlFTJquRQfNfqs44/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1dMFxW2B1bPSQAukgKlFTJquRQfNfqs44"
+  },
+  {
+    "name": "1-Codes.pdf",
+    "path": "pdfs/logic lectures/1-Codes.pdf",
+    "id": "1bLv6he1kSiAj27Es2DG4XS8MU3PRBtDh",
+    "previewUrl": "https://drive.google.com/file/d/1bLv6he1kSiAj27Es2DG4XS8MU3PRBtDh/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1bLv6he1kSiAj27Es2DG4XS8MU3PRBtDh"
+  },
+  {
+    "name": "2-Logic Gates.pdf",
+    "path": "pdfs/logic lectures/2-Logic Gates.pdf",
+    "id": "14oe91V3L8Du0TeoNLb0BfVu0B9UPpd1U",
+    "previewUrl": "https://drive.google.com/file/d/14oe91V3L8Du0TeoNLb0BfVu0B9UPpd1U/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=14oe91V3L8Du0TeoNLb0BfVu0B9UPpd1U"
+  },
+  {
+    "name": "3-Boolean Functions.pdf",
+    "path": "pdfs/logic lectures/3-Boolean Functions.pdf",
+    "id": "1c1zCDuJkrpC8B_W2of419X7Ti8QCe_-2",
+    "previewUrl": "https://drive.google.com/file/d/1c1zCDuJkrpC8B_W2of419X7Ti8QCe_-2/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1c1zCDuJkrpC8B_W2of419X7Ti8QCe_-2"
+  },
+  {
+    "name": "4-Karnaugh Map.pdf",
+    "path": "pdfs/logic lectures/4-Karnaugh Map.pdf",
+    "id": "12h1P_QKRoo1Bxl_fpjC7BuU1alwJRrOz",
+    "previewUrl": "https://drive.google.com/file/d/12h1P_QKRoo1Bxl_fpjC7BuU1alwJRrOz/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=12h1P_QKRoo1Bxl_fpjC7BuU1alwJRrOz"
+  },
+  {
+    "name": "5-Tabular Method.pdf",
+    "path": "pdfs/logic lectures/5-Tabular Method.pdf",
+    "id": "1h8EFiNwFMZE8Pedd3eTcKMYbzk5-toBb",
+    "previewUrl": "https://drive.google.com/file/d/1h8EFiNwFMZE8Pedd3eTcKMYbzk5-toBb/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1h8EFiNwFMZE8Pedd3eTcKMYbzk5-toBb"
+  },
+  {
+    "name": "6-NANDs-NORs.pdf",
+    "path": "pdfs/logic lectures/6-NANDs-NORs.pdf",
+    "id": "1ZRvFWnorP0arMIS5JCuxxeuIUd1L8Ebn",
+    "previewUrl": "https://drive.google.com/file/d/1ZRvFWnorP0arMIS5JCuxxeuIUd1L8Ebn/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZRvFWnorP0arMIS5JCuxxeuIUd1L8Ebn"
+  },
+  {
+    "name": "7-Combinational Circuit.pdf",
+    "path": "pdfs/logic lectures/7-Combinational Circuit.pdf",
+    "id": "1TZ44YoHnt2JCJ7Kds6tfUHAZxUCuqjVW",
+    "previewUrl": "https://drive.google.com/file/d/1TZ44YoHnt2JCJ7Kds6tfUHAZxUCuqjVW/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1TZ44YoHnt2JCJ7Kds6tfUHAZxUCuqjVW"
+  },
+  {
+    "name": "8-Arithmetic Circuits.pdf",
+    "path": "pdfs/logic lectures/8-Arithmetic Circuits.pdf",
+    "id": "1dil1gIST30Css_BmItxhi41nSTWkfqrk",
+    "previewUrl": "https://drive.google.com/file/d/1dil1gIST30Css_BmItxhi41nSTWkfqrk/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1dil1gIST30Css_BmItxhi41nSTWkfqrk"
+  },
+  {
+    "name": "9-Decoders and Encoders.pdf",
+    "path": "pdfs/logic lectures/9-Decoders and Encoders.pdf",
+    "id": "1mC2TIg_bLq2ScFcoOXiBDCak7X4J6tUb",
+    "previewUrl": "https://drive.google.com/file/d/1mC2TIg_bLq2ScFcoOXiBDCak7X4J6tUb/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1mC2TIg_bLq2ScFcoOXiBDCak7X4J6tUb"
+  },
+  {
+    "name": "10-Multiplexers and Demultiplexers.pdf",
+    "path": "pdfs/logic lectures/10-Multiplexers and Demultiplexers.pdf",
+    "id": "1tGIFr8NZJQnxzk9RpXDcxVH56r4vZ1fJ",
+    "previewUrl": "https://drive.google.com/file/d/1tGIFr8NZJQnxzk9RpXDcxVH56r4vZ1fJ/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1tGIFr8NZJQnxzk9RpXDcxVH56r4vZ1fJ"
+  },
+  {
+    "name": "11-Sequential circuits-Latches and Flip Flops.pdf",
+    "path": "pdfs/logic lectures/11-Sequential circuits-Latches and Flip Flops.pdf",
+    "id": "16k6AJA0M6-niUTInmggrY38KiMnfbe0H",
+    "previewUrl": "https://drive.google.com/file/d/16k6AJA0M6-niUTInmggrY38KiMnfbe0H/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=16k6AJA0M6-niUTInmggrY38KiMnfbe0H"
+  },
+  {
+    "name": "12-Sequential Circuit-Analysis.pdf",
+    "path": "pdfs/logic lectures/12-Sequential Circuit-Analysis.pdf",
+    "id": "1riBMSNwMSyFtUb6salocRx6Mn-NKpYB6",
+    "previewUrl": "https://drive.google.com/file/d/1riBMSNwMSyFtUb6salocRx6Mn-NKpYB6/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1riBMSNwMSyFtUb6salocRx6Mn-NKpYB6"
+  },
+  {
+    "name": "13-Sequential Circuit-Design.pdf",
+    "path": "pdfs/logic lectures/13-Sequential Circuit-Design.pdf",
+    "id": "1y4kMpkZLTJLGVPolyQ0tjgtpvbQYuxuQ",
+    "previewUrl": "https://drive.google.com/file/d/1y4kMpkZLTJLGVPolyQ0tjgtpvbQYuxuQ/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1y4kMpkZLTJLGVPolyQ0tjgtpvbQYuxuQ"
+  },
+  {
+    "name": "14-Sequential circuit-State Reduction.pdf",
+    "path": "pdfs/logic lectures/14-Sequential circuit-State Reduction.pdf",
+    "id": "1JSbncTTB2Oz4SaZMQxjXKwPA-xr9ewbU",
+    "previewUrl": "https://drive.google.com/file/d/1JSbncTTB2Oz4SaZMQxjXKwPA-xr9ewbU/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1JSbncTTB2Oz4SaZMQxjXKwPA-xr9ewbU"
+  },
+  {
+    "name": "15-Sequential Circuit-Examples.pdf",
+    "path": "pdfs/logic lectures/15-Sequential Circuit-Examples.pdf",
+    "id": "1_ZvpHk-5LvrRshxWBVd818bPWeMSCemD",
+    "previewUrl": "https://drive.google.com/file/d/1_ZvpHk-5LvrRshxWBVd818bPWeMSCemD/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1_ZvpHk-5LvrRshxWBVd818bPWeMSCemD"
+  },
+  {
+    "name": "16-Registers.pdf",
+    "path": "pdfs/logic lectures/16-Registers.pdf",
+    "id": "1nQQODhb0dzim9hYxtoMzSJQyeaVnOfRR",
+    "previewUrl": "https://drive.google.com/file/d/1nQQODhb0dzim9hYxtoMzSJQyeaVnOfRR/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1nQQODhb0dzim9hYxtoMzSJQyeaVnOfRR"
+  },
+  {
+    "name": "17-Counters.pdf",
+    "path": "pdfs/logic lectures/17-Counters.pdf",
+    "id": "1wNPGujJ2ujxdgTs5tuyB-72Kle2Bp1me",
+    "previewUrl": "https://drive.google.com/file/d/1wNPGujJ2ujxdgTs5tuyB-72Kle2Bp1me/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1wNPGujJ2ujxdgTs5tuyB-72Kle2Bp1me"
+  },
+  {
+    "name": "18-Ripple Counters.pdf",
+    "path": "pdfs/logic lectures/18-Ripple Counters.pdf",
+    "id": "1VDoM1hqK1aUFlTQkm6k0dlKQBmy6_8da",
+    "previewUrl": "https://drive.google.com/file/d/1VDoM1hqK1aUFlTQkm6k0dlKQBmy6_8da/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1VDoM1hqK1aUFlTQkm6k0dlKQBmy6_8da"
+  },
+  {
+    "name": "Lecture 6.pdf",
+    "path": "pdfs/oop lectures/Lecture 6.pdf",
+    "id": "1HzZsHSCvYZrw8lQXxNKF3CfIrTxlFh0h",
+    "previewUrl": "https://drive.google.com/file/d/1HzZsHSCvYZrw8lQXxNKF3CfIrTxlFh0h/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1HzZsHSCvYZrw8lQXxNKF3CfIrTxlFh0h"
+  },
+  {
+    "name": "Lecture 7.pdf",
+    "path": "pdfs/oop lectures/Lecture 7.pdf",
+    "id": "1RFpS_I_p8xQ2zoVSXUXONWjWNQ9sOW5I",
+    "previewUrl": "https://drive.google.com/file/d/1RFpS_I_p8xQ2zoVSXUXONWjWNQ9sOW5I/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1RFpS_I_p8xQ2zoVSXUXONWjWNQ9sOW5I"
+  },
+  {
+    "name": "Lecture 19.pdf",
+    "path": "pdfs/oop lectures/Lecture 19.pdf",
+    "id": "1FDldgh386dDb-Shm_cflbRY9vJjDh9vB",
+    "previewUrl": "https://drive.google.com/file/d/1FDldgh386dDb-Shm_cflbRY9vJjDh9vB/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1FDldgh386dDb-Shm_cflbRY9vJjDh9vB"
+  },
+  {
+    "name": "Lecture 3.pdf",
+    "path": "pdfs/oop lectures/Lecture 3.pdf",
+    "id": "1Zp7TmN0QpgSb8LkDfy8aGB_yjqpbezzW",
+    "previewUrl": "https://drive.google.com/file/d/1Zp7TmN0QpgSb8LkDfy8aGB_yjqpbezzW/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1Zp7TmN0QpgSb8LkDfy8aGB_yjqpbezzW"
+  },
+  {
+    "name": "Lecture 8.pdf",
+    "path": "pdfs/oop lectures/Lecture 8.pdf",
+    "id": "13d4557WuLdVuCms1HqjaWDCgRfQajtwt",
+    "previewUrl": "https://drive.google.com/file/d/13d4557WuLdVuCms1HqjaWDCgRfQajtwt/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=13d4557WuLdVuCms1HqjaWDCgRfQajtwt"
+  },
+  {
+    "name": "Lecture 1.pdf",
+    "path": "pdfs/oop lectures/Lecture 1.pdf",
+    "id": "1vN4jB8966-UjBDqkoiMrdpT6FWUNuNlU",
+    "previewUrl": "https://drive.google.com/file/d/1vN4jB8966-UjBDqkoiMrdpT6FWUNuNlU/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1vN4jB8966-UjBDqkoiMrdpT6FWUNuNlU"
+  },
+  {
+    "name": "Lecture 2.pdf",
+    "path": "pdfs/oop lectures/Lecture 2.pdf",
+    "id": "1JRs3h1eWsZCmH-MOqhy3HhcFnr3fZ2a8",
+    "previewUrl": "https://drive.google.com/file/d/1JRs3h1eWsZCmH-MOqhy3HhcFnr3fZ2a8/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1JRs3h1eWsZCmH-MOqhy3HhcFnr3fZ2a8"
+  },
+  {
+    "name": "Lecture 9.pdf",
+    "path": "pdfs/oop lectures/Lecture 9.pdf",
+    "id": "18gQ1_FRfRd3EyGhnM8BR0YgQECgrlZRM",
+    "previewUrl": "https://drive.google.com/file/d/18gQ1_FRfRd3EyGhnM8BR0YgQECgrlZRM/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=18gQ1_FRfRd3EyGhnM8BR0YgQECgrlZRM"
+  },
+  {
+    "name": "Lecture 4.pdf",
+    "path": "pdfs/oop lectures/Lecture 4.pdf",
+    "id": "1s3Ug7qKCgvp4pdZ_QRPXUqhkOSlBoMu0",
+    "previewUrl": "https://drive.google.com/file/d/1s3Ug7qKCgvp4pdZ_QRPXUqhkOSlBoMu0/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1s3Ug7qKCgvp4pdZ_QRPXUqhkOSlBoMu0"
+  },
+  {
+    "name": "Lecture 17.pdf",
+    "path": "pdfs/oop lectures/Lecture 17.pdf",
+    "id": "102aGvkOPCl-tt5ZtG_qOdmVHqAIyIuVs",
+    "previewUrl": "https://drive.google.com/file/d/102aGvkOPCl-tt5ZtG_qOdmVHqAIyIuVs/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=102aGvkOPCl-tt5ZtG_qOdmVHqAIyIuVs"
+  },
+  {
+    "name": "Lecture 15.pdf",
+    "path": "pdfs/oop lectures/Lecture 15.pdf",
+    "id": "1OYzhoqjIIne1crmubp69Yt8EwvEoHw6M",
+    "previewUrl": "https://drive.google.com/file/d/1OYzhoqjIIne1crmubp69Yt8EwvEoHw6M/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1OYzhoqjIIne1crmubp69Yt8EwvEoHw6M"
+  },
+  {
+    "name": "Lecture 13.pdf",
+    "path": "pdfs/oop lectures/Lecture 13.pdf",
+    "id": "1aXcm0sloQerQyHTeQtmKziFf3H5Q0rz2",
+    "previewUrl": "https://drive.google.com/file/d/1aXcm0sloQerQyHTeQtmKziFf3H5Q0rz2/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1aXcm0sloQerQyHTeQtmKziFf3H5Q0rz2"
+  },
+  {
+    "name": "Lecture 10.pdf",
+    "path": "pdfs/oop lectures/Lecture 10.pdf",
+    "id": "1SxIk-YgV5AstlSmxiiHrffzu9NcL78nK",
+    "previewUrl": "https://drive.google.com/file/d/1SxIk-YgV5AstlSmxiiHrffzu9NcL78nK/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1SxIk-YgV5AstlSmxiiHrffzu9NcL78nK"
+  },
+  {
+    "name": "Lecture 11.pdf",
+    "path": "pdfs/oop lectures/Lecture 11.pdf",
+    "id": "1Jfp5YxAh6O6qssbu6SafLdZSzCNU4odz",
+    "previewUrl": "https://drive.google.com/file/d/1Jfp5YxAh6O6qssbu6SafLdZSzCNU4odz/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1Jfp5YxAh6O6qssbu6SafLdZSzCNU4odz"
+  },
+  {
+    "name": "Lecture 12.pdf",
+    "path": "pdfs/oop lectures/Lecture 12.pdf",
+    "id": "1qIO45pcJhXjPEzndgeWobaZCktRWu6H-",
+    "previewUrl": "https://drive.google.com/file/d/1qIO45pcJhXjPEzndgeWobaZCktRWu6H-/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1qIO45pcJhXjPEzndgeWobaZCktRWu6H-"
+  },
+  {
+    "name": "Lecture 5.pdf",
+    "path": "pdfs/oop lectures/Lecture 5.pdf",
+    "id": "1lU5LuCTazKiElWNonTmkZOPhFCvEwt1t",
+    "previewUrl": "https://drive.google.com/file/d/1lU5LuCTazKiElWNonTmkZOPhFCvEwt1t/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1lU5LuCTazKiElWNonTmkZOPhFCvEwt1t"
+  },
+  {
+    "name": "Lecture 16.pdf",
+    "path": "pdfs/oop lectures/Lecture 16.pdf",
+    "id": "1A025hCm2FsX6eiWqZ4QuuqkMHw65TRVQ",
+    "previewUrl": "https://drive.google.com/file/d/1A025hCm2FsX6eiWqZ4QuuqkMHw65TRVQ/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1A025hCm2FsX6eiWqZ4QuuqkMHw65TRVQ"
+  },
+  {
+    "name": "Lecture 14.pdf",
+    "path": "pdfs/oop lectures/Lecture 14.pdf",
+    "id": "1gSHc3EeX2w1SRJeq0opz-fZhR0CQvDGJ",
+    "previewUrl": "https://drive.google.com/file/d/1gSHc3EeX2w1SRJeq0opz-fZhR0CQvDGJ/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1gSHc3EeX2w1SRJeq0opz-fZhR0CQvDGJ"
+  },
+  {
+    "name": "Lecture 18.pdf",
+    "path": "pdfs/oop lectures/Lecture 18.pdf",
+    "id": "11DoXbSWf_54yI7NlVIMguK7ezT6WqwX5",
+    "previewUrl": "https://drive.google.com/file/d/11DoXbSWf_54yI7NlVIMguK7ezT6WqwX5/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=11DoXbSWf_54yI7NlVIMguK7ezT6WqwX5"
+  },
+  {
+    "name": "Section 9.pdf",
+    "path": "pdfs/stat sections/Section 9.pdf",
+    "id": "1fs9mZuCaglBut1rKQEaOJ9ODsp0wILAc",
+    "previewUrl": "https://drive.google.com/file/d/1fs9mZuCaglBut1rKQEaOJ9ODsp0wILAc/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1fs9mZuCaglBut1rKQEaOJ9ODsp0wILAc"
+  },
+  {
+    "name": "Section 8.pdf",
+    "path": "pdfs/stat sections/Section 8.pdf",
+    "id": "1VnhGU7ODlOncTcFQKrUnY9_FWf_IdTq6",
+    "previewUrl": "https://drive.google.com/file/d/1VnhGU7ODlOncTcFQKrUnY9_FWf_IdTq6/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1VnhGU7ODlOncTcFQKrUnY9_FWf_IdTq6"
+  },
+  {
+    "name": "Section 7.pdf",
+    "path": "pdfs/stat sections/Section 7.pdf",
+    "id": "1jiLew2nxLAFTNljAbm2FnWAUP1EO5biE",
+    "previewUrl": "https://drive.google.com/file/d/1jiLew2nxLAFTNljAbm2FnWAUP1EO5biE/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1jiLew2nxLAFTNljAbm2FnWAUP1EO5biE"
+  },
+  {
+    "name": "Section 6.pdf",
+    "path": "pdfs/stat sections/Section 6.pdf",
+    "id": "1jTgxSR7QKI8c9NmZgt4MPLjcDP-ISQ6m",
+    "previewUrl": "https://drive.google.com/file/d/1jTgxSR7QKI8c9NmZgt4MPLjcDP-ISQ6m/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1jTgxSR7QKI8c9NmZgt4MPLjcDP-ISQ6m"
+  },
+  {
+    "name": "Section 5.pdf",
+    "path": "pdfs/stat sections/Section 5.pdf",
+    "id": "11K0lFgE6_elIQ_BXTIHbJLVgM2gJqVRU",
+    "previewUrl": "https://drive.google.com/file/d/11K0lFgE6_elIQ_BXTIHbJLVgM2gJqVRU/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=11K0lFgE6_elIQ_BXTIHbJLVgM2gJqVRU"
+  },
+  {
+    "name": "Section 4.pdf",
+    "path": "pdfs/stat sections/Section 4.pdf",
+    "id": "1jOyrOxTLpleDuFNNNHjl34l7gJ6xzS9g",
+    "previewUrl": "https://drive.google.com/file/d/1jOyrOxTLpleDuFNNNHjl34l7gJ6xzS9g/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1jOyrOxTLpleDuFNNNHjl34l7gJ6xzS9g"
+  },
+  {
+    "name": "Section 3.pdf",
+    "path": "pdfs/stat sections/Section 3.pdf",
+    "id": "1rYbA26iQdjVsnVHCPx94Gh8x3XIi9dfR",
+    "previewUrl": "https://drive.google.com/file/d/1rYbA26iQdjVsnVHCPx94Gh8x3XIi9dfR/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1rYbA26iQdjVsnVHCPx94Gh8x3XIi9dfR"
+  },
+  {
+    "name": "Section 2 (sheet).pdf",
+    "path": "pdfs/stat sections/Section 2 (sheet).pdf",
+    "id": "1esDJzBwaxj_v--sufXQaX92iTJOPllpp",
+    "previewUrl": "https://drive.google.com/file/d/1esDJzBwaxj_v--sufXQaX92iTJOPllpp/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1esDJzBwaxj_v--sufXQaX92iTJOPllpp"
+  },
+  {
+    "name": "Section 2 (slides).pdf",
+    "path": "pdfs/stat sections/Section 2 (slides).pdf",
+    "id": "154LSIRSKFHiwnAWVgmThAiufL7053S57",
+    "previewUrl": "https://drive.google.com/file/d/154LSIRSKFHiwnAWVgmThAiufL7053S57/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=154LSIRSKFHiwnAWVgmThAiufL7053S57"
+  },
+  {
+    "name": "Section 1.pdf",
+    "path": "pdfs/stat sections/Section 1.pdf",
+    "id": "1s5S4g00o83jByxtc19jhMkxWEvhDwX-Q",
+    "previewUrl": "https://drive.google.com/file/d/1s5S4g00o83jByxtc19jhMkxWEvhDwX-Q/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1s5S4g00o83jByxtc19jhMkxWEvhDwX-Q"
+  },
+  {
+    "name": "#1.pdf",
+    "path": "pdfs/stat by flashat/#1.pdf",
+    "id": "1zIrejOat6qQK7B-3WU1p2qAO7qX4CouQ",
+    "previewUrl": "https://drive.google.com/file/d/1zIrejOat6qQK7B-3WU1p2qAO7qX4CouQ/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1zIrejOat6qQK7B-3WU1p2qAO7qX4CouQ"
+  },
+  {
+    "name": "#2.pdf",
+    "path": "pdfs/stat by flashat/#2.pdf",
+    "id": "1V8SGchnwqUCmBVuxAlWhfeWoZ9sYcBzT",
+    "previewUrl": "https://drive.google.com/file/d/1V8SGchnwqUCmBVuxAlWhfeWoZ9sYcBzT/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1V8SGchnwqUCmBVuxAlWhfeWoZ9sYcBzT"
+  },
+  {
+    "name": "#3.pdf",
+    "path": "pdfs/stat by flashat/#3.pdf",
+    "id": "1qs5pk_sQV5Bn8jxNGdyi9acWejT9lTOp",
+    "previewUrl": "https://drive.google.com/file/d/1qs5pk_sQV5Bn8jxNGdyi9acWejT9lTOp/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1qs5pk_sQV5Bn8jxNGdyi9acWejT9lTOp"
+  },
+  {
+    "name": "#4.pdf",
+    "path": "pdfs/stat by flashat/#4.pdf",
+    "id": "1vpZao2pWN5nV4YTpakNQiLeqn__Ph_qu",
+    "previewUrl": "https://drive.google.com/file/d/1vpZao2pWN5nV4YTpakNQiLeqn__Ph_qu/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1vpZao2pWN5nV4YTpakNQiLeqn__Ph_qu"
+  },
+  {
+    "name": "#5.pdf",
+    "path": "pdfs/stat by flashat/#5.pdf",
+    "id": "1CFRZTx01UYZhYnVyuSriVIqpmxU6LX60",
+    "previewUrl": "https://drive.google.com/file/d/1CFRZTx01UYZhYnVyuSriVIqpmxU6LX60/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1CFRZTx01UYZhYnVyuSriVIqpmxU6LX60"
+  },
+  {
+    "name": "Statistics - 2 - 1 parameter estimation.pdf",
+    "path": "pdfs/stat by flashat/Statistics - 2 - 1 parameter estimation.pdf",
+    "id": "1UxVfMC3UhJqwEV04uLdk8iHxM2IoRtil",
+    "previewUrl": "https://drive.google.com/file/d/1UxVfMC3UhJqwEV04uLdk8iHxM2IoRtil/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1UxVfMC3UhJqwEV04uLdk8iHxM2IoRtil"
+  },
+  {
+    "name": "Statistics - 2 - 2 paramters estimation.pdf",
+    "path": "pdfs/stat by flashat/Statistics - 2 - 2 paramters estimation.pdf",
+    "id": "11GGcDXam4Kt-50Aetyc7roSPRezgQmyh",
+    "previewUrl": "https://drive.google.com/file/d/11GGcDXam4Kt-50Aetyc7roSPRezgQmyh/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=11GGcDXam4Kt-50Aetyc7roSPRezgQmyh"
+  },
+  {
+    "name": "Statistics - 2 - Hypothesis.pdf",
+    "path": "pdfs/stat by flashat/Statistics - 2 - Hypothesis.pdf",
+    "id": "1x1LKwXIW0OeY1v4n4CRVaDeP85qoWKCj",
+    "previewUrl": "https://drive.google.com/file/d/1x1LKwXIW0OeY1v4n4CRVaDeP85qoWKCj/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1x1LKwXIW0OeY1v4n4CRVaDeP85qoWKCj"
+  },
+  {
+    "name": "IS231 Lecture 1.pdf",
+    "path": "pdfs/web lectures/IS231 Lecture 1.pdf",
+    "id": "1EQ8fxGZW7f1UeejD-kPTamaVs5Iz506J",
+    "previewUrl": "https://drive.google.com/file/d/1EQ8fxGZW7f1UeejD-kPTamaVs5Iz506J/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1EQ8fxGZW7f1UeejD-kPTamaVs5Iz506J"
+  },
+  {
+    "name": "Django Lecture 6.pdf",
+    "path": "pdfs/web lectures/Django Lecture 6.pdf",
+    "id": "1ZlQbZlaCWHLzcfBTBDrmJBKXVCn0GbQ4",
+    "previewUrl": "https://drive.google.com/file/d/1ZlQbZlaCWHLzcfBTBDrmJBKXVCn0GbQ4/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZlQbZlaCWHLzcfBTBDrmJBKXVCn0GbQ4"
+  },
+  {
+    "name": "Django Lecture 2.pdf",
+    "path": "pdfs/web lectures/Django Lecture 2.pdf",
+    "id": "1Hv1UWFaNkX0P3h71yeRrngdDS4-Darrb",
+    "previewUrl": "https://drive.google.com/file/d/1Hv1UWFaNkX0P3h71yeRrngdDS4-Darrb/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1Hv1UWFaNkX0P3h71yeRrngdDS4-Darrb"
+  },
+  {
+    "name": "Django Lecture 4.pdf",
+    "path": "pdfs/web lectures/Django Lecture 4.pdf",
+    "id": "1fbG3_a3diW_cPSSHl-naqYRcetP_PihG",
+    "previewUrl": "https://drive.google.com/file/d/1fbG3_a3diW_cPSSHl-naqYRcetP_PihG/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1fbG3_a3diW_cPSSHl-naqYRcetP_PihG"
+  },
+  {
+    "name": "IS231 Lecture 3.pdf",
+    "path": "pdfs/web lectures/IS231 Lecture 3.pdf",
+    "id": "1k8GDt__8kl08XkWUkSNzMEhWE0tLgrOJ",
+    "previewUrl": "https://drive.google.com/file/d/1k8GDt__8kl08XkWUkSNzMEhWE0tLgrOJ/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1k8GDt__8kl08XkWUkSNzMEhWE0tLgrOJ"
+  },
+  {
+    "name": "IS231 Lecture 2.pdf",
+    "path": "pdfs/web lectures/IS231 Lecture 2.pdf",
+    "id": "1a4Ru25GqfVvcHuyw6UYQCqF1zrKyja9n",
+    "previewUrl": "https://drive.google.com/file/d/1a4Ru25GqfVvcHuyw6UYQCqF1zrKyja9n/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1a4Ru25GqfVvcHuyw6UYQCqF1zrKyja9n"
+  },
+  {
+    "name": "IS231 Lecture 5.pdf",
+    "path": "pdfs/web lectures/IS231 Lecture 5.pdf",
+    "id": "1PU9vp9ibUE4Mo8r3CTUHr9Egw8_mlRmP",
+    "previewUrl": "https://drive.google.com/file/d/1PU9vp9ibUE4Mo8r3CTUHr9Egw8_mlRmP/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1PU9vp9ibUE4Mo8r3CTUHr9Egw8_mlRmP"
+  },
+  {
+    "name": "Django Lecture 8.pdf",
+    "path": "pdfs/web lectures/Django Lecture 8.pdf",
+    "id": "1kzopdVX_MeinSTehPK1wxVhzHA5J1Jgd",
+    "previewUrl": "https://drive.google.com/file/d/1kzopdVX_MeinSTehPK1wxVhzHA5J1Jgd/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1kzopdVX_MeinSTehPK1wxVhzHA5J1Jgd"
+  },
+  {
+    "name": "IS231 Lecture 4.pdf",
+    "path": "pdfs/web lectures/IS231 Lecture 4.pdf",
+    "id": "19gQTHUPsNuXkgSkJDuo89gd5bYQh-peA",
+    "previewUrl": "https://drive.google.com/file/d/19gQTHUPsNuXkgSkJDuo89gd5bYQh-peA/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=19gQTHUPsNuXkgSkJDuo89gd5bYQh-peA"
+  },
+  {
+    "name": "IS231 Lecture 0.pdf",
+    "path": "pdfs/web lectures/IS231 Lecture 0.pdf",
+    "id": "128CwTbaW3xFWrS0m10ufR85QDBtJn07c",
+    "previewUrl": "https://drive.google.com/file/d/128CwTbaW3xFWrS0m10ufR85QDBtJn07c/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=128CwTbaW3xFWrS0m10ufR85QDBtJn07c"
+  },
+  {
+    "name": "IS231 Lecture 6.pdf",
+    "path": "pdfs/web lectures/IS231 Lecture 6.pdf",
+    "id": "1bGK4HObd0wyl8rBYR5pGizdvOIbKNd7n",
+    "previewUrl": "https://drive.google.com/file/d/1bGK4HObd0wyl8rBYR5pGizdvOIbKNd7n/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1bGK4HObd0wyl8rBYR5pGizdvOIbKNd7n"
+  },
+  {
+    "name": "Django Lecture 7.pdf",
+    "path": "pdfs/web lectures/Django Lecture 7.pdf",
+    "id": "1nIPo3HWXrYbUrpq9JmMCizpWTzS6ClbP",
+    "previewUrl": "https://drive.google.com/file/d/1nIPo3HWXrYbUrpq9JmMCizpWTzS6ClbP/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1nIPo3HWXrYbUrpq9JmMCizpWTzS6ClbP"
+  },
+  {
+    "name": "Django Lecture 3.pdf",
+    "path": "pdfs/web lectures/Django Lecture 3.pdf",
+    "id": "1U_LpHG0ebgOBpPOT_Qkiq7qOsYDF00gR",
+    "previewUrl": "https://drive.google.com/file/d/1U_LpHG0ebgOBpPOT_Qkiq7qOsYDF00gR/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=1U_LpHG0ebgOBpPOT_Qkiq7qOsYDF00gR"
+  },
+  {
+    "name": "Django Lecture 5.pdf",
+    "path": "pdfs/web lectures/Django Lecture 5.pdf",
+    "id": "11LSIcv8Kd6usuL-QWThFLnk6NulLQ-3U",
+    "previewUrl": "https://drive.google.com/file/d/11LSIcv8Kd6usuL-QWThFLnk6NulLQ-3U/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=11LSIcv8Kd6usuL-QWThFLnk6NulLQ-3U"
+  },
+  {
+    "name": "Django Lecture 1.pdf",
+    "path": "pdfs/web lectures/Django Lecture 1.pdf",
+    "id": "19_TUmKRPSGMaC_z4nF_bW7iccyqsZNH2",
+    "previewUrl": "https://drive.google.com/file/d/19_TUmKRPSGMaC_z4nF_bW7iccyqsZNH2/preview",
+    "downloadUrl": "https://drive.google.com/uc?export=download&id=19_TUmKRPSGMaC_z4nF_bW7iccyqsZNH2"
+  }
+]

@@ -1,0 +1,1008 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اتعلم بمزاج</title>
+<meta name="claude:search" content="موقع مذاكرة تفاعلي بالعربي مقسم على المواد: OOP و Statistics و Logic Design و Web. كل مادة ليها مراحل وملخص ومراجع، وفيه أسئلة بنقط. تصميمه لون لكل مادة وخط محطات.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;700&family=Plus+Jakarta+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3fd;--card:#fff;--ink:#1b1147;--mute:#6b6691;--line:#e9e3f8;--pri:#6d35d9;--pri2:#8b55ee;--deep:#4c1fa8;--soft:#f1eafe;--ok:#12805c;--bad:#c02f3c;--shadow:0 8px 24px #4c1fa812;--head:Alexandria,Tahoma,sans-serif;--body:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+:root[lang=en]{--head:"Plus Jakarta Sans","Segoe UI",sans-serif;--body:"Plus Jakarta Sans","Segoe UI",Tahoma,sans-serif}
+:root[data-theme=dark]{color-scheme:dark;--bg:#120d25;--card:#1d1638;--ink:#f0ecff;--mute:#aea6d1;--line:#362b60;--pri:#8f62ee;--pri2:#a47cf5;--deep:#3c1c85;--soft:#2a1f50;--ok:#35b98d;--bad:#ff7b86;--shadow:0 8px 24px #0004}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.7 var(--body)}
+h1,h2,h3,.head{font-family:var(--head);line-height:1.45;margin:0;font-weight:700}h1{font-size:1.55rem}h2{font-size:1.1rem}h3{font-size:1rem}
+p{margin:6px 0}a{color:var(--pri);overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit}
+button,.btn{cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:7px 15px;display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none}
+button:disabled{cursor:default;opacity:.55}button.opt:disabled{opacity:1}
+input,select{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;max-width:100%}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+.go{background:var(--c,var(--pri));border-color:transparent;color:#fff}
+.ghost{background:none;color:var(--pri)}.danger{color:var(--bad);border-color:var(--bad)}
+svg.ic{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+:root[dir=rtl] svg.flip{transform:scaleX(-1)}
+small,.mute{color:var(--mute);font-size:.82rem}small{display:block}
+
+/* sidebar */
+aside{position:fixed;inset-block:10px;inset-inline-start:10px;width:232px;border-radius:24px;background:linear-gradient(170deg,#8a4fee,#5b25c4 55%,#471c9e);color:#fff;padding:18px 12px;overflow-y:auto;display:flex;flex-direction:column;gap:2px;z-index:30}
+.brand{text-align:center;margin-bottom:12px}.brand svg{width:62px;height:48px;fill:#fff}.brand .head{font-size:1.3rem}.brand small{color:#ffd98a}
+aside nav button{width:100%;background:none;border:0;color:#e4daff;justify-content:flex-start;text-align:start;padding:8px 13px;font-size:.9rem}
+aside nav button:hover{background:#ffffff14}aside nav button.on{background:#ffffff2e;color:#fff;font-weight:700}
+.level{margin-top:auto;background:#ffffff1c;border-radius:18px;padding:12px;text-align:center}.level small{color:#e9e1ff}.level .bar{background:#ffffff30}.level .bar i{background:#7fe0ff}
+.scrim{position:fixed;inset:0;background:#0007;z-index:25}
+.shell{margin-inline-start:252px}main{max-width:1280px;margin:auto;padding:0 18px 50px}
+
+/* header */
+.top{display:flex;gap:12px;align-items:center;padding:16px 0;position:relative;flex-wrap:wrap}
+.who{display:flex;gap:10px;align-items:center;background:none;border:0;padding:0;text-align:start}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--pri2),var(--deep));color:#fff;display:grid;place-items:center;font:700 1.2rem var(--head);flex:none}
+.who b{display:block;font-family:var(--head)}
+.search{flex:1;min-width:180px;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:0 16px;color:var(--pri)}
+.search input{flex:1;min-width:0;border:0;background:none;color:var(--ink)}
+.lang{display:flex;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:4px;gap:2px;direction:ltr}
+.lang button{border:0;background:none;border-radius:30px;padding:5px 13px}.lang button[aria-pressed=true]{background:var(--pri);color:#fff}
+.round{width:44px;height:44px;border-radius:50%;padding:0;position:relative}
+.round em{position:absolute;top:-4px;inset-inline-end:-4px;background:#e83e63;color:#fff;border-radius:20px;min-width:19px;font:700 11px/19px sans-serif}
+#menu{display:none}
+.pop{position:absolute;top:74px;inset-inline-end:0;width:min(340px,100%);z-index:20;max-height:70vh;overflow:auto}
+.pop button{width:100%;margin-top:8px;justify-content:flex-start;text-align:start}
+
+/* blocks */
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow);min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+.fill{grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr))}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.title{margin:6px 0 16px}.sec{margin:26px 0 12px}
+.bar{height:8px;background:var(--line);border-radius:8px;overflow:hidden;margin:7px 0}.bar i{display:block;height:100%;background:var(--c,var(--pri))}
+.ring{width:128px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;flex:none;background:radial-gradient(closest-side,var(--card) 78%,#0000 80%),conic-gradient(var(--c,var(--pri)) var(--v),var(--line) 0);font:700 1.5rem var(--head);color:var(--ink)}
+.ring.sm{width:64px;font-size:.86rem}
+.hero{display:flex;gap:18px;justify-content:space-between;align-items:center;border-radius:24px;padding:26px 30px;color:#fff;background:linear-gradient(120deg,var(--c,#5520bd),#8d52ee);overflow:hidden;position:relative;flex-wrap:wrap}
+.hero h1{font-size:2.1rem}.hero p{color:#eee6ff}.hero .btn,.hero button{background:#fff;color:#3d1791;border:0;margin-top:10px;font-weight:700}
+.hero>svg{width:min(290px,100%);height:auto}
+.top-grid{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px}
+.center{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.stat{display:flex;gap:11px;align-items:center;text-align:start;border-radius:18px;padding:14px}
+.stat .bub{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:1.1rem;flex:none;background:var(--c)}
+.stat b{display:block;font:700 1.35rem/1.2 var(--head)}.stat span span{display:block;font-size:.8rem;color:var(--mute);line-height:1.4}
+.mid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:14px}
+.low{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.tile{padding:0;overflow:hidden;flex-direction:column;gap:0;border-radius:16px;text-align:center}
+.tile i{display:grid;place-items:center;width:100%;height:76px;background:color-mix(in srgb,var(--c) 24%,var(--card));color:var(--c);font-size:2rem}
+.tile b{margin:8px 4px}.tile .ring{margin:0 0 6px}.tile small{margin-bottom:10px}
+.item{display:flex;gap:11px;align-items:center;width:100%;text-align:start;justify-content:flex-start;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:10px 0}
+.item>span:nth-child(2){flex:1;min-width:0}
+.thumb{width:74px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--c,var(--pri)),#1b1147);color:#fff;display:grid;place-items:center;flex:none}
+.chart{width:100%;height:auto;margin-top:8px}.chart text{fill:var(--mute);font-size:11px;font-family:var(--body)}
+.badges{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px;margin-top:10px}
+.badge{text-align:center;border:1px solid var(--line);border-radius:16px;padding:12px 6px}.badge i{font-style:normal;font-size:1.8rem;display:block}.badge.locked{opacity:.55}
+.subj{border-top:5px solid var(--c)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.stage{display:flex;gap:14px;align-items:center;justify-content:flex-start;width:100%;text-align:start;padding:13px 16px;margin:9px 0;border-radius:16px}
+.stage .nm{flex:1;min-width:0}.nm b{display:block}
+.dot{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:700;border:3px solid var(--c)}
+.done .dot{background:var(--c);color:#fff}.locked.stage{background:none;border-style:dashed}.locked .dot{border-color:var(--line)}
+.box{margin:13px 0}summary{cursor:pointer;font-weight:700}
+pre{direction:ltr;text-align:left;overflow-x:auto;background:var(--bg);padding:12px;border-radius:10px;font:13px/1.6 ui-monospace,Consolas,monospace}
+.q{font-weight:700;unicode-bidi:plaintext;text-align:start;margin:0 0 10px}
+.opt{display:block;width:100%;margin:8px 0;text-align:start;unicode-bidi:plaintext}
+.ok{background:var(--ok)!important;border-color:var(--ok)!important;color:var(--card)!important}.no{border-color:var(--bad)!important;color:var(--bad)!important}
+[dir=auto]{text-align:start}
+.empty{text-align:center;padding:30px 16px;color:var(--mute);border:2px dashed var(--line);border-radius:18px}
+.empty svg.ic{width:44px;height:44px;color:var(--pri)}
+.form{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-bottom:14px}.form label{display:flex;flex-direction:column;font-size:.82rem;color:var(--mute);gap:4px;flex:1;min-width:150px}
+.form label>*{color:var(--ink);font-size:.92rem}
+.err{color:var(--bad);width:100%;margin:0}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:14px;background:#000}
+.poster{aspect-ratio:16/9;width:100%;border-radius:14px;background:linear-gradient(135deg,var(--c),#1b1147);color:#fff;flex-direction:column;border:0;font-weight:700}
+.poster svg.ic{width:48px;height:48px}
+
+/* PDF library */
+.lib{display:grid;grid-template-columns:250px minmax(0,1fr);border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card);min-height:70vh}
+.tree{background:var(--soft);border-inline-end:1px solid var(--line);padding:14px 10px}
+.tree button{width:100%;justify-content:flex-start;text-align:start;background:none;border:0;padding:6px 9px}
+.tree button.on{background:var(--pri);color:#fff}.tree button span{margin-inline-start:auto;font-size:.75rem;opacity:.75}
+.tree details{margin:3px 0}.tree summary{padding:6px 9px;list-style:none;display:flex;gap:8px;align-items:center;color:var(--c)}
+.tree .kids{margin-inline-start:14px;border-inline-start:2px solid var(--line);padding-inline-start:6px;font-size:.86rem}
+.shelf{padding:18px;min-width:0}
+.crumbs{display:flex;gap:6px;flex-wrap:wrap;color:var(--mute);font-size:.82rem}
+.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:18px;margin-top:16px}
+.doc{display:flex;flex-direction:column;gap:7px;min-width:0}
+.sheet{aspect-ratio:3/4;width:100%;position:relative;background:#fff;border:1px solid var(--line);border-radius:6px 18px 6px 6px;box-shadow:0 10px 20px #2a0d6a1a;padding:20px 16px;display:flex;flex-direction:column;gap:9px;align-items:stretch;justify-content:flex-start;overflow:hidden}
+:root[dir=rtl] .sheet{border-radius:18px 6px 6px 6px}
+.sheet i{height:6px;border-radius:6px;background:#e7e0f7;display:block}.sheet i:first-child{height:12px;width:65%;background:var(--c)}
+.sheet em{position:absolute;bottom:12px;inset-inline-start:12px;background:#d93651;color:#fff;font:700 11px/1 sans-serif;font-style:normal;padding:5px 8px;border-radius:6px}
+.doc b{overflow-wrap:anywhere;line-height:1.45}
+.reader{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--card);display:flex;flex-direction:column;height:calc(100vh - 110px);min-height:480px}
+.reader:fullscreen{border-radius:0;height:100vh}
+.rbar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:9px 12px;border-bottom:1px solid var(--line);background:var(--soft)}
+.rbar button,.rbar .btn{padding:6px 10px}.rbar .name{flex:1;min-width:120px;font-weight:700;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.rbar input{width:60px;text-align:center;padding:5px}
+.rbody{flex:1;display:flex;min-height:0}
+.thumbs{width:128px;overflow-y:auto;border-inline-end:1px solid var(--line);padding:10px;flex:none}
+.thumbs button{flex-direction:column;width:100%;margin-bottom:10px;padding:5px;gap:3px;min-height:126px}.thumbs canvas{width:100%;height:auto;background:#fff}
+.thumbs button.on{border:2px solid var(--pri);background:var(--soft)}
+.stagebox{flex:1;overflow:auto;background:#554d72;padding:18px;direction:ltr;text-align:center;min-width:0}
+.stagebox canvas{background:#fff;box-shadow:0 6px 30px #0007;display:block;margin:auto}
+.stagebox iframe{width:100%;height:100%;border:0;background:#fff}.stagebox p{color:#fff}
+
+@media(max-width:1100px){.mid,.low,.top-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){
+aside{inset-block:0;inset-inline-start:0;border-radius:0;transform:translateX(-105%);transition:transform .2s}
+:root[dir=rtl] aside{transform:translateX(105%)}
+body.nav aside,:root[dir=rtl] body.nav aside{transform:none}
+.shell{margin:0}main{padding:0 12px 40px}#menu{display:inline-flex}
+.who>span:last-child{display:none}.search{order:9;flex-basis:100%;padding-block:2px}
+.lib{grid-template-columns:minmax(0,1fr)}.tree{border:0;border-bottom:1px solid var(--line);max-height:260px;overflow:auto}
+.thumbs{display:none}.hero{padding:20px}.hero>svg{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* polish */
+body{background:radial-gradient(90% 420px at 50% 0,var(--soft),transparent) no-repeat,var(--bg)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);padding:12px 0;margin-bottom:6px}
+.tools{display:flex;gap:8px;align-items:center}:root[dir=ltr] .tools{order:-1}
+.lang button{min-width:38px;font-weight:700}.search,.lang,.top .round{min-height:44px}
+.search:focus-within{border-color:var(--pri);box-shadow:0 0 0 3px var(--soft)}
+.card{border-radius:18px;box-shadow:0 2px 10px #4c1fa80d}
+button,.btn{transition:background-color .15s,border-color .15s}
+button:not(:disabled):hover,.btn:hover{border-color:var(--pri2)}aside nav button:hover{border-color:transparent}
+#mode .sun,:root[data-theme=dark] #mode .moon{display:none}:root[data-theme=dark] #mode .sun{display:block}
+@media(max-width:860px){.top{gap:8px}:root[dir=rtl] .tools{margin-inline-start:auto}:root[dir=ltr] .tools{margin-inline-end:auto}}
+@media(max-width:380px){.who{display:none}}
+.libtools{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;margin-block:12px 18px}.libtools input[type=search]{flex:1 1 220px;width:auto;min-height:46px;margin:0}.libtools button{flex:0 0 auto;min-height:46px}.libtools p{flex-basis:100%}
+/* PDF reader */
+main:has(.reader){padding-bottom:8px}
+.reader .rbar{flex-wrap:nowrap;overflow-x:auto;padding:6px 10px}
+.reader .rbar>button:first-child{flex:none}
+.reader.native .stagebox{padding:0;background:#fff;overflow:hidden}
+.reader.native .stagebox iframe{display:block}
+.reader:fullscreen,.reader.max{height:100vh!important;width:100vw;border:0;border-radius:0}
+.reader.max{position:fixed;inset:0;z-index:100}
+</style></head><body>
+<aside><div class="brand"><svg viewBox="0 0 64 50" aria-hidden="true"><path d="M32 46C20 40 17 24 32 2c15 22 12 38 0 44zM29 47C14 47 5 36 3 18c15 2 24 12 26 29zM35 47c15 0 24-11 26-29-15 2-24 12-26 29z"/></svg><div class="head" id="bname"></div><small id="btag"></small></div><nav id="nav"></nav><div class="level" id="level"></div></aside>
+<div class="scrim" id="scrim" hidden></div>
+<div class="shell"><main><header class="top"><button class="round" id="menu" type="button"></button><button class="who" id="me" type="button"><span class="avatar" id="avatar"></span><span><small id="hello"></small><b id="uname"></b></span></button><label class="search" id="si"><input id="q" type="search"></label><button class="round" id="bell" type="button"></button><div class="tools"><div class="lang" role="group" aria-label="Language / اللغة"><button type="button" id="ar" lang="ar" aria-label="العربية">ع</button><button type="button" id="en" lang="en" aria-label="English">EN</button></div><button class="round" id="mode" type="button"><svg class="ic moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="ic sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg></button></div><div class="card pop" id="pop" hidden></div></header><div id="v"></div></main></div>
+<script>
+/* ===== Original educational content (unchanged) ===== */
+// Q(question, options, correctIndex, why, code)
+const Q=(q,o,a,w,c)=>({q,o,a,w,c});
+const S=[
+["Introduction","1 – 4",["الـ paradigm طريقة لتنظيم الكود. Imperative = إزاي، Declarative = إيه.","الـ OOP بيجمع الداتا والدوال في class وبيخبي التفاصيل."],[
+Q("C++ was designed with which features in mind?",["Safety and garbage collection","Readability and ease of learning","Interoperability across platforms","Efficiency, flexibility, low-level support"],3,"C++ هدفها الكفاءة والمرونة."),
+Q("Python was designed with which features in mind?",["Safety and runtime checks only","Readability, simplicity, garbage collection","Low-level memory control","Embedded systems first"],1,"البساطة وسهولة القراءة."),
+Q("C++ is most suitable for…",["Systems, embedded, games","Mobile web apps","Only AI apps","Only GUI apps"],0,"تطبيقات low-level والأداء العالي.")]],
+["Structures","5 – 9",["struct الأعضاء فيها public افتراضياً، و class الأعضاء private.","-> معناها (*p). وبتستخدم مع pointer."],[
+Q("الـ default access في struct؟",["private","public","protected"],1,"public."),
+Q("أي سطر يساوي (*p).price؟",["p.price","p->price","*p.price"],1,"arrow operator.")]],
+["Pointers","10، 11",["p2 = p1 بينسخ العنوان، و *p2 = *p1 بينسخ القيمة.","new على الـ heap، ولازم delete أو delete[]."],[
+Q("What is the type of grid[0]?",["int*","int","int**","int[][]"],0,"كل عنصر pointer لـ int.","int** grid = new int*[3];\nfor (int i=0;i<3;i++) grid[i] = new int[4]{i,i+1,i+2,i+3};"),
+Q("كام int اتحجز على الـ heap في الكود اللي فوق (grid)؟",["3","4","7","12"],3,"3 × 4 = 12."),
+Q("Which creates a pointer to a string on the heap? (1) string s=\"Hi\"; (2) string *s = new string(\"Hi\");",["Neither","1 only","2 only","Both"],2,"new هي اللي بتحجز على الـ heap.")]],
+["OOP I","اتشرحت في الفيديوهات اللي قبلها",["الـ constructor نفس اسم الكلاس ومن غير return type.","الشائع: الـ data تبقى private."],[
+Q("A constructor:",["Is always private","Takes two arguments","Returns void","Has the class name"],3,"نفس اسم الكلاس."),
+Q("Two methods can share a name if they have…",["Never","Different return types only","Different parameter lists","Same parameters"],2,"overloading بالـ signature."),
+Q("Common practice in OOP:",["All public","Private member functions","Private data members","Public data members"],2,"encapsulation."),
+Q("Rectangle getRectangle(); returns…",["A pointer","A reference","A copy (by value)","An address"],2,"من غير * أو & يبقى نسخة.")]],
+["OOP II","12 – 14",["7 خصائص: Identity, Classification, Abstraction, Encapsulation, Inheritance, Polymorphism, Genericity.","استخرج الـ classes من الأسماء في وصف المشكلة."],[
+Q("+ setHeight(h : double) : void معناها",["Public method, double parameter, no return","Public attribute","Private method returns double","Private attribute"],0,"+ يعني public."),
+Q("A UML class diagram does not contain:",["Method bodies","Class name","Method names","Field names"],0,"التنفيذ مش بيظهر."),
+Q("Suitable attributes for Book in a shipping app?",["Paper type, cover, price","Length, width, height, weight","Title, author, ISBN","Title, author, price"],1,"الشحن يهمه الأبعاد والوزن."),
+Q("Acceptable inheritance?",["Fish → Mammal → Animal","Animal → Mammal → Fish","Mammal → Animal and Fish → Animal","Mammal → Fish → Animal"],2,"السهم من الابن للأب.")]],
+["OOP III","15 – 18",["الـ constructor بتاع base الأول وبعدين derived، والـ destructor بالعكس.","Is-A وراثة، و Has-A composition."],[
+Q("class B : public A، و B(int) مش بينادي A صراحة. إيه اللي بيحصل؟",["compile error دايماً","A() بيتنادى الأول","B بس"],1,"بيتنادى الـ default constructor بتاع A لو موجود."),
+Q("A Circle has a Point. العلاقة؟",["Inheritance","Composition"],1,"Has-A.")]],
+["Virtual & Friend","19 – 22",["virtual = dynamic binding حسب نوع الـ object. من غيرها حسب نوع الـ pointer.","friend مش بتتورث ومش متبادلة."],[
+Q("onClick is not virtual. What runs?",["Button::onClick","Compiler error","Component::onClick","Both"],2,"static binding.","Component* c = new Button(); // Button : Component\nc->onClick();"),
+Q("draw() is virtual. Which code needs dynamic binding?",["Button* c = new Button(); c->draw();","Component* c = new Button(); c->draw();","Component c = Button(); c.draw();"],1,"pointer من الأب على object ابن."),
+Q("Which code causes slicing?",["Button* c = new Button();","Component* c = new Button();","Component c = Button();"],2,"نسخ by value في object من الأب."),
+Q("If draw() = 0 in Component, what is NOT true?",["Cannot instantiate Component","Concrete children must implement draw","Component is abstract","draw() cannot return a value"],3,"pure virtual ممكن ترجع قيمة."),
+Q("Box::width is protected. A non-friend show(Box b) prints b.width:",["Compiles","Fails to compile"],1,"protected مش متاح من بره."),
+Q("ClassA* p = new ClassC(); p->method1(); (virtual في A)",["ClassA","ClassB","ClassC","Error"],2,"dynamic binding.")]],
+["Slicing & UML","23 – 26",["Slicing بيحصل مع النسخ by value، مش مع pointer أو reference.","UML: ‎- private و # protected و + public."],[
+Q("d.display() يطبع إيه؟ (display virtual)",["نسخة Derived","نسخة Base"],1,"d اتقطع وبقى Base.","Base d = Derived(45, 54);\nd.display();"),
+Q("# في UML معناها",["private","protected","public"],1,"# = protected.")]],
+["static, Copy, Destructors","27 – 32",["Rule of Three: destructor و copy constructor و copy assignment.","الـ base destructor لازم virtual لو هتمسح بـ base pointer."],[
+Q("Base* p = new Derived(); delete p; (مفيش virtual، الترتيب Base ← Mid ← Derived)",["BMDb","BMDbmd","BMDdmb","BMDmb"],0,"المتوقع في الامتحان BMDb، وتقنياً دا undefined behavior."),
+Q("نفس الكود بس ~Base() بقت virtual:",["BMDb","BMDbmd","BMDdmb","BMDmb"],2,"الكل بيتنادى بعكس البناء."),
+Q("لو شلنا public من الوراثة:",["BMDb","BMDdmb","BMDmb","Compilation error"],3,"مينفعش Derived* يتحول لـ Base* مع private inheritance.")]],
+["Templates","33 – 35",["الـ compiler بيولد نسخة لكل نوع.","variadic: لازم base case."],[
+Q("cout << add('a', 3);",["100","d","A","Error"],1,"T = char، و 97+3 = 100 = 'd'.","template<typename T> T add(T n){return n;}\ntemplate<typename T, typename... R> T add(T f, R... r){return f + add(r...);}"),
+Q("لو بقت return add(rest...) + first; يبقى add(\"Salam \"s, \"Alikom \"s) بيطبع",["Salam Salam","Salam Alikom","Alikom Salam","Error"],2,"الترتيب اتعكس.")]],
+["Recursion","36 – 40",["لازم base case و recursive case.","Tail recursion: النداء آخر عملية."],[
+Q("RecursiveFact(4) = ?",["10","16","24","120"],2,"4×3×2×1."),
+Q("Hanoi بـ 4 أقراص محتاج كام حركة؟",["7","8","15","16"],2,"2^n − 1.")]],
+["Backtracking + STL","41 – 44",["اختار، جرّب، ولو فشل الغي الاختيار.","N-Queens ملوش حل لـ N = 2 أو 3."],[
+Q("Backtracking step:",["if (col >= N) return true;","board[i][col] = 1;","if (solveNQ(board,col+1)) return true;","board[i][col] = 0;"],3,"إلغاء الاختيار."),
+Q("Base case:",["if (col >= N) return true;","board[i][col] = 1;","board[i][col] = 0;"],0,"كل الأعمدة اتملت."),
+Q("N values with a solution:",["2,3,4","1,4,5","1,2,3","3,4,5"],1,"2 و 3 ملهمش حل."),
+Q("أي container يشتغل مع iter + 1؟",["queue","list","set","deque"],3,"random access iterator."),
+Q("vector{10,20,30}: *iter++ ثم *(iter+1) ثم *--iter",["10 20 20","10 30 10","10 30 20","10 20 30"],1,"iter بيقف على 20 وبعدين يرجع."),
+Q("set<int> في الذاكرة:",["Array","Hash buckets","Linked list","Balanced BST"],3,"set شجرة، و unordered_set hash."),
+Q("Invalid lambda?",["[](){}();","[=]{};","[&]{return \"hi\";};","All valid"],3,"كلهم valid.")]]];
+const Y="https://youtube.com/playlist?list=",G="https://drive.google.com/drive/folders/";
+const R=[["بلاي ليست OOP",Y+"PLdsEclnp1QZc&si=1kE3JoGLA2hiwqBN"],["درايف الدفعة OOP",G+"1PNRtdzha9pLiXZcDX-6oz-pRzjJr3vWu"],["ملخصات الدفعة","https://fcaisummaries.vercel.app/2nd-year/web"],["بلاي ليست الإحصاء",Y+"PLYLDXN4mMc_8&si=4gr0wx0XWbUQI3t8"],["درايف State 2",G+"1CeE4Fw1i0RAnAEgi9HfhkQ-sIyR_Yr4W?usp=drive_link"],["بلاي ليست Logic Design",Y+"PLGgyE9qR0TCc&si=mbkP1f_DU72m1et_"],["درايف Logic",G+"1CENe1B6l4ZbrCtjIfrF1p8Sm13OwZrEz?usp=drive_link"],["Notion الويب","https://app.notion.com/p/Web_Technology_2026_TA-Amani-Adel-3128b1ada1c8805dbaa1c50d602fd24b"],["سكاشن الويب",Y+"PLBcOV2jq_2hJeBAmA_Nzwj2DRHji1GiOy&si=9DsCOV2gNzDNy_J0"],["درايف الويب",G+"1hf26Ey_kx33eZevzR92CX27hu3X5C2D6?usp=drive_link"]];
+const lec=(n,v)=>['المحاضرة '+n,v,[],[]];
+const stats="1|2، 3|4|5، 6، 7|8، 9، 12، 13، 14|10، 11|15، 16|17، 18|19|19 (تكملة)|20|20 (تكملة)|21، 22|23|24، 25|26|27|28، 29، 30|31، 32|33|34|38".split('|').map((v,i)=>lec(i+1,v));
+const logic="مقدمة:1|Codes:2، 3، 4|Logic Gates:5|Boolean Functions:6، 7|Karnaugh Map:8، 9، 10|Tabular Method:11، 12|NANDs & NORs:13|Combinational Circuits:14، 15، 16|Arithmetic Circuits:17، 18، 19|مراجعة الميد:20، 21، 22، 23|Decoders & Encoders:24|Multiplexers:25|Latches & Flip Flops:26|Sequential Analysis:27|Sequential Design:28|State Reduction:29|Sequential Examples:30، 31|Registers:32|Counters:33|Ripple Counters:34".split('|').map(x=>{const[n,v]=x.split(':');return[n,v,[],[]]});
+const M=[{n:'OOP',c:'#0f6e62',S,R:R.slice(0,3)},{n:'Statistics',c:'#8a3b8f',S:stats,R:R.slice(3,5)},{n:'Logic Design',c:'#b4541f',S:logic,R:R.slice(5,7)},{n:'Web',c:'#2457b3',S:[],R:[R[2],...R.slice(7)]}];
+// أسئلة من الملفات: سؤال|الصح|غلط|غلط|الشرح
+const P=t=>t.trim().split('\n').map((l,n)=>{const a=l.split('|'),w=a.pop(),q=a.shift(),r=a.shift(),k=n%(a.length+1);a.splice(k,0,r);return Q(q,a,k,w)});
+const add=(S,name,src,sum,qs)=>S.push([name,src,sum,P(qs),1]);
+add(S,'امتحان 2009 (Java)','Final 2009',['Interface بيتنفذ بـ implements. Abstract class ماينفعش تعمل منه object.'],`
+class CosFunction extends RealFunction (interface) — النتيجة؟|خطأ compile، لازم implements|صحيح|خطأ وقت التشغيل بس|الكلاس يورث interface بـ implements.
+الـ interface فيه double value(double) والكلاس كتب int value(int). هل نفذه؟|لا، الـ signature مختلفة|أيوه، بـ overloading|أيوه، int بيتحول لـ double|ده overload مش تنفيذ.
+new RealFunction() لما RealFunction يكون interface؟|خطأ compile|بيعمل object فاضي|بيرجع null|مينفعش تعمل object من interface.
+اسم Shape مكتوب italic في الـ UML. معناه؟|abstract class|final class|static class|الـ italic معناه abstract.`);
+add(stats,'مفاهيم أساسية','ملف Theoretical',['Descriptive: تلخيص وعرض. Inferential: استنتاج عن population من sample.','Parameter للـ population و Statistic للـ sample.'],`
+A numerical measure describing a sample is a…|statistic|parameter|variable|Parameter للـ population.
+Data for monthly sales during 2013 is…|time-series|cross-sectional|categorical|نفس المتغير على مدار الزمن.
+Testing every 1000th bag is which sampling?|Systematic|Simple random|Stratified|كل عنصر رقم n.
+Names or labels that identify an attribute use which scale?|Nominal|Ordinal|Ratio|مجرد أسماء من غير ترتيب.`);
+add(stats,'المقاييس العددية والبيانات المجمعة','ملفات Numerical و Grouped',['عدد الفئات k: أول k يحقق 2^k ≥ n. عرض الفئة = المدى ÷ k مقرب لفوق.','Median و Mode مش بيتأثروا بالـ outliers.'],`
+Which is NOT sensitive to extreme values?|Median|Mean|Range|الوسيط بيعتمد على القيم اللي في النص.
+n = 30. عدد الفئات k؟|5|4|6|2^5 = 32 ≥ 30.
+Range = 34 و k = 5. عرض الفئة؟|7|6|6.8|6.8 بتتقرب لفوق.
+Ogive بيترسم بين إيه؟|Upper limits و cumulative frequency|Midpoints و frequency|Classes و relative frequency|الـ polygon هو اللي بالـ midpoints.`);
+add(stats,'التوزيع الطبيعي','ملف Normal Distribution',['Z = (X − μ) / σ','68% و 95% و 99.7% داخل 1 و 2 و 3 انحراف معياري.'],`
+X ~ N(μ=30, σ=4). P(X < 40) = ?|0.9938|0.9772|0.0062|Z = 2.5.
+X ~ N(30, σ=4). P(30 < X < 35) = ?|0.3944|0.8944|0.1056|Z من 0 لـ 1.25.
+N(4, 0.09): المقبول من 3.5 لـ 4.4. من 500 كام مقبول؟|430|454|475|σ = 0.3 والمساحة 0.8607.
+μ=500, σ=100, score 585. Z = ?|0.85|1.85|0.085|(585 − 500) / 100.`);
+add(stats,'العينات والاستدلال','ملف Sampling + Final 2014',['Central Limit Theorem: لما n تكبر (غالباً فوق 30) توزيع المتوسط يقرب من الطبيعي.','Finite population correction لو n/N > 0.05.'],`
+The standard error of the mean decreases when…|n increases|n decreases|x increases|SE = σ/√n.
+A sampling distribution is the distribution of…|a sample statistic|a population parameter|any variable|زي توزيع x̄.
+98% CI, margin 1, σ = 2.6. n = ?|37|36|26|(2.326×2.6)² = 36.6 وتتقرب لفوق.
+Left-tailed test: علامة H1؟|<|>|≠|الطرف الشمال.
+n=300, x=156, H0: p=0.64. Z ≈ ?|−4.33|−1.96|4.33|p̂ = 0.52 فنرفض H0.`);
+const W=M[3].S,X='Final Web 2021';
+add(W,'HTTP',X,['HTTP شغال فوق TCP على port 80.','أول سطر في الطلب request line وفي الرد status line.'],`
+Page with 4 JPEG images and HTML text has how many objects?|5|1|4|الصفحة نفسها + 4 صور.
+HTTP uses which service on port 80?|TCP|UDP|SMTP|اتصال موثوق.
+Which status code pair is wrong?|304 – Not Found|200 – OK|301 – Moved Permanently|304 معناها Not Modified.
+Which is more secure?|POST over GET|GET over POST|Both equal|GET بيحط البيانات في الـ URL.
+The Expires header is…|a response header for time-based caching|a request header for caching|a content-type header|السيرفر بيبعته.`);
+add(W,'HTML و CSS',X,['Rule = selector + declarations. Declaration = property: value.'],`
+In CSS, "color:red" is a…|declaration|selector|value|property مع value.
+Which pseudo-class matches the element under the mouse?|:hover|:active|:visited|hover يعني الماوس فوقه.
+Which has the LOWEST priority: inline, internal, or browser default?|browser default|inline|internal|الـ inline أولويته عالية.
+<link rel="stylesheet" href="style.css"> is…|external CSS|internal CSS|inline CSS|ملف منفصل.`);
+add(W,'JavaScript',X,['== بتحول النوع، === لأ.','filter بيرجع العناصر اللي الشرط فيها true، و map بيرجع array جديدة.'],`
+"40" + 6 returns…|"406"|46|Error|دمج نصوص.
+x="20", y=10. x+y, x-y = ?|"2010", 10|30, 10|"2010", NaN|الطرح بيحول لرقم.
+Select numbers < 10 from an array:|arr.filter(v => v < 10)|arr.map(v => v < 10)|arr.filter(v < 10)|filter.
+function f(...n): ... is called…|rest parameter|spread parameter|arguments parameter|بتجمع الباقي في array.
+isNaN(undefined) returns…|true|false|undefined|undefined بيتحول NaN.
+const x = {}; x = {} will…|throw an error|work|return undefined|مينفعش تعيد إسناد const.`);
+add(W,'Python',X,['[] قيمتها False. الـ set من غير ترتيب ولا index.'],`
+lst=[[15,6],[10,30,20]]; lst.sort() → ?|[[10,30,20],[15,6]]|[[6,15],[10,20,30]]|[[15,6],[10,30,20]]|بيقارن أول عنصر.
+Duplicate key "mobile" in a dict literal?|آخر قيمة بتكسب|أول قيمة بتكسب|Error|المفتاح مش بيتكرر.
+x = ("a","b") is a…|tuple|list|set|أقواس عادية.`);
+add(W,'Django',X,['Django بيستخدم MVT: Models و Views و Templates.'],`
+Django is based on…|MVT|MVC|MVVM|Model View Template.
+Which command creates migration files?|makemigrations|migrate|startapp|migrate بيطبقها.
+{{ name }} in a template…|is replaced by the variable value|prints {{ name }}|is a comment|متغير.`);
+add(W,'Midterm 2022','Midterm Web 2022',['403: السيرفر شغال بس مفيش صلاحية. HTTPS على TCP port 443.'],`
+"Server Error 403" means…|insufficient permission on the file|file not found|invalid interpreter path|403 Forbidden.
+In a URL, which part is the computer holding the information?|Host|Path|Protocol|اسم الجهاز.
+The full name of the resource in a URL is the…|Path|Host|Protocol|المسار.
+HTTPS uses…|TCP on port 443|TCP on port 80|HTTPS on port 443|HTTPS فوق TCP.
+An HTTP request contains…|Method, header, body|Method, URL, version|URL, headers, body|حسب إجابة النموذج.
+The "Referer" header identifies…|the URL clicked to reach the page|the client browser|the preferred language|الصفحة اللي جيت منها.
+Which element creates an unordered list?|ul|ol|li|li هو العنصر نفسه.
+A headless browser is a browser without…|a graphical user interface|a head element|an iframe|شغال من غير واجهة.
+Which increases space inside an element around its content?|padding|margin|rowspan|margin بره العنصر.
+Who is known as the father of the WWW?|Tim Berners-Lee|Robert Cailliau|Charles Babbage|اخترع الويب.`);
+add(stats,'Midterm 2022','Midterm Stats 2022',['للـ grouped data استخدم midpoints. Finite population correction لو n/N > 0.05.','البيانات: 0-<1:31، 1-<2:57، 2-<3:26، 3-<4:14، 4-<5:6، 5-<6:3 (n=137).'],`
+All nominal data may be treated as ordinal. (T/F)|False|True|الـ nominal مالوش ترتيب.
+Mean 75, σ 10, bell shaped: ~95% between 55 and 95. (T/F)|True|False|μ ± 2σ.
+Increasing the confidence level narrows the interval. (T/F)|False|True|بيوسعه.
+500 accounts, sample mean $500. Estimated total?|$250,000|$25,000|$500,000|500 × 500.
+Sampling from each identifiable subgroup is…|stratified|cluster|systematic|من كل طبقة.
+Appointments data (n=137): mean = ?|1.887|1.667|1.500|258.5 / 137.
+Appointments data: median = ?|1.667|1.887|1.657|1 + (69−31)/(88−31).
+Appointments data: variance = ?|1.430|1.468|4.155|194.49 / 136.
+μ=350, σ=45. P(X < 320) = ?|0.2514|0.7486|0.0174|Z = −0.67.
+μ=350, σ=45, n=40. P(X̄ > 335) = ?|0.9826|0.6293|0.0174|Z = −2.11.
+N=400, n=50, x̄=1.86, σ=0.5. 99% CI?|[1.689, 2.030]|[1.678, 2.042]|[1.706, 2.014]|Z=2.575 مع correction.
+Samples of size 3 from 4 items without replacement?|4|3|6|4C3.
+Sampling error for sample (5,7,8), population 5,7,8,12?|−1.33|1.33|−0.33|6.67 − 8.`);
+add(logic,'Midterm 2022','Midterm Logic 2022',['اتحقق من التبسيط بالـ K-map أو Tabular method.'],`
+6514 − 6248 بالـ BCD = ?|0010 0110 0110|0010 0111 0110|0011 0110 0110|الناتج 266.
+تبسيط F = XY + YZ + XY' كـ SoP؟|X + YZ|XY + Z|X + Y|XY + XY' = X.
+نفس الدالة كـ PoS؟|(X+Y)(X+Z)|(X+Y)(Y+Z)|X(Y+Z)|توزيع X + YZ.
+F = ABC + A'CD + AB'CD + ABC'D. الـ minterms؟|3,7,11,13,14,15|3,7,11,12,14,15|1,7,11,13,14,15|فك كل term.
+نفس الدالة مع d(0,8,9) بعد التبسيط؟|CD + AD + ABC|CD + AB|AD + BC|الـ don't care 9 بيساعد في AD.
+Delay: NOT=2, AND=10, OR=10, NAND=12. دائرة الامتحان: أطول مسار NAND ثم AND ثم NAND؟|34 ns|22 ns|24 ns|12 + 10 + 12.`);
+add(logic,'Midterm 2021 (Codes)','Midterm Logic 2021',['في 8 4 -2 -1 الأوزان ممكن تكون سالبة.'],`
+(2.5) بالـ BCD؟|0010.0101|10.101|1000.1010|كل رقم في 4 bits.
+(01011010) بكود 7421 بالعشري؟|59|95|74|0101=5 و 1010=9.
+Binary 110 بالـ Gray code؟|101|010|111|XOR كل bit مع اللي قبله.
+(25) بكود 84-2-1؟|01101011 (None of the listed)|01101100|01111011|2=0110 و 5=1011.`);
+add(S,'Midterm 2010 (Java)','Midterm CS213 2010',['Overriding: نفس الـ signature في class ابن. Overloading: نفس الاسم و parameters مختلفة.'],`
+UML: + setHeight(h : double) : void|public method, double parameter, no return|public attribute|private method returning double|+ يعني public.
+A UML class diagram does not contain…|method bodies|the class name|field names|التصميم من غير تنفيذ.
+String s = new String("Hi"); و String s = "Hi"; مين بيعمل reference؟|الاتنين|الأول بس|التاني بس|الاتنين references.
+ClassC extends ClassB extends ClassA. ClassA x = new ClassC(); x.method1(); بينفذ method مين؟|ClassC|ClassA|ClassB|late binding حسب نوع الـ object.
+public Rectangle getRectangle() in Java returns…|a reference to a Rectangle object|a copy of all its values|a drawing|Java بترجع reference.
+إيه اللي بيتحدد وقت التشغيل؟|overriding|overloading|الاتنين|overloading بيتحدد في compile time.
+super بتستخدم عشان…|توصل لأعضاء الأب|تشير لنفس الـ object كنوعه الحالي|تعمل object جديد|this للحالي و super للأب.
+الـ class في Java يقدر…|implements أكتر من interface|extends أكتر من abstract class|يعمل new لـ interface|وراثة class واحد بس.`);
+add(stats,'Quiz 2 Model C (اختبار الفروض)','Quiz Stat 2 Fall 2024',['Supplier A: n=13, x̄=1200, s=150. Supplier B: n=16, x̄=1150, s=200. α = 0.10.','Shoppers: μ=9 دقايق، n=24, x̄=7.5, s=3.2, α=0.05.'],`
+Suppliers: is σA less than σB? H0 / Ha?|H0: σA ≥ σB; Ha: σA < σB|H0: σA = σB; Ha: σA ≠ σB|H0: μA = μB; Ha: μA ≠ μB|السؤال عن التباين و less than.
+Test type for that problem?|Lower tailed|Two tailed|Upper tailed|Ha فيها <.
+F statistic (s_A=150, s_B=200)?|0.5625|0.75|1.778|150² / 200².
+Critical value (df 12, 15)?|0.475|2.017|−1.314|1 / F(0.10, 15, 12).
+Conclusion?|Fail to reject H0: no evidence σA < σB|Reject H0: σA < σB|Reject H0: means differ|0.5625 > 0.475.
+Shoppers: H0 / Ha?|H0: μ = 9; Ha: μ ≠ 9|H0: μ ≥ 9; Ha: μ < 9|H0: μ ≤ 9; Ha: μ > 9|equivalent يعني طرفين.
+Shoppers: critical values?|±2.069|±1.714|35.172|t بـ df = 23.
+Shoppers: test statistic?|−2.296|−0.717|2.907|(7.5−9)/(3.2/√24).
+Shoppers: conclusion?|Reject H0: mean differs from 9|Fail to reject H0|Mean is greater than 9||−2.296| > 2.069.`.replace('|−2.296| > 2.069','2.296 أكبر من 2.069'));
+add(logic,'Quiz 2022 Model A','Quiz Logic 2022',['F = ABC\' + B\'CD\' + BCD + ACD\' + A\'B\'C + A\'BC\'D. بالـ MUX 8×1: الـ selectors هي ABC والـ data هي D.'],`
+T flip flop, T = 0: Q(t+1) = ?|Q(t)|0|Q'(t)|مفيش تغيير.
+T flip flop, T = 1: Q(t+1) = ?|Q'(t)|1|Q(t)|toggle.
+Master-slave D FF: clock = 0، مين شغال؟|Slave|Master|الاتنين|الـ master شغال لما clock = 1.
+minterms بتاعة F؟|2,3,5,7,10,12,13,14,15|1,2,4,5,6,7|0,1,2,3,5,6,7,10|فك كل term.
+MUX 8×1: الـ selectors؟|ABC|AB|BCD|3 selectors.
+I0 = ?|0|1|D|m0 و m1 مش موجودين.
+I1 = ?|1|0|D'|m2 و m3 موجودين.
+I2 = ?|D|D'|1|m5 بس.
+I3 = ?|D|D'|0|m7 بس.
+I4 = ?|0|1|D|m8 و m9 مش موجودين.
+I5 = ?|D'|D|1|m10 بس.
+I6 = ?|1|0|D|m12 و m13.
+I7 = ?|1|D|D'|m14 و m15.
+JK excitation: Q من 0 لـ 1؟|J=1, K=X|J=0, K=X|J=X, K=1|set أو toggle.
+JK excitation: Q من 1 لـ 0؟|J=X, K=1|J=1, K=X|J=X, K=0|reset أو toggle.`);
+add(W,'Final 2021 (باقي الأسئلة)',X,['أسئلة إضافية من امتحان Final 2021.'],`
+Which tag holds CSS rules inside head?|style|script|css|internal CSS.
+Where does page JavaScript run?|User's browser|Web server|Netscape servers|client side.
+Change the HTML of id="demo":|document.getElementById("demo").innerHTML = "Hi"|#demo.innerHTML = "Hi"|document.getElement("p").innerHTML = "Hi"|by id.
+var x=20; while(x<10){print("Hello"); x*=2;} كام مرة؟|0|1|Infinity|الشرط false من الأول.
+نفس الـ loop و x=5؟|1|0|2|5 ثم 10.
+Which is NOT an error in JavaScript?|Division by zero|Missing brackets|Syntax error|بيرجع Infinity.
+HTML DOM objects are organized as a…|hierarchy|queue|class list|شجرة.
+Python: name2 = name1 (object)|id(name1) == id(name2)|two objects|error|نفس الـ object.
+An optional item between host and path after a colon:|port number|protocol|query|زي :80.
+Operator to check an object property:|in|=|List|"a" in obj.
+Permission to use a resource is…|authorization|authentication|validation|authentication لإثبات الهوية.
+A lock icon in the browser means…|HTTP over TLS|HTTP over plain TCP|UDP|HTTPS.
+The del element…|strikes through the text|removes it from the document|hides it|خط على النص.
+var w="console.log('document.writeln(x);')"; eval(w);|prints document.writeln(x); in console|prints 13|writes 13 to page|اللي جوه string.
+const f=(a,b)=>a+b+5; f(3,4)?|12|7|syntax error|3+4+5.
+def f(**p): print(p["name"]); f(name="Ahmed", age=10)|Ahmed|Ahmed 10|Error|kwargs dictionary.
+(lambda x: x/20)(100) = ?|5.0|100/20|Error|القسمة بترجع float.
+function func(x){console.log(typeof x, arguments.length)}; func(1,"1")|number 2|string 2|number 1|x أول argument.
+func() بنفس الدالة؟|undefined 0|ReferenceError|undefined undefined|مفيش arguments.
+const x={}; x.name="A"; |works|throws error|x stays empty always|التعديل مسموح، إعادة الإسناد لأ.
+JavaScript is statically typed. (T/F)|False|True|dynamic.
+200 == "200" true and 200 === "200" false. (T/F)|True|False|=== بتقارن النوع.
+A Python set is unordered and indexed. (T/F)|False|True|مفيش index.
+{1,2,3}.pop() always removes 3. (T/F)|False|True|عشوائي من ناحية الترتيب.`);
+add(W,'Midterm 2022 (الجزء التاني)','Midterm Web 2022',['باقي أسئلة Midterm 2022.'],`
+A repository of information linked together worldwide:|WWW|HTTP|HTML|الويب.
+The standard for specifying any information on the Internet:|URL|UUI|RLU|عنوان المورد.
+A cookie is created by…|Server|Client|Host|السيرفر بيبعتها.
+Tool to show a request, its headers and response:|Browser developer tools|Incognito mode|Command line inspector|Inspect.
+Sending data in the URL is done by…|GET request|POST request|GET response|query string.
+Status code 200 denotes a successful response. (T/F)|True|False|200 OK.
+An HTTP response content type denotes…|media type of the content|image size|text size|زي text/html.
+403 with authorization means…|reachable but user not authorized|not reachable|no content available|Forbidden.
+The HTML DOM is not useful in…|none of the listed uses|navigating elements|accessing elements|مفيد في الكل.
+To change text size you can use…|style font-size or heading elements|b element|em element|سؤال متعدد الإجابات.
+To display bold text you can use…|b or strong|em or i|del or u|strong و b.
+CSS can be defined…|internally, inline or in an external file|only inline|only in body|تلات طرق.
+A CSS rule-set consists of…|selector and declaration(s)|selector and value|selector and property|selector { declarations }.
+Difference between opening and closing tags:|closing tag has /|opening tag has /|no difference|زي </p>.
+Correct hyperlink:|<a href="www.google.com">google</a>|<a link="www.google.com">google</a>|<a>www.google.com<google/a>|href.
+div tags are used for…|creating sections|adding headings|adding titles|تقسيم الصفحة.
+Correct way to set background color:|<body style="background-color: green;">|<body color="green">|<body bg-color="green">|باستخدام style.
+Which tag adds a header cell in a table?|th|theader|header|table header.
+Correct way to insert an image:|<img src="x.png" alt="pic">|<img href="x.png">|<image src="x.png">|src و alt.
+An environment using HTML/CSS-like UI without web engines:|Flutter|Puppeteer|Firefox|حسب نموذج الإجابة.
+A webview is…|a native app rendering a web page|a single-tab browser|a web interface browser|جوه تطبيق.
+Content not directly displayed goes in…|head|body|html|meta و title.
+Numbered list:|ol|ul|dl|ordered list.
+Valid colour code:|#000000|#00000000000|#000000000000|‎#rrggbb.
+DOM stands for…|Document Object Model|Data Object Model|Document Oriented Model|نموذج الصفحة.
+Meta tags store information for…|browsers and search engines|browsers only|external links|metadata.
+<meta> cannot be defined in head. (T/F)|False|True|مكانه في head.
+Can you play audio in HTML?|Yes|No|عنصر audio.`);
+add(W,'Final 2021 (الجزء الأخير)',X,['باقي أسئلة Final 2021.'],`
+In CSS, "font-size" is a…|property|selector|rule|اسم الخاصية.
+Selectors that specify a group of elements:|class and tag|id|id and tag|الـ id لعنصر واحد.
+Ways to apply style to a document:|all: external, head, inline|external only|inline only|التلاتة.
+Form control elements in the DOM are…|user interface elements|debugging elements|all possible elements|input و button.
+A Django app is…|a Python package with its own components|a new language|a database|حزمة.
+Django architecture consists of…|Models, Views and Templates|Models only|Views only|MVT.
+The "..." in multiply(...nums) makes the arguments…|an array|separate strings|an object|rest.
+var X and let Y declared in run(), then logged inside a block that redeclares them:|X, Y|ReferenceError, Y|undefined, ReferenceError|متعرفين.
+const x={...}; x={address:"Giza"} will…|throw an error|succeed|return undefined|const.
+const y=23; y=44; console.log(y) →|error|23|44|مينفعش.`);
+add(logic,'Final 2021','Final Logic 2021',['Codes و Tabular method و Decoders و Multiplexers.'],`
+(0101.1001) بكود 5421 بالعشري؟|5.6|5.9|22.9|0101=5 و 1001=6.
+(0011.1001) BCD بالـ Excess-3؟|0110.1100|0011.1100|0110.0110|زود 3 لكل رقم.
+9's complement لـ (0100.0110) BCD؟|0101.0011|1011.1001|0101.0100|9−4=5 و 9−6=3.
+الكود اللي كل قيمة فيه بتختلف عن اللي بعدها في bit واحد؟|Gray|BCD|Excess-3|Gray code.
+F(A,B,C)=Σm(1,2,4,5,7)+d(6) بالـ tabular: كام group في الأول؟|3|2|4|حسب عدد الواحدات.
+المجموعة الأولى؟|1,2,4|1,2,4,5|5,6,7|واحد واحد بس.
+المجموعة التانية؟|5,6|4,5,6|4,5|فيهم واحدين.
+أنهي دمج يتكون في أول iteration؟|2,6|1,4|1,7|فرقهم bit واحد.
+أنهي دمج يتكون في تاني iteration؟|4,5,6,7|1,2,4,5|1,5,2,6|بيدي A.
+Term في الدالة المبسطة؟|BC'|A'C|BC|F = A + B'C + BC'.
+كام inverter محتاج؟|2|1|3|B' و C'.
+من غير inverters، أنهي term؟|B ⊕ C|B + C|BC|F = A + (B ⊕ C).
+تبني 4×16 decoder لوحده بإيه؟|خمسة 2×4|اتنين 3×8|أربعة 2×4|واحد بيختار من الأربعة.
+4 مداخل و3 مخارج بـ decoder؟|4×16 و3 OR|4×16 و OR واحد|3×8 و3 OR|OR لكل output.
+لو ABCD فردي F=AB وإلا CD: أصغر MUX؟|2×1|4×1|8×1|D هو الـ selector.
+demultiplexer دخله بيكافئ إيه في decoder with enable؟|Enable|Inputs|Outputs|نفس الدائرة.
+F = A'B'I0 + A'BI1 + A'BI2 + ABI3 بتمثل؟|None|Multiplexer|Decoder|A'B متكررة.
+تحويل BCD لـ Excess-3 محتاج؟|decoder و encoder|multiplexer و demultiplexer|decoder و demultiplexer|فك وبعدين ترميز.
+F=Σm(3,4,8,10): أنسب MUX؟|8×1|16×1|4×1|3 selectors.
+بـ AB selectors حجم الـ MUX؟|4×1|8×1|16×1|2 selectors.
+نفس الدالة: I0 = ?|CD|C+D|0|m3 بس.
+I1 = ?|C'D'|CD|1|m4 بس.
+I2 = ?|D'|C+D|1|m8 و m10.
+I3 = ?|0|1|CD|مفيش minterms.`);
+add(stats,'Midterm 2022 (الجزء التاني)','Midterm Stats 2022',['بيانات appointments: 0-<1:31، 1-<2:57، 2-<3:26، 3-<4:14، 4-<5:6، 5-<6:3.'],`
+A variable is a characteristic; an observation is all variable values for one member. (T/F)|True|False|صح.
+Finite population correction applies to sampling WITH replacement. (T/F)|False|True|من غير إرجاع.
+Standard error can be reduced by a smaller sample. (T/F)|False|True|بعينة أكبر.
+95th percentile means 95% of values are…|less than or equal to it|greater than it|greater than or equal to it|تحتها.
+Estimation means inferring…|unknown parameters from known statistics|known parameters from unknown statistics|statistics from parameters|من العينة للمجتمع.
+Dow Jones daily closing prices over 30 days are…|time-series|cross-sectional|nominal|على مدار الزمن.
+Science faculty samples 300 of its students. Population?|all science faculty students|all university students|the 300 interviewed|مجتمع الدراسة.
+Confidence intervals are a function of…|sample data, confidence level, sample size|population and sample only|sample, variable, df|التلاتة.
+Appointments: i و g و h للـ median؟|i=69, g=31, h=88|i=68.5, g=31, h=88|i=3, g=0, h=31|i = 0.5 × 138.
+Appointments: range بطريقة المنهج؟|5.5 − 0.5 = 5|6 − 0 = 6|6 − 1 = 5|بالـ midpoints.
+Appointments: sum of squared deviations?|≈194.5|215|24.933|من جدول الحل.
+Appointments: شكل التوزيع؟|right-skewed|left-skewed|normal|mean > median.
+99% CI, n/N = 50/400: المعادلة؟|x̄ ± Z σ/√n × √((N−n)/(N−1))|x̄ ± Z σ/√n|x̄ ± Z s/n|n/N > 0.05.
+99% critical Z?|2.575|2.33|1.96|α/2 = 0.005.
+μ of sample means for {5,7,8,12}, n=3?|8|9|7.67|يساوي μ.`);
+add(stats,'Final 2014 (الأسئلة والمسائل)','Final Stats 2014',['مسائل الامتحان: sampling distribution و CI و اختبار فروض.'],`
+Measure computed from center values, not sensitive to extremes:|median|mean|mode|الوسيط.
+Circle divided into relative frequencies is a…|pie chart|bar chart|line chart|pie.
+200 seniors taken from a large city is a…|sample|population|variable|جزء.
+Best way to collect % of riders wearing helmets:|observation|written survey|experiment|بالملاحظة.
+In a left-tailed test H1 uses…|<|>|≠|شمال.
+NOT required for t confidence interval:|sample size at least 10|σ unknown|normal population or n ≥ 30|مفيش شرط 10.
+Medicare: μ=6883, σ=2000, n=50. P(within ±300)?|0.7108|0.8554|0.2892|Z = ±1.06.
+Same: P(x̄ > 7500)?|0.0146|0.1446|0.3783|Z = 2.18.
+TV ad paired data: mean difference 0.625, t ≈ 1.36, critical 1.895. Decision?|fail to reject H0|reject H0|accept that ad doubled rating|1.36 < 1.895.
+Harry Potter: n=100, x̄=25467, s=4980. 95% margin of error?|≈988|≈498|≈4980|1.984 × 498.
+Total estimate for 3672 theaters?|≈93.5 million|72.1 million|25 million|25467 × 3672.
+Std dev test: σ0=18.2, s=14.2, n=26. χ² ≈ ?|15.22|19.51|32.05|25 × 14.2² / 18.2².
+α=0.025 lower tail, critical 13.12. Decision?|fail to reject H0|reject H0|σ is exactly 14.2|15.22 > 13.12.
+s1=4.27 (n=10), s2=2.27 (n=7). Variance ratio?|≈3.54|≈1.88|≈2.00|(4.27/2.27)².
+Its 90% CI ≈ [0.86, 11.9]. Conclusion?|cannot conclude variances differ|variance 1 is larger for sure|variances are equal for sure|الفترة فيها 1.`);
+add(stats,'شرح Numerical و Sampling','ملفات الشرح',['Percentile: i = (p/100)n. لو صحيح خد متوسط i و i+1، لو لأ قرب لفوق.','Box plot: IQR = Q3 − Q1، والحدود Q1 − 1.5IQR و Q3 + 1.5IQR.'],`
+Weighted mean: 4.0×3, 3.7×2, 3.3×3, 3.0×1?|3.59|3.50|3.70|32.3 / 9.
+80th percentile of 9 values is at position…|8|7|7.2|7.2 تتقرب لفوق.
+Q2 is the same as the…|median|mean|mode|50%.
+Which measure may not exist or be multiple?|mode|mean|median|المنوال.
+Sum of deviations from the mean equals…|0|1|n|دايماً.
+Average of all possible sample means equals…|population mean|sample size|σ|unbiased.
+Std dev of sample means equals…|σ/√n|σ×√n|σ/n|standard error.
+FPC is used when n/N is…|greater than 0.05|less than 0.01|equal to 0|ومن غير إرجاع.
+CLT: as n grows, the sampling distribution becomes…|approximately normal|uniform|skewed|مهما كان شكل المجتمع.`);
+const L=(n,sum,qs)=>{const x=logic.find(a=>a[0]===n);if(!x){console.warn(n);return}x[2].push(sum);x[3].push(...P(qs))};
+L('Codes','BCD: كل رقم عشري في 4 bits. Excess-3: زود 3.',`
+الرقم 5 في Excess-3؟|1000|0101|0111|5 + 3 = 8.
+في Gray code الأرقام المتتالية بتختلف في…|bit واحد|2 bits|كل الـ bits|دي ميزته.`);
+L('Arithmetic Circuits','Half adder: مدخلين. Full adder: 3 مداخل.',`
+في الـ half adder الـ Sum = ?|A XOR B|A AND B|A OR B|والـ carry = AND.`);
+L('Decoders & Encoders','Decoder: n مداخل و 2^n مخارج، والـ encoder العكس.',`
+Decoder بـ 3 مداخل له كام مخرج؟|8|3|6|2^3.`);
+L('Multiplexers','MUX: 2^n مداخل و n selection lines ومخرج واحد.',`
+MUX 8×1 محتاج كام selection line؟|3|8|2|2^3 = 8.`);
+L('Latches & Flip Flops','D: Q+ = D. T: يقلب لما T=1.',`
+JK flip flop لما J=K=1؟|toggle|set|reset|بيقلب الحالة.`);
+
+/* ===== الدفعة 1 ===== */
+add(S,'Midterm 2024 (17 Nov)','Midterm CS213 2024',["A* a = new B(): الدالة الـ virtual بتشتغل حسب الـ object، وغيرها حسب الـ pointer."],`
+class B : public A، و A* a = new B(); delete a; (destructor بتاع A virtual). الترتيب؟|A ctor, B ctor, B dtor, A dtor|B ctor, A ctor, B dtor, A dtor|A ctor, B ctor, A dtor, B dtor|البناء من الأب، والهدم بالعكس.
+func1 مش virtual و func2 virtual. a->func1(); a->func2(); (a نوعه A* على B)|A Func1, B Func2|B Func1, B Func2|A Func1, A Func2|virtual بس هي اللي dynamic.
+A فيها func3(int) بس، و B فيها func3(). a->func3(); و a نوعه A*|Compilation error|B Func3|A Func3 B Func3|A محتاجة argument.
+operator= بيعمل data = other.data. أكبر مشكلة؟|Shallow copy|Private access error|مفيش مشكلة|الاتنين هيشاوروا على نفس الذاكرة.
+vector قدراته 1 وبيتضاعف. بعد push_back مرتين الـ capacity؟|2|1|4|أول عنصر دخل، والتاني ضاعف لـ 2.
+أنهي containers بتحافظ على الترتيب؟|set و map و multimap|set بس|map بس|التلاتة مترتبين بالـ key.`);
+add(S,'Final 2024 (9 Jan)','Final CS213 2023/24',["map مترتبة ومن غير تكرار، و unordered من غير ترتيب."],`
+map: insert {5,"FIVE"} وبعدين {5,"FIVE AGAIN"}. قيمة 5؟|FIVE|FIVE AGAIN|الاتنين|insert مش بيغيّر key موجود.
+static x بيزيد في Test(). Test t[5]; بعدين MyFriend(t[0],t[4]) فيها عضوين Test وبتطبع x+x|14|10|Compilation error|النسخ مش بيزوّد x، والعضوين بيزوّدوه لـ 7.
+template add(T a, T b). أنهي نداء error؟|add(true, "exam"s)|add(1+2, 3)|add("a"s, "b"s)|T لازم نوع واحد.
+variadic sum أساسها sum(T value). أنهي نداء error؟|sum()|sum(22)|sum(1, false, 2)|مفيش نسخة من غير parameters.
+recursiveSum(n): لو n<=1 ترجع 0، لو زوجي n+f(n-2)، غير كده f(n-1). f(9)؟|20|25|16|8+6+4+2.`);
+add(S,'Final 2025 (8 Jan)','Final CS213 2024/25',["Base b = Derived(); بيعمل slicing.","نموذج الإجابة فيه إجابات مشكوك فيها (Smalltalk و show مع delete)، فاتصححت أو اتشالت."],`
+foo(n): لو n==0 أو 1 ترجع n، غير كده n + foo(n - n/2). foo(5)؟|11|15|9|5+3+2+1.
+نفس foo بس الـ base case هو n==0 بس|مش هتقف|11|15|عند n=1 بينادي foo(1) تاني.
+Test t2(t1); Test t3 = t2; الـ copy constructor بيزوّد count. القيمة؟|2|1|3|الاتنين copy construction.
+Base* b = new Derived(); b->show(); delete b; (show virtual والـ destructor لأ). اللي بعد الـ constructors؟|Derived Show ثم Base Destructor|Base Show ثم Base Destructor|Derived Show ثم الـ destructors الاتنين|تقنياً undefined behavior، والمتوقع Base destructor بس.
+ميزة unordered_set عن set؟|O(1) lookup في المتوسط|بيسمح بالتكرار|مترتب|hash table.
+bird.fly معمول لها override في penguin، وبعدين delete penguin.fly ونادينا fly()|I am flying!|I cannot fly!|TypeError|بيرجع للـ prototype.`);
+add(logic,'Midterm صيفي 2023','Midterm Logic 2023',["BCD: لو المجموع أكبر من 9 أو فيه carry زود 0110."],`
+969.99 + 32.82 بالـ BCD = ؟|1002.81|1002.71|992.81|صحح كل خانة بـ 6.
+ABC + A(B'+C') تتبسط لـ|A|AB|A+BC|A(BC + (BC)') = A.
+ΠM(0,2,8,9,10,13) كـ SoP|W'Z + YZ + XZ'|WZ' + YZ + X'Z|W'Z + XZ|K-map.
+ΠM(0,1,5,7,8,10,14,15) كـ PoS|(B+C+D)(A+C+D')(A'+C'+D)(B'+C'+D')|(A+B+C)(A'+B+D)(B+C+D)|(A+D)(B'+C')|Tabular method.
+الجرس: (A بعد 5 و B الماكينات واقفة) أو (C خميس و D الإنتاج خلص و B) أو E طوارئ|AB + BCD + E|AB + CD + E|ABCDE|ترجمة الشروط مباشرة.`);
+add(logic,'Final 2023','Final Logic 2023',["Y المطلوبة = عدد البتات على أساس أكبر قيمة ممكنة."],`
+F = 1 لو A = B باستخدام MUX 2×1 و selector = A. المدخلين I0 و I1؟|B' و B|B و B'|A و B|دي XNOR.
+شركاء W,X,Y,Z بأسهم 40,30,20,10 والقرار لو فوق 50%|WX + WY + XYZ|WX + WY + WZ|WX + XY|WZ = 50 بس، مش فوق.
+Y = 8A + 2B + 41 و A,B كل واحد 4 bits. Y كام bit؟|8|7|9|أكبر قيمة 191.
+779 + 398 بالـ BCD|0001 0001 0111 0111|0001 0001 0001 0001|1011 0001 0001|الناتج 1177.
+Σm(3,5,7,8,10,11,12,13) كـ PoS|(A+D)(B+C+D')(A'+B'+C')|(A+B)(C+D)|(A'+D')(B+C)|Tabular على الـ maxterms.
+اختزال 6 states لـ 3 بيقلل الـ flip-flops من|3 لـ 2|4 لـ 3|3 لـ 3|log2 لفوق.`);
+add(stats,'Final 2018','Final Stats 2018',["مفيش نموذج إجابة للامتحان ده، الإجابات محلولة وراجعها.","اختبار التباين: χ² = (n−1)s²/σ². مقارنة تباينين: F = s1²/s2²."],`
+5 لاعيبة mean=76, median=78, range=11. أطولهم اتبدل بواحد أطول 2. (mean, median, range)|76.4, 78, 13|78, 78, 13|76.4, 80, 11|المجموع زاد 2.
+1000 برميل بـ 51 و200 بـ 64 و100 بـ 70. المتوسط؟|54.46|61.67|57.5|70800 / 1300.
+15% بيدفعوا أكتر من 2500 و σ=350 و normal. μ؟|≈2137|≈2863|≈2448|2500 − 1.036×350.
+σ=2,845,000 و n=26. P(x̄ في حدود 500,000 من μ)|≈0.63|≈0.14|≈0.90|z ≈ 0.90.
+14 مرة من 430. الـ 95% CI للنسبة|(0.016, 0.049)|(0.025, 0.040)|(0.033, 0.053)|5.26% برا الفترة فالشك منطقي.
+n=23, s²=.034, H0: σ²≤.025, α=5%|χ²=29.92، منرفضش|χ²=29.92، نرفض|χ²=16.2، منرفضش|الحرجة 33.92.
+s=1200 (n=16) و s=1050 (n=14)، α=.10|F≈1.31، منرفضش|F≈1.14، نرفض|F≈1.31، نرفض|أقل من الحرجة ≈2.53.
+in their head: محاسبين 216/450 وتسويق 220/400، α=1%|z≈−2.04، منرفضش|z≈−2.04، نرفض|z≈−2.60، نرفض|الحرجة −2.33.
+كوليسترول 9 موظفين: d̄=25, s=33.26. الـ 98% CI|(−7.1, 57.1)|(7.1, 42.9)|(−1.0, 51.0)|t=2.896، والفترة فيها صفر.`);
+add(W,'DOM','DOM Summary',["children و firstElementChild للعناصر بس، و childNodes و firstChild لكل الـ nodes.","nodeType: 1 element و 3 text و 8 comment.","getElementsByTagName بترجع collection، فلازم [0]."],`
+أنهي property بترجع العناصر بس؟|children|childNodes|firstChild|من غير text أو comments.
+nodeValue على div element بترجع|null|النص اللي جواه|undefined|استخدم firstChild.nodeValue.
+nodeType للـ text node|3|1|8|1 للعنصر و 8 للتعليق.
+document.getElementsByTagName("ul").children|undefined|كل الـ li|null|اختار عنصر الأول بـ [0].
+ترتيب إضافة فقرة جديدة|createElement ثم createTextNode ثم appendChild|appendChild ثم createElement|innerText ثم createNode|اعمل العنصر والنص وبعدين ركّبهم.`);
+/* ===== الدفعة 1: المحاضرات ===== */
+const more=(list,n,sum,qs)=>{const x=list.find(a=>a[0]===n);if(!x){console.warn(n);return}x[2].push(...sum);x[3].push(...P(qs))};
+more(S,'OOP I',["C++ امتداد object-oriented للغة C.","الـ object فيه data و behavior، والـ class بيجمعهم بدل struct ودوال منفصلة."],`
+الفرق بين struct عليه دوال منفصلة و class؟|الـ class بيجمع البيانات والعمليات مع بعض|الـ struct مايتخزنش فيه بيانات|مفيش دوال في C++|ده أساس الـ object.
+مين صمم C++؟|Bjarne Stroustrup|Dennis Ritchie|James Gosling|بدأت كامتداد لـ C.`);
+more(S,'OOP II',["Identity: كل object مميز حتى لو القيم متطابقة.","Abstraction: ركز على المهم لغرض معين، ومفيش نموذج واحد صحيح."],`
+عربيتين ليهم نفس كل الـ attributes|لسه objects مختلفة (Identity)|نفس الـ object|نفس الـ class والـ object|كل object له هوية.
+الـ class بالنسبة للـ object|blueprint|instance|attribute|الـ object هو الـ instance.
+أنهي صح عن الـ abstraction؟|دايماً ناقص عن الواقع عن قصد|لازم يشمل كل التفاصيل|له نموذج صحيح واحد|بنسيب اللي مش مهم.`);
+more(logic,'Karnaugh Map',["المجموعات حجمها 2^n وممكن تلف حوالين الأطراف.","SoP من الـ 1s، و PoS من الـ 0s."],`
+حجم المجموعة المسموح|1, 2, 4, 8|أي عدد زوجي|3 أو 6|قوى الـ 2 بس.
+مجموعة من 4 خانات في K-map بـ 4 متغيرات بتدي term فيه كام متغير؟|2|3|1|كل مضاعفة بتشيل متغير.
+عايز PoS؟ جمّع|الأصفار (maxterms)|الآحاد|الـ don't cares بس|وبعدين اضرب الـ sum terms.`);
+more(logic,'Tabular Method',["قسّم الـ terms مجموعات حسب عدد الـ 1s وقارن كل مجموعتين متتاليتين.","الـ term اللي ما اتدمجش يبقى prime implicant."],`
+المجموعات الأولى على أساس|عدد الـ 1s|القيمة العشرية|عدد المتغيرات|وبعدين قارن المتتالية.
+اتنين terms يتدمجوا لو مختلفين في|bit واحد بس|اتنين bits|أي عدد|والمكان يتحط فيه شرطة.
+F = Σm(1,3,5,6) + d(0,7) تتبسط لـ|C + AB|A + BC|C + A'B|1,3,5,7 = C و 6,7 = AB.`);
+more(logic,'Final 2021',[],`
+Excess-3 للرقم 597|1000 1100 1010|0101 1001 0111|1000 1100 1011|كل خانة + 3.`);
+add(logic,'Final 2022','Final Logic 2022',["أسئلة مختارة من الامتحان."],`
+Σm(0,1,2,4,6,9,10,11,15) + d(14) كـ PoS|(A'+C+D)(A+C'+D')(B'+C+D')|(A+C+D)(A'+C')(B+D)|(A'+B'+C)(A+D)|maxterms: 3,5,7,8,12,13.
+BCD للرقم 496|0100 1001 0110|0100 1001 1110|0100 1000 0110|كل خانة في 4 bits.
+Ripple down counter (negative edge): clock الـ FF رقم i|Q'(i-1)|Q(i-1)|Q(i)|عكس الـ up counter.
+T FF و T = X⊕Y⊕A، والخرج Z = A. النوع؟|Moore|Mealy|Combinational|الخرج معتمد على الحالة بس.`);
+add(W,'CSS Deep Dive','CSS Summary 1 & 2',["Box model: content ثم padding ثم border ثم margin.","display:none بيشيل العنصر من الـ layout، و visibility:hidden بيسيب مكانه.","rem نسبة لخط الـ html، و em نسبة لخط العنصر أو أبوه.","absolute نسبة لأقرب أب له position."],`
+توسيط block element أفقياً|margin-left: auto; margin-right: auto|text-align: center على العنصر بس|padding: auto|ولازم يكون له width.
+إخفاء عنصر مع الاحتفاظ بمكانه|visibility: hidden|display: none|overflow: auto|none بيشيله خالص.
+1rem بالنسبة لـ|خط الـ html|خط الأب|عرض الشاشة|em هي المحلية.
+scrollbars تظهر عند الحاجة بس|overflow: auto|overflow: scroll|overflow: hidden|scroll بتظهرهم دايماً.
+position: absolute بيتحسب من|أقرب أب له position|أول أب مهما كان|مكانه الأصلي|ولو مفيش يبقى الصفحة.
+مكان العنصر الأصلي مع position: relative|بيفضل محجوز|بيتشال|بياخده الأب|بيتحرك بصرياً بس.
+width: calc(100% - 40px)|عرض الأب ناقص 40px|60%|error|calc بتخلط الوحدات.`);
+M[0].R.push(["C++ Crash course (د. إيمان)","https://www.youtube.com/playlist?list=PLtu4mM9DdQ0CTBu2Io6q5e59I9SqDMgBr"],["امتحانات OOP (Finals)","https://drive.google.com/drive/folders/1qsvT-oMW1_zqJ5ja6OXQRJh0JMNHE1IB?usp=drive_link"],["Git & GitHub بالعربي","https://www.youtube.com/watch?v=ACOiGZoqC8w&list=PLDoPjvoNmBAw4eOj58MZPakHjaO3frVMF"]);
+/* ===== Application ===== */
+const C=['#6d35d9','#a23bc4','#4f46e5','#2f6fd6'];M.forEach((x,i)=>x.c=C[i]);
+/* ===== PDF catalog: files shipped with the site. Add one object per document.
+   {id:'oop1', s:0 (subject index), stage:'Pointers' (stage name or ''), title:{ar:'',en:''}, url:'https://…pdf'}  or  drive:'FILE_ID'  */
+const CATALOG=[{"id": "webis2310", "s": 3, "stage": "Front End - المحاضرة 0: Course Overview", "title": {"ar": "Front End - المحاضرة 0: Course Overview", "en": "Front End - Lecture 0: Course Overview"}, "drive": "128CwTbaW3xFWrS0m10ufR85QDBtJn07c"}, {"id": "webis2311", "s": 3, "stage": "Front End - المحاضرة 1: Internet Protocols", "title": {"ar": "Front End - المحاضرة 1: Internet Protocols", "en": "Front End - Lecture 1: Internet Protocols"}, "drive": "1EQ8fxGZW7f1UeejD-kPTamaVs5Iz506J"}, {"id": "webis2312", "s": 3, "stage": "Front End - المحاضرة 2: Architecture & HTML", "title": {"ar": "Front End - المحاضرة 2: Architecture & HTML", "en": "Front End - Lecture 2: Architecture & HTML"}, "drive": "1a4Ru25GqfVvcHuyw6UYQCqF1zrKyja9n"}, {"id": "webis2313", "s": 3, "stage": "Front End - المحاضرة 3: HTML DOM", "title": {"ar": "Front End - المحاضرة 3: HTML DOM", "en": "Front End - Lecture 3: HTML DOM"}, "drive": "1k8GDt__8kl08XkWUkSNzMEhWE0tLgrOJ"}, {"id": "webis2314", "s": 3, "stage": "Front End - المحاضرة 4: CSS", "title": {"ar": "Front End - المحاضرة 4: CSS", "en": "Front End - Lecture 4: CSS"}, "drive": "19gQTHUPsNuXkgSkJDuo89gd5bYQh-peA"}, {"id": "webis2315", "s": 3, "stage": "Front End - المحاضرة 5: JavaScript 1", "title": {"ar": "Front End - المحاضرة 5: JavaScript 1", "en": "Front End - Lecture 5: JavaScript 1"}, "drive": "1PU9vp9ibUE4Mo8r3CTUHr9Egw8_mlRmP"}, {"id": "webis2316", "s": 3, "stage": "Front End - المحاضرة 6: JavaScript 2 & AJAX", "title": {"ar": "Front End - المحاضرة 6: JavaScript 2 & AJAX", "en": "Front End - Lecture 6: JavaScript 2 & AJAX"}, "drive": "1bGK4HObd0wyl8rBYR5pGizdvOIbKNd7n"}, {"id": "webdjango1", "s": 3, "stage": "Back End - المحاضرة 1: Intro to Backend", "title": {"ar": "Back End - المحاضرة 1: Intro to Backend", "en": "Back End - Lecture 1: Intro to Backend"}, "drive": "19_TUmKRPSGMaC_z4nF_bW7iccyqsZNH2"}, {"id": "webdjango2", "s": 3, "stage": "Back End - المحاضرة 2: Python Essentials", "title": {"ar": "Back End - المحاضرة 2: Python Essentials", "en": "Back End - Lecture 2: Python Essentials"}, "drive": "1Hv1UWFaNkX0P3h71yeRrngdDS4-Darrb"}, {"id": "webdjango3", "s": 3, "stage": "Back End - المحاضرة 3: OOP & File Handling", "title": {"ar": "Back End - المحاضرة 3: OOP & File Handling", "en": "Back End - Lecture 3: OOP & File Handling"}, "drive": "1U_LpHG0ebgOBpPOT_Qkiq7qOsYDF00gR"}, {"id": "webdjango4", "s": 3, "stage": "Back End - المحاضرة 4: HTTP, URLs & Status Codes", "title": {"ar": "Back End - المحاضرة 4: HTTP, URLs & Status Codes", "en": "Back End - Lecture 4: HTTP, URLs & Status Codes"}, "drive": "1fbG3_a3diW_cPSSHl-naqYRcetP_PihG"}, {"id": "webdjango5", "s": 3, "stage": "Back End - المحاضرة 5: Getting Started with Django", "title": {"ar": "Back End - المحاضرة 5: Getting Started with Django", "en": "Back End - Lecture 5: Getting Started with Django"}, "drive": "11LSIcv8Kd6usuL-QWThFLnk6NulLQ-3U"}, {"id": "webdjango6", "s": 3, "stage": "Back End - المحاضرة 6: Apps, URLs & Views", "title": {"ar": "Back End - المحاضرة 6: Apps, URLs & Views", "en": "Back End - Lecture 6: Apps, URLs & Views"}, "drive": "1ZlQbZlaCWHLzcfBTBDrmJBKXVCn0GbQ4"}, {"id": "webdjango7", "s": 3, "stage": "Back End - المحاضرة 7: Templates & Dynamic Pages", "title": {"ar": "Back End - المحاضرة 7: Templates & Dynamic Pages", "en": "Back End - Lecture 7: Templates & Dynamic Pages"}, "drive": "1nIPo3HWXrYbUrpq9JmMCizpWTzS6ClbP"}, {"id": "webdjango8", "s": 3, "stage": "Back End - المحاضرة 8: Models, Database & Admin", "title": {"ar": "Back End - المحاضرة 8: Models, Database & Admin", "en": "Back End - Lecture 8: Models, Database & Admin"}, "drive": "1kzopdVX_MeinSTehPK1wxVhzHA5J1Jgd"}, {"id": "logiclec1", "s": 2, "stage": "المحاضرة 1 - Codes", "title": {"ar": "المحاضرة 1 - Codes", "en": "Lecture 1 - Codes"}, "drive": "1j7-SpIp48LrQcFyRpygDsUIdlNIYDZF-"}, {"id": "logiclec2", "s": 2, "stage": "المحاضرة 2 - Logic Gates", "title": {"ar": "المحاضرة 2 - Logic Gates", "en": "Lecture 2 - Logic Gates"}, "drive": "1nColjDnI55NZAkIHPCKEfY7uNGio8rHZ"}, {"id": "logiclec3", "s": 2, "stage": "المحاضرة 3 - Boolean Functions", "title": {"ar": "المحاضرة 3 - Boolean Functions", "en": "Lecture 3 - Boolean Functions"}, "drive": "1K8M3Jt_rIrilgJYsikUGP2kA8o-oEc-U"}, {"id": "logiclec4", "s": 2, "stage": "المحاضرة 4 - Karnaugh Map", "title": {"ar": "المحاضرة 4 - Karnaugh Map", "en": "Lecture 4 - Karnaugh Map"}, "drive": "1lMsflIgh_TQ8t5wYElwzzDkgG7oKAaPN"}, {"id": "logiclec5", "s": 2, "stage": "المحاضرة 5 - Tabular Method", "title": {"ar": "المحاضرة 5 - Tabular Method", "en": "Lecture 5 - Tabular Method"}, "drive": "11X9bylXmYNKaDXWe0ffdWp_ss7ppI-px"}, {"id": "logiclec6", "s": 2, "stage": "المحاضرة 6 - NANDs & NORs", "title": {"ar": "المحاضرة 6 - NANDs & NORs", "en": "Lecture 6 - NANDs & NORs"}, "drive": "1qfVet-66SHSeiUpA1brB7YJoqTSE5Ow-"}, {"id": "logiclec7", "s": 2, "stage": "المحاضرة 7 - Combinational Circuits", "title": {"ar": "المحاضرة 7 - Combinational Circuits", "en": "Lecture 7 - Combinational Circuits"}, "drive": "1GhIRorC_edOKdrEh3EgXOn1psmeOUnLY"}, {"id": "logiclec8", "s": 2, "stage": "المحاضرة 8 - Arithmetic Circuits", "title": {"ar": "المحاضرة 8 - Arithmetic Circuits", "en": "Lecture 8 - Arithmetic Circuits"}, "drive": "1zzfAMlCz5lu_C7ifQTUf7v4kB2NYbI2Z"}, {"id": "logiclec9", "s": 2, "stage": "المحاضرة 9 - Decoders & Encoders", "title": {"ar": "المحاضرة 9 - Decoders & Encoders", "en": "Lecture 9 - Decoders & Encoders"}, "drive": "1vICW-h4LV5_6f991LfWZarTSMNkRaM7B"}, {"id": "logiclec10", "s": 2, "stage": "المحاضرة 10 - Multiplexers & Demultiplexers", "title": {"ar": "المحاضرة 10 - Multiplexers & Demultiplexers", "en": "Lecture 10 - Multiplexers & Demultiplexers"}, "drive": "13QUxum8Fe9svDlP4hmmH8mdjxZ8CuAGg"}, {"id": "logiclec11", "s": 2, "stage": "المحاضرة 11 - Latches & Flip Flops", "title": {"ar": "المحاضرة 11 - Latches & Flip Flops", "en": "Lecture 11 - Latches & Flip Flops"}, "drive": "1eM6p0WBnR9sn9R3laBD2T9oGc9eB-nj_"}, {"id": "logiclec12", "s": 2, "stage": "المحاضرة 12 - Sequential Analysis", "title": {"ar": "المحاضرة 12 - Sequential Analysis", "en": "Lecture 12 - Sequential Analysis"}, "drive": "1nMN4PnN5kLLYSpEi9PAZ-sLE8JmiwQqQ"}, {"id": "logiclec13", "s": 2, "stage": "المحاضرة 13 - Sequential Design", "title": {"ar": "المحاضرة 13 - Sequential Design", "en": "Lecture 13 - Sequential Design"}, "drive": "1UJgsSqhliZtvAlN5QQKHSq8wz17MwkT1"}, {"id": "logiclec14", "s": 2, "stage": "المحاضرة 14 - State Reduction", "title": {"ar": "المحاضرة 14 - State Reduction", "en": "Lecture 14 - State Reduction"}, "drive": "1tkX7pF_OWYvFh9vLm_DeQFs9k_Ch63mP"}, {"id": "logiclec15", "s": 2, "stage": "المحاضرة 15 - Sequential Examples", "title": {"ar": "المحاضرة 15 - Sequential Examples", "en": "Lecture 15 - Sequential Examples"}, "drive": "1bq6jhf1YRG1Ad1REV8JEBw1nvY4tXjag"}, {"id": "logiclec16", "s": 2, "stage": "المحاضرة 16 - Registers", "title": {"ar": "المحاضرة 16 - Registers", "en": "Lecture 16 - Registers"}, "drive": "1MUNapeFOr-Lbd-7yEkh8IpZK24XszVC1"}, {"id": "logiclec17", "s": 2, "stage": "المحاضرة 17 - Counters", "title": {"ar": "المحاضرة 17 - Counters", "en": "Lecture 17 - Counters"}, "drive": "1-5dnjGhx0csSyztppfBcyBeWKh3KwdJe"}, {"id": "logiclec18", "s": 2, "stage": "المحاضرة 18 - Ripple Counters", "title": {"ar": "المحاضرة 18 - Ripple Counters", "en": "Lecture 18 - Ripple Counters"}, "drive": "1dMFxW2B1bPSQAukgKlFTJquRQfNfqs44"}, {"id": "ooplec1", "s": 0, "stage": "المحاضرة 1 - Introduction", "title": {"ar": "المحاضرة 1 - Introduction", "en": "Lecture 1 - Introduction"}, "drive": "1vN4jB8966-UjBDqkoiMrdpT6FWUNuNlU"}, {"id": "ooplec2", "s": 0, "stage": "المحاضرة 2 - C++ Structures", "title": {"ar": "المحاضرة 2 - C++ Structures", "en": "Lecture 2 - C++ Structures"}, "drive": "1JRs3h1eWsZCmH-MOqhy3HhcFnr3fZ2a8"}, {"id": "ooplec3", "s": 0, "stage": "المحاضرة 3 - C++ Pointers", "title": {"ar": "المحاضرة 3 - C++ Pointers", "en": "Lecture 3 - C++ Pointers"}, "drive": "1Zp7TmN0QpgSb8LkDfy8aGB_yjqpbezzW"}, {"id": "ooplec4", "s": 0, "stage": "المحاضرة 4 - OOP I", "title": {"ar": "المحاضرة 4 - OOP I", "en": "Lecture 4 - OOP I"}, "drive": "1s3Ug7qKCgvp4pdZ_QRPXUqhkOSlBoMu0"}, {"id": "ooplec5", "s": 0, "stage": "المحاضرة 5 - OOP II", "title": {"ar": "المحاضرة 5 - OOP II", "en": "Lecture 5 - OOP II"}, "drive": "1lU5LuCTazKiElWNonTmkZOPhFCvEwt1t"}, {"id": "ooplec6", "s": 0, "stage": "المحاضرة 6 - OOP III - Inheritance", "title": {"ar": "المحاضرة 6 - OOP III - Inheritance", "en": "Lecture 6 - OOP III - Inheritance"}, "drive": "1HzZsHSCvYZrw8lQXxNKF3CfIrTxlFh0h"}, {"id": "ooplec7", "s": 0, "stage": "المحاضرة 7 - OOP IV - Virtual & Friend", "title": {"ar": "المحاضرة 7 - OOP IV - Virtual & Friend", "en": "Lecture 7 - OOP IV - Virtual & Friend"}, "drive": "1RFpS_I_p8xQ2zoVSXUXONWjWNQ9sOW5I"}, {"id": "ooplec8", "s": 0, "stage": "المحاضرة 8 - OOP V - Slicing & UML", "title": {"ar": "المحاضرة 8 - OOP V - Slicing & UML", "en": "Lecture 8 - OOP V - Slicing & UML"}, "drive": "13d4557WuLdVuCms1HqjaWDCgRfQajtwt"}, {"id": "ooplec9", "s": 0, "stage": "المحاضرة 9 - OOP VI - static & Copy", "title": {"ar": "المحاضرة 9 - OOP VI - static & Copy", "en": "Lecture 9 - OOP VI - static & Copy"}, "drive": "18gQ1_FRfRd3EyGhnM8BR0YgQECgrlZRM"}, {"id": "ooplec10", "s": 0, "stage": "المحاضرة 10 - Templates", "title": {"ar": "المحاضرة 10 - Templates", "en": "Lecture 10 - Templates"}, "drive": "1SxIk-YgV5AstlSmxiiHrffzu9NcL78nK"}, {"id": "ooplec11", "s": 0, "stage": "المحاضرة 11 - Recursion", "title": {"ar": "المحاضرة 11 - Recursion", "en": "Lecture 11 - Recursion"}, "drive": "1Jfp5YxAh6O6qssbu6SafLdZSzCNU4odz"}, {"id": "ooplec12", "s": 0, "stage": "المحاضرة 12 - Backtracking", "title": {"ar": "المحاضرة 12 - Backtracking", "en": "Lecture 12 - Backtracking"}, "drive": "1qIO45pcJhXjPEzndgeWobaZCktRWu6H-"}, {"id": "ooplec13", "s": 0, "stage": "المحاضرة 13 - STL I", "title": {"ar": "المحاضرة 13 - STL I", "en": "Lecture 13 - STL I"}, "drive": "1aXcm0sloQerQyHTeQtmKziFf3H5Q0rz2"}, {"id": "ooplec14", "s": 0, "stage": "المحاضرة 14 - STL II", "title": {"ar": "المحاضرة 14 - STL II", "en": "Lecture 14 - STL II"}, "drive": "1gSHc3EeX2w1SRJeq0opz-fZhR0CQvDGJ"}, {"id": "ooplec15", "s": 0, "stage": "المحاضرة 15 - STL III", "title": {"ar": "المحاضرة 15 - STL III", "en": "Lecture 15 - STL III"}, "drive": "1OYzhoqjIIne1crmubp69Yt8EwvEoHw6M"}, {"id": "ooplec16", "s": 0, "stage": "المحاضرة 16 - const Correctness", "title": {"ar": "المحاضرة 16 - const Correctness", "en": "Lecture 16 - const Correctness"}, "drive": "1A025hCm2FsX6eiWqZ4QuuqkMHw65TRVQ"}, {"id": "ooplec17", "s": 0, "stage": "المحاضرة 17 - Modern C++", "title": {"ar": "المحاضرة 17 - Modern C++", "en": "Lecture 17 - Modern C++"}, "drive": "102aGvkOPCl-tt5ZtG_qOdmVHqAIyIuVs"}, {"id": "ooplec18", "s": 0, "stage": "المحاضرة 18 - Exceptions", "title": {"ar": "المحاضرة 18 - Exceptions", "en": "Lecture 18 - Exceptions"}, "drive": "11DoXbSWf_54yI7NlVIMguK7ezT6WqwX5"}, {"id": "ooplec19", "s": 0, "stage": "المحاضرة 19 - OOP Models", "title": {"ar": "المحاضرة 19 - OOP Models", "en": "Lecture 19 - OOP Models"}, "drive": "1FDldgh386dDb-Shm_cflbRY9vJjDh9vB"}, {"id": "b5a354ac8", "s": 1, "stage": "سكشن 1", "title": {"ar": "سكشن 1", "en": "Section 1"}, "drive": "1s5S4g00o83jByxtc19jhMkxWEvhDwX-Q"}, {"id": "b891cc3ca", "s": 1, "stage": "سكشن 2 - شيت", "title": {"ar": "سكشن 2 - شيت", "en": "Section 2 - Sheet"}, "drive": "1esDJzBwaxj_v--sufXQaX92iTJOPllpp"}, {"id": "b7880cf12", "s": 1, "stage": "سكشن 2 - سلايدز", "title": {"ar": "سكشن 2 - سلايدز", "en": "Section 2 - Slides"}, "drive": "154LSIRSKFHiwnAWVgmThAiufL7053S57"}, {"id": "b98e1f867", "s": 1, "stage": "سكشن 3", "title": {"ar": "سكشن 3", "en": "Section 3"}, "drive": "1rYbA26iQdjVsnVHCPx94Gh8x3XIi9dfR"}, {"id": "b0e1bec4e", "s": 1, "stage": "سكشن 4", "title": {"ar": "سكشن 4", "en": "Section 4"}, "drive": "1jOyrOxTLpleDuFNNNHjl34l7gJ6xzS9g"}, {"id": "b502e47eb", "s": 1, "stage": "سكشن 5", "title": {"ar": "سكشن 5", "en": "Section 5"}, "drive": "11K0lFgE6_elIQ_BXTIHbJLVgM2gJqVRU"}, {"id": "b65d76e05", "s": 1, "stage": "سكشن 6", "title": {"ar": "سكشن 6", "en": "Section 6"}, "drive": "1jTgxSR7QKI8c9NmZgt4MPLjcDP-ISQ6m"}, {"id": "b083d4412", "s": 1, "stage": "سكشن 7", "title": {"ar": "سكشن 7", "en": "Section 7"}, "drive": "1jiLew2nxLAFTNljAbm2FnWAUP1EO5biE"}, {"id": "bfefd751b", "s": 1, "stage": "سكشن 8", "title": {"ar": "سكشن 8", "en": "Section 8"}, "drive": "1VnhGU7ODlOncTcFQKrUnY9_FWf_IdTq6"}, {"id": "b5689aa9e", "s": 1, "stage": "سكشن 9", "title": {"ar": "سكشن 9", "en": "Section 9"}, "drive": "1fs9mZuCaglBut1rKQEaOJ9ODsp0wILAc"}, {"id": "bd9b4bc23", "s": 1, "stage": "", "title": {"ar": "فلاشة 1", "en": "Flashat #1"}, "drive": "1zIrejOat6qQK7B-3WU1p2qAO7qX4CouQ"}, {"id": "b562bf9ca", "s": 1, "stage": "", "title": {"ar": "فلاشة 2", "en": "Flashat #2"}, "drive": "1V8SGchnwqUCmBVuxAlWhfeWoZ9sYcBzT"}, {"id": "b6bfca30d", "s": 1, "stage": "", "title": {"ar": "فلاشة 3", "en": "Flashat #3"}, "drive": "1qs5pk_sQV5Bn8jxNGdyi9acWejT9lTOp"}, {"id": "b296f0c3e", "s": 1, "stage": "", "title": {"ar": "فلاشة 4", "en": "Flashat #4"}, "drive": "1vpZao2pWN5nV4YTpakNQiLeqn__Ph_qu"}, {"id": "b195a2a24", "s": 1, "stage": "", "title": {"ar": "فلاشة 5", "en": "Flashat #5"}, "drive": "1CFRZTx01UYZhYnVyuSriVIqpmxU6LX60"}, {"id": "be16c6177", "s": 1, "stage": "", "title": {"ar": "تقدير المعلمات 1", "en": "1 Parameter Estimation"}, "drive": "1UxVfMC3UhJqwEV04uLdk8iHxM2IoRtil"}, {"id": "bb9310a7a", "s": 1, "stage": "", "title": {"ar": "تقدير المعلمات 2", "en": "2 Parameters Estimation"}, "drive": "11GGcDXam4Kt-50Aetyc7roSPRezgQmyh"}, {"id": "bf289fcc9", "s": 1, "stage": "", "title": {"ar": "اختبار الفروض", "en": "Hypothesis"}, "drive": "1x1LKwXIW0OeY1v4n4CRVaDeP85qoWKCj"}, {"id": "logicsum1", "s": 2, "stage": "", "title": {"ar": "ملخص كامل - م/ ندى نبيل", "en": "Full Summary - Eng. Nada Nabil"}, "drive": "1BG-M-szY_AHjHbUbYLKrXRLADlh-7bai"}, {"id": "logicsum2", "s": 2, "stage": "", "title": {"ar": "ملخص أول 3 محاضرات", "en": "Summary: first 3 lectures"}, "drive": "1Yep0I7XZCv45tLSIeBSRzY2In4pKX4wV"}, {"id": "logicsum3", "s": 2, "stage": "", "title": {"ar": "ملخص لحد قبل الـ K-map", "en": "Summary: up to before K-map"}, "drive": "15bqSC79h8NeS9r3NXHEtgv1vUzwJFwiC"}, {"id": "logicsum4", "s": 2, "stage": "", "title": {"ar": "ملخص لحد الـ Tabular", "en": "Summary: up to Tabular method"}, "drive": "1NfZiKmx_o-Lk5uyfDfZFB827liQc-Pat"}, {"id": "logicsum5", "s": 2, "stage": "", "title": {"ar": "جمع وطرح BCD", "en": "BCD Addition and Subtraction"}, "drive": "1He9O_1R_SCy3Z-HODaW5WOMiY5uAurW0"}, {"id": "logicsum6", "s": 2, "stage": "", "title": {"ar": "جداول Characteristic و Excitation", "en": "Characteristics and Excitation tables"}, "drive": "1WNh9Iiunw2LL-rIiSBQqLHjRoyDS51GP"}];
+
+/* ===== Interface strings: [Arabic, English] ===== */
+const I={
+brand:['اتعلم بمزاج','Etaalem Bemazag'],tag:['معاً نحو التفوق','Together toward excellence'],
+home:['الرئيسية','Home'],subjects:['المواد الدراسية','Subjects'],lectures:['شرح المحاضرات','Lecture notes'],library:['مكتبة شرح PDF','PDF library'],videos:['فيديوهات الشرح','Video library'],bank:['بنك أسئلة الامتحانات','Exam question bank'],sheets:['الشيتات والواجبات','Sheets & assignments'],quiz:['الاختبارات والتدريب','Quizzes & practice'],resources:['المراجع والملفات','References & files'],statistics:['الإحصائيات','Statistics'],settings:['الإعدادات','Settings'],
+menu:['القائمة','Menu'],welcome:['مرحبًا بك','Welcome'],student:['طالب','Student'],searchPh:['ابحث عن مادة، محاضرة، أو سؤال…','Search for a subject, lecture or question…'],search:['بحث','Search'],notifications:['التنبيهات','Notifications'],
+slogan:['مذاكرة أذكى … نجاح أكبر','Study smarter … achieve more'],start:['ابدأ الآن','Start now'],progress:['نسبة التقدم في المذاكرة','Study progress'],done_of:['أنت قد أكملت {p}% من رحلتك','You have completed {p}% of your journey'],
+sVideos:['قوائم فيديو','Video playlists'],sPdf:['ملفات PDF','PDF files'],sQ:['سؤال امتحان','Exam questions'],sSheets:['شيت وواجب مفتوح','Open sheets'],sSubj:['مواد دراسية','Subjects'],sDays:['أيام مذاكرة','Study days'],
+active:['المواد النشطة','Active subjects'],all:['عرض الكل','View all'],lecN:['{n} مرحلة','{n} stages'],recent:['آخر المحاضرات التي درستها','Recently studied'],noRecent:['افتح أي محاضرة وهتظهر هنا.','Open any lecture and it will show up here.'],from:['من مادة {s}','From {s}'],
+weekly:['أسئلة حليتها في آخر 7 أيام','Questions solved in the last 7 days'],upcoming:['الامتحانات القادمة','Upcoming exams'],noExam:['مفيش امتحانات مضافة.','No exams added yet.'],addExam:['أضف امتحان','Add exam'],examName:['اسم الامتحان','Exam name'],date:['التاريخ','Date'],time:['الساعة','Time'],review:['مراجعة الآن','Review now'],examErr:['اكتب اسم الامتحان واختار التاريخ.','Enter the exam name and pick a date.'],daysLeft:['باقي {n} يوم','{n} days left'],today:['النهارده','Today'],
+achievements:['إنجازاتك','Your achievements'],
+b7:['أول امتحان','First exam'],b7d:['كمّل امتحان كامل','Complete an exam'],b8:['بطل الامتحانات','Exam hero'],b8d:['كمّل 5 امتحانات','Complete 5 exams'],b1:['أول خطوة','First step'],b1d:['حل أول سؤال','Solve your first question'],b2:['قنّاص','Sharpshooter'],b2d:['حل 10 أسئلة','Solve 10 questions'],b3:['100 XP','100 XP'],b3d:['اجمع 100 نقطة','Collect 100 points'],b4:['أسبوع متواصل','Full week'],b4d:['7 أيام ورا بعض','7 days in a row'],b5:['خمس مراحل','Five stages'],b5d:['خلّص 5 مراحل','Finish 5 stages'],b6:['ختم مادة','Subject master'],b6d:['خلّص مادة كاملة','Finish a whole subject'],
+yourLevel:['مستواك الحالي','Your level'],level:['المستوى {n}','Level {n}'],r4:['وحش الامتحان','Exam beast'],r3:['داخل على الفل','On fire'],r2:['ماشي صح','On track'],r1:['يلا نبدأ','Let\u2019s begin'],
+cont:['كمّل','Continue'],subjPage:['صفحة المادة','Subject page'],lessons:['المراحل المكتملة: {a} من {b}','Stages completed: {a} of {b}'],qs:['الأسئلة المحلولة: {a} من {b}','Questions solved: {a} of {b}'],
+map:['خريطة الطريق','Roadmap'],mat:['المادة','Material'],refs:['المراجع','References'],examQ:['أسئلة الامتحانات','Exam questions'],
+back:['رجوع','Back'],stageN:['المرحلة {n}','Stage {n}'],lockedT:['المرحلة مقفولة','Stage locked'],lockedD:['خلّص المرحلة اللي قبلها عشان تتفتح.','Finish the previous stage to unlock it.'],unlock:['افتحها على أي حال','Unlock anyway'],source:['المصدر: ','Source: '],vids:['فيديوهات المحاضرة: ','Lecture videos: '],completed:['المرحلة مكتملة','Stage completed'],complete:['مكتملة','Completed'],noQ:['أسئلة المرحلة دي لسه هتتضاف.','Questions for this stage will be added later.'],markDone:['علّمها مكتملة','Mark as complete'],unmark:['إلغاء علامة الإكمال','Remove completion mark'],practice:['أسئلة التدريب: {a} من {b}','Practice questions: {a} of {b}'],retry:['جرّب تاني، لسه فيه 5 نقط.','Try again, 5 points are still available.'],nextStage:['المرحلة اللي بعدها','Next stage'],replay:['عيد المرحلة','Replay stage'],checkpoint:['محطة','Checkpoint'],
+origNote:['','Lecture notes, questions and explanations are shown in their original language.'],
+noStages:['مراحل المادة دي هتتضاف لما تبعت مصادرها.','Stages will appear once sources for this subject are added.'],
+allSubj:['كل المواد','All subjects'],allExams:['كل المصادر','All sources'],subject:['المادة','Subject'],exam:['الامتحان / المصدر','Exam / source'],showAns:['إظهار الإجابة','Show answer'],hideAns:['إخفاء الإجابة','Hide answer'],count:['{n} سؤال','{n} questions'],prev:['السابق','Previous'],next:['التالي','Next'],pageOf:['صفحة {a} من {b}','Page {a} of {b}'],
+qSetup:['اختبار عشوائي من بنك الأسئلة','A random quiz from the question bank'],qNum:['عدد الأسئلة','Number of questions'],qStart:['ابدأ الاختبار','Start quiz'],qAt:['سؤال {a} من {b}','Question {a} of {b}'],correct:['إجابة صحيحة','Correct'],wrong:['إجابة غلط','Incorrect'],finish:['شوف النتيجة','See result'],score:['نتيجتك: {a} من {b}','Your score: {a} of {b}'],again:['اختبار جديد','New quiz'],redo:['أعد الأسئلة الغلط','Retry wrong answers'],quit:['إنهاء','Quit'],history:['آخر المحاولات','Recent attempts'],noHist:['لسه ماعملتش اختبارات.','No quizzes taken yet.'],
+tTitle:['عنوان الشيت أو الواجب','Sheet or assignment title'],due:['آخر ميعاد (اختياري)','Due date (optional)'],add:['إضافة','Add'],del:['حذف','Delete'],tErr:['لازم تكتب العنوان.','A title is required.'],fAll:['الكل','All'],fOpen:['المفتوحة','Open'],fDone:['المنتهية','Done'],noTask:['مفيش شيتات هنا. ضيف أول واحد من الفورم.','Nothing here. Add your first sheet with the form above.'],late:['متأخر','Overdue'],
+watch:['شغّل هنا','Play here'],openYt:['افتح على يوتيوب','Open on YouTube'],openLink:['افتح الرابط','Open link'],vidNote:['لو الفيديو مظهرش، افتحه على يوتيوب.','If the player does not load, open it on YouTube.'],
+upload:['إضافة ملف PDF','Add a PDF'],allDocs:['كل الملفات','All documents'],noStage:['بدون محاضرة','No lecture'],lecture:['المحاضرة','Lecture'],libEmpty:['المكتبة لسه فاضية هنا. ضيف ملف PDF من جهازك.','No documents here yet. Add a PDF from your device.'],libLocal:['الملفات اللي بتضيفها بتتحفظ على المتصفح ده بس.','Files you add are stored in this browser only.'],read:['اقرأ','Read'],notPdf:['الملف ده مش PDF.','That file is not a PDF.'],noStore:['المتصفح منع الحفظ، الملف متاح لحد ما تقفل الصفحة.','The browser blocked storage, so the file stays only until you close the page.'],filterPh:['فلترة بالاسم…','Filter by name…'],
+toLib:['المكتبة','Library'],loading:['جاري التحميل…','Loading…'],missing:['الملف مش موجود.','Document not found.'],openFail:['تعذر فتح الملف.','Could not open this file.'],fallback:['قارئ الصفحات مش متاح دلوقتي، فده عارض المتصفح.','The page reader is unavailable, so this is the browser viewer.'],zoomIn:['تكبير','Zoom in'],zoomOut:['تصغير','Zoom out'],fit:['ملاءمة العرض','Fit width'],rotate:['تدوير','Rotate'],full:['ملء الشاشة','Full screen'],download:['تحميل','Download'],thumbs:['الصفحات المصغرة','Thumbnails'],page:['رقم الصفحة','Page number'],
+xp:['XP','XP'],solved:['أسئلة محلولة','Questions solved'],stagesDone:['مراحل مكتملة','Stages completed'],subjProg:['تقدم المواد','Subject progress'],streak:['{n} أيام متتالية','{n}-day streak'],
+safe:['سلسلتك متأمنة النهارده.','Your streak is safe today.'],notYet:['لسه ماذاكرتش النهارده.','You have not studied today.'],examSoon:['امتحان قريب: {s}','Exam coming up: {s}'],taskDue:['ميعاد قرب: {s}','Due soon: {s}'],
+name:['اسمك','Your name'],save:['احفظ','Save'],language:['اللغة','Language'],appearance:['المظهر','Appearance'],light:['الوضع الفاتح','Light mode'],dark:['الوضع الغامق','Dark mode'],reset:['امسح كل التقدم','Reset all progress'],sure:['دوس تاني للتأكيد','Press again to confirm'],saved:['اتحفظ.','Saved.'],
+results:['نتايج البحث','Search results'],noResults:['مفيش نتايج. جرّب كلمة تانية.','No results. Try another word.']};
+
+/* Bilingual titles for subjects, stages, sources and links. Original content itself is never translated. */
+const SUBJ=[['البرمجة الكائنية OOP','OOP'],['الإحصاء','Statistics'],['التصميم المنطقي','Logic Design'],['تطوير الويب','Web Development']];
+const EN_AR={'Introduction':'مقدمة','Structures':'الـ Structures','Pointers':'المؤشرات Pointers','Recursion':'الاستدعاء الذاتي Recursion'};
+const AR_EN={'امتحان 2009 (Java)':'2009 Exam (Java)','مفاهيم أساسية':'Basic concepts','المقاييس العددية والبيانات المجمعة':'Numerical measures & grouped data','التوزيع الطبيعي':'Normal distribution','العينات والاستدلال':'Sampling & inference','Midterm 2021 (Codes)':'Midterm 2021 (Codes)','Midterm 2010 (Java)':'Midterm 2010 (Java)','Quiz 2 Model C (اختبار الفروض)':'Quiz 2 Model C (Hypothesis testing)','Final 2021 (باقي الأسئلة)':'Final 2021 (more questions)','Midterm 2022 (الجزء التاني)':'Midterm 2022 (part 2)','Final 2021 (الجزء الأخير)':'Final 2021 (last part)','Final 2014 (الأسئلة والمسائل)':'Final 2014 (questions & problems)','شرح Numerical و Sampling':'Numerical & Sampling notes','مقدمة':'Introduction','مراجعة الميد':'Midterm review',
+'اتشرحت في الفيديوهات اللي قبلها':'covered in the earlier videos','ملف Theoretical':'Theoretical file','ملفات Numerical و Grouped':'Numerical and Grouped files','ملف Normal Distribution':'Normal Distribution file','ملف Sampling + Final 2014':'Sampling file + Final 2014','ملفات الشرح':'Explanation files',
+'بلاي ليست OOP':'OOP playlist','درايف الدفعة OOP':'Class OOP Drive','ملخصات الدفعة':'Class summaries','بلاي ليست الإحصاء':'Statistics playlist','درايف State 2':'State 2 Drive','بلاي ليست Logic Design':'Logic Design playlist','درايف Logic':'Logic Drive','Notion الويب':'Web Notion','سكاشن الويب':'Web sections','درايف الويب':'Web Drive'};
+
+/* ===== storage ===== */
+const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}if(window.cloudSave)window.cloudSave()};
+let st=read('oopq',{}),pref=Object.assign({name:'',theme:'light',lang:'ar'},read('oopq-pref',{}));
+if(pref.name==='طالب')pref.name='';
+let ex=Object.assign({exams:[],tasks:[],quiz:[],recent:[],pages:{}},read('rt-extra',{}));
+const save=()=>write('oopq',st),savePref=()=>write('oopq-pref',pref),saveEx=()=>write('rt-extra',ex);
+
+/* ===== helpers ===== */
+const $=s=>document.querySelector(s);
+const lg=()=>pref.lang==='en'?1:0;
+const t=(k,v)=>{let s=(I[k]||[k,k])[lg()];for(const x in v||{})s=s.split('{'+x+'}').join(v[x]);return s};
+const sn=k=>SUBJ[k][lg()];
+const tt=s=>{if(lg())return AR_EN[s]||s.replace('المحاضرة','Lecture').replace(/،/g,',').replace('(تكملة)','(cont.)');return EN_AR[s]||s};
+const xpT=n=>'\u2066'+n+' XP\u2069';
+const userName=()=>pref.name||t('student');
+const el=(tag,p={},...k)=>{const e=Object.assign(document.createElement(tag),p);e.append(...k.flat().filter(x=>x!=null&&x!==false));return e};
+const div=(c,...k)=>el('div',{className:c},...k),txt=(g,v,c='')=>el(g,{textContent:v,className:c});
+const P_={home:'M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10',book:'M12 6c-2-2-6-2-9-1v14c3-1 7-1 9 1 2-2 6-2 9-1V5c-3-1-7-1-9 1zM12 6v14',note:'M5 4h14v16H5zM9 9h6M9 13h6M9 17h3',pdf:'M6 3h8l4 4v14H6zM14 3v4h4M9 13h6M9 17h6',play:'M3 5h18v14H3zM10 9l5 3-5 3z',q:'M12 3a9 9 0 100 18 9 9 0 000-18zM9.5 9.5a2.5 2.5 0 115 0c0 2-2.5 2-2.5 4M12 17v.5',task:'M7 4h10v3H7zM7 5H5v16h14V5h-2M9 14l2 2 4-4',check:'M12 3a9 9 0 100 18 9 9 0 000-18zM8 12l3 3 5-6',folder:'M3 6h6l2 2h10v11H3z',chart:'M5 20V11M12 20V5M19 20v-7',gear:'M12 9a3 3 0 100 6 3 3 0 000-6zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2',search:'M11 4a7 7 0 100 14 7 7 0 000-14zM16 16l5 5',bell:'M6 17v-6a6 6 0 0112 0v6l2 2H4zM10 22h4',clock:'M12 3a9 9 0 100 18 9 9 0 000-18zM12 7v5l4 2',menu:'M4 7h16M4 12h16M4 17h16',arrow:'M5 12h14M13 6l6 6-6 6',left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',plus:'M12 5v14M5 12h14',minus:'M5 12h14',rotate:'M20 11a8 8 0 10-2 6M20 5v6h-6',full:'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5',down:'M12 4v11M7 11l5 5 5-5M5 20h14',side:'M4 4h16v16H4zM9 4v16',fit:'M3 12h18M7 8l-4 4 4 4M17 8l4 4-4 4',code:'M9 7l-5 5 5 5M15 7l5 5-5 5',chip:'M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4',globe:'M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3 3 3 15 0 18-3-3-3-15 0-18'};
+const ic=(n,c='')=>{const s=document.createElement('span');s.innerHTML='<svg class="ic '+c+'" viewBox="0 0 24 24" aria-hidden="true"><path d="'+P_[n]+'"/></svg>';return s.firstChild};
+const btn=(label,f,c='',icon,flip)=>el('button',{type:'button',className:c,onclick:f},icon?ic(icon,flip?'flip':''):null,label);
+const ibtn=(label,icon,f,flip)=>el('button',{type:'button',onclick:f,title:label,ariaLabel:label},ic(icon,flip?'flip':''));
+const color=(e,c)=>(e.style.setProperty('--c',c),e);
+const bar=v=>div('bar',el('i',{style:'width:'+v+'%'}));
+const ring=(p,c='')=>{const r=div('ring '+c,p+'%');r.style.setProperty('--v',p+'%');return r};
+const empty=(msg,icon,...k)=>div('empty',ic(icon),el('p',{textContent:msg}),...k);
+const ext=(url,label,c='btn')=>el('a',{href:url,target:'_blank',rel:'noopener',className:c},label);
+const content=(tag,v,c='')=>el(tag,{textContent:v,dir:'auto',className:c});
+const pct=(a,b)=>b?Math.round(a/b*100):0;
+const opt=(v,l,sel)=>el('option',{value:v,textContent:l,selected:String(v)===String(sel)});
+const sel=(label,opts,val,f)=>{const s=el('select',{onchange:e=>f(e.target.value)},opts.map(([v,l])=>opt(v,l,val)));return el('label',{},label,s)};
+const fmtDate=(d,o={day:'numeric',month:'short'})=>new Date(d+'T00:00').toLocaleDateString(lg()?'en-GB':'ar-EG-u-nu-latn',o);
+
+/* ===== progress (same storage keys as the previous version) ===== */
+const key=(i,j,x)=>(M.indexOf(x)?M.indexOf(x)+':':'')+(x.S[i].id??i)+'-'+j;
+const got=(i,x)=>x.S[i][3].reduce((s,_,j)=>s+(st[key(i,j,x)]?.p||0),0);
+const solved=(i,x)=>x.S[i][3].filter((_,j)=>st[key(i,j,x)]?.p).length;
+const done=(i,x)=>x.S[i][3].length?solved(i,x)===x.S[i][3].length:!!st['w'+key(i,0,x)];
+const open=(i,x)=>!i||x.S[i][1]==='PDF'||x.S[i][4]||done(i-1,x)||done(i,x)||solved(i,x)>0||!!pref['u'+M.indexOf(x)+'-'+i];
+const info=x=>{const c=y=>!(y[4]&&x===M[1]),T=x.S.filter(c).length,d=x.S.filter((y,i)=>c(y)&&done(i,x)).length;return{t:T,d,p:pct(d,T),xp:x.S.reduce((s,_,i)=>s+got(i,x),0),q:x.S.reduce((s,_,i)=>s+solved(i,x),0),qt:x.S.reduce((s,y)=>s+y[3].length,0)}};
+const total=()=>{const a=M.map(info).reduce((a,b)=>{for(const k in b)a[k]=(a[k]||0)+b[k];return a},{});a.p=pct(a.d,a.t);try{a.xp=(a.xp||0)+50*JSON.parse(localStorage.getItem('um-done')||'[]').length}catch(e){}return a};
+const day=(n=0)=>{const d=new Date();d.setDate(d.getDate()-n);return d.toLocaleDateString('en-CA')};
+const mark=q=>{st._days=[...new Set([...(st._days||[]),day()])];if(q){st._log=st._log||{};st._log[day()]=(st._log[day()]||0)+1}save()};
+const streak=()=>{const d=st._days||[];let i=d.includes(day())?0:1,n=0;while(d.includes(day(i++)))n++;return n};
+const next=x=>{const i=x.S.findIndex((_,i)=>!done(i,x));return i<0?0:i};
+const go=(...a)=>{const h=a.join('-');if(location.hash.slice(1)===h)render();else location.hash=h};
+const cont=x=>{const k=M.indexOf(x);x.S.length?go('stage',k,next(x)):go('subject',k,'ref')};
+const rank=p=>t(p>=90?'r4':p>=60?'r3':p>=25?'r2':'r1');
+const EXAMQ=M.flatMap((x,k)=>x.S.flatMap((s,i)=>s[4]?s[3].map((q,j)=>({k,i,j,q})):[]));
+const PLAYLISTS=M.flatMap((x,k)=>x.R.filter(r=>r[1].includes('youtube.com/playlist')).map(r=>({k,name:r[0],url:r[1],list:new URL(r[1]).searchParams.get('list')})));
+const openTasks=()=>ex.tasks.filter(x=>!x.done);
+const nextExams=()=>ex.exams.filter(e=>e.date>=day()).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+const daysTo=d=>Math.round((new Date(d+'T00:00')-new Date(day()+'T00:00'))/864e5);
+const ICONS=['code','chart','chip','globe'];
+
+/* ===== PDF storage (IndexedDB, with in-memory fallback) ===== */
+let DOCS=[],docMsg='';
+const idb=()=>new Promise((ok,no)=>{const r=indexedDB.open('rt-pdf',1);r.onupgradeneeded=()=>r.result.createObjectStore('docs',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const tx=async(mode,f)=>{const db=await idb();return new Promise((ok,no)=>{const x=db.transaction('docs',mode),r=f(x.objectStore('docs'));x.oncomplete=()=>ok(r.result);x.onerror=x.onabort=()=>no(x.error)})};
+let docsReady=tx('readonly',s=>s.getAll()).then(a=>{DOCS=a||[]}).catch(()=>{});
+const allDocs=()=>[...CATALOG,...DOCS];
+const docTitle=d=>d.title?d.title[pref.lang]||d.title.ar:d.name;
+const noStageName=k=>t('noStage')+(k===1?(lg()?' (Flashat)':' (فلاشات)'):k===2?(lg()?' (Some summaries)':' (بعض الملخصات)'):'');
+const lectureName=d=>d.stage?tt(d.stage):noStageName(d.s);
+async function addPdf(file,s,stage){
+ if(!file)return;
+ if(file.type!=='application/pdf'&&!/\.pdf$/i.test(file.name)){docMsg='notPdf';return render()}
+ const d={id:'u'+Date.now(),s,stage,name:file.name.replace(/\.pdf$/i,''),size:file.size,added:day(),blob:file};
+ DOCS.push(d);docMsg='';
+ try{await tx('readwrite',o=>o.put(d))}catch(e){docMsg='noStore'}
+ render()}
+
+/* ===== pages ===== */
+const heroArt=()=>{const d=document.createElement('div');d.innerHTML='<svg viewBox="0 0 300 170" aria-hidden="true"><ellipse cx="150" cy="158" rx="140" ry="9" fill="#2a0d6a" opacity=".3"/><g><rect x="30" y="128" width="140" height="24" rx="5" fill="#4527a0"/><rect x="40" y="133" width="126" height="13" fill="#fff" opacity=".9"/><rect x="44" y="102" width="132" height="24" rx="5" fill="#ffab5e"/><rect x="52" y="107" width="120" height="13" fill="#fff" opacity=".9"/><rect x="34" y="76" width="128" height="24" rx="5" fill="#46b7f5"/><rect x="42" y="81" width="115" height="13" fill="#fff" opacity=".9"/></g><path d="M42 54l56-24 56 24-56 22z" fill="#1d1148"/><path d="M68 66v14q30 12 60 0V66l-30 12z" fill="#2c1a68"/><path d="M146 57v26" stroke="#ffd166" stroke-width="3"/><circle cx="146" cy="85" r="5" fill="#ffd166"/><rect x="158" y="70" width="110" height="74" rx="8" fill="#1d1148"/><rect x="164" y="76" width="98" height="62" rx="4" fill="#5b25c4"/><path d="M146 146h134l-8 10H154z" fill="#c9b8f5"/><path d="M213 122c-14-4-20-14-20-24 10 3 17 10 20 24zm0 0c14-4 20-14 20-24-10 3-17 10-20 24zm0 0c-7-12-6-24 0-32 6 8 7 20 0 32z" fill="#fff"/><g fill="#fff"><rect x="238" y="14" width="40" height="46" rx="7"/></g><rect x="232" y="34" width="34" height="15" rx="3" fill="#e23c5a"/><text x="249" y="45" font-size="10" font-weight="700" fill="#fff" text-anchor="middle" font-family="sans-serif">PDF</text><rect x="172" y="12" width="42" height="32" rx="8" fill="#fff" opacity=".25"/><path d="M188 20l12 8-12 8z" fill="#fff"/></svg>';return d.firstChild};
+
+function chart(){
+ const rtl=!lg(),log=st._log||{},days=[6,5,4,3,2,1,0],v=days.map(n=>log[day(n)]||0),max=Math.max(4,...v);
+ const X=i=>{const x=34+i*58;return rtl?416-x:x},Y=n=>130-n/max*105,pts=v.map((n,i)=>X(i)+','+Y(n));
+ let s='<svg class="chart" viewBox="0 0 416 160" role="img" aria-label="'+t('weekly')+': '+v.join(', ')+'">';
+ [0,.5,1].forEach(f=>{const y=Y(max*f);s+='<line x1="24" x2="392" y1="'+y+'" y2="'+y+'" stroke="var(--line)"/><text x="'+(rtl?406:10)+'" y="'+(y+4)+'" text-anchor="middle">'+Math.round(max*f)+'</text>'});
+ s+='<polygon points="'+X(0)+',130 '+pts.join(' ')+' '+X(6)+',130" fill="var(--pri)" opacity=".16"/><polyline points="'+pts.join(' ')+'" fill="none" stroke="var(--pri)" stroke-width="3" stroke-linejoin="round"/>';
+ v.forEach((n,i)=>s+='<circle cx="'+X(i)+'" cy="'+Y(n)+'" r="4" fill="var(--pri)"><title>'+n+'</title></circle><text x="'+X(i)+'" y="150" text-anchor="middle">'+fmtDate(day(days[i]),{weekday:'short'})+'</text>');
+ const d=document.createElement('div');d.innerHTML=s+'</svg>';return d.firstChild}
+
+const badges=()=>{const a=total();return div('badges',[['📝','b7',JSON.parse(localStorage.getItem('um-done')||'[]').length>=1],['🏅','b8',JSON.parse(localStorage.getItem('um-done')||'[]').length>=5],['🚀','b1',a.q>0],['🎯','b2',a.q>=10],['⭐','b3',a.xp>=100],['🔥','b4',streak()>=7],['🏁','b5',a.d>=5],['🏆','b6',M.some(x=>x.S.length&&info(x).p===100)]].map(([i,k,y])=>div('badge'+(y?'':' locked'),txt('i',y?i:'🔒'),txt('b',t(k)),txt('small',t(k+'d')))))};
+const head=(title,sub,...k)=>div('row title',div('',txt('h1',title),sub?txt('small',sub):null),...k);
+const cardHead=(title,action)=>div('row',txt('h2',title),action);
+const origNote=()=>lg()?txt('small',t('origNote')):null;
+
+let examForm=false;
+function examCard(){
+ const list=nextExams(),c=div('card',cardHead(t('upcoming'),btn(t('addExam'),()=>{examForm=!examForm;render()},'ghost','plus')));
+ if(examForm){const n=el('input',{required:true}),d=el('input',{type:'date',min:day()}),h=el('input',{type:'time'}),er=el('p',{className:'err'});
+  c.append(el('form',{className:'form',noValidate:true,onsubmit:e=>{e.preventDefault();if(!n.value.trim()||!d.value){er.textContent=t('examErr');return}ex.exams.push({name:n.value.trim(),date:d.value,time:h.value});saveEx();examForm=false;render()}},el('label',{},t('examName'),n),el('label',{},t('date'),d),el('label',{},t('time'),h),el('button',{className:'go',textContent:t('add')}),er))}
+ if(!list.length)c.append(empty(t('noExam'),'clock'));
+ list.slice(0,3).forEach(e=>{const left=daysTo(e.date);c.append(div('item',div('thumb',txt('b',fmtDate(e.date))),div('',content('b',e.name),txt('small',(left?t('daysLeft',{n:left}):t('today'))+(e.time?' · '+e.time:''))),btn(t('review'),()=>go('quiz'),'go'),ibtn(t('del'),'minus',()=>{ex.exams.splice(ex.exams.indexOf(e),1);saveEx();render()})))});
+ return c}
+
+const statCard=(v,l,icon,c,page)=>color(el('button',{className:'card stat',onclick:()=>go(page)},el('span',{className:'bub'},ic(icon)),el('span',{},txt('b',String(v)),txt('span',l))),c);
+const subjCard=x=>{const k=M.indexOf(x),a=info(x);return color(div('card subj',div('row',txt('h3',sn(k)),txt('b',a.p+'%')),bar(a.p),txt('small',t('lessons',{a:a.d,b:a.t})),txt('small',t('qs',{a:a.q,b:a.qt})),div('row sec',txt('b','⭐ '+xpT(a.xp)),btn(t('cont'),()=>cont(x),'go')),div('acts',btn(t('subjPage'),()=>go('subject',k)),btn(t('examQ')+' ('+EXAMQ.filter(e=>e.k===k).length+')',()=>go('subject',k,'bank')))),x.c)};
+function stageRow(k,i,sub){const x=M[k],s=x.S[i],o=open(i,x),d=done(i,x);
+ return color(el('button',{className:'stage'+(d?' done':o?'':' locked'),onclick:()=>go('stage',k,i)},txt('span',d?'✓':o?String(i+1):'🔒','dot'),el('span',{className:'nm'},txt('b',tt(s[0])),txt('small',sub||(s[3].length?'\u2066'+got(i,x)+' / '+s[3].length*10+' XP\u2069':(s[1]==='PDF'?'PDF':t('vids')+tt(s[1]))))),txt('small',d?t('complete'):(i+1)%5?'':'🚩 '+t('checkpoint'))),x.c)}
+
+let bankF={k:'all',src:'all',page:0},shown=new Set();
+let QZ=null,qzSet={k:'all',n:10};
+let taskF='fOpen',taskDraft={title:'',s:0,due:''};
+let libF={s:'all',stage:null,q:''},upTo={s:0,stage:''},playing=null;
+
+const pages={
+home(v){
+ const a=total(),x=M.find(x=>x.S.length&&info(x).p<100)||M[0];
+ v.append(div('top-grid',div('hero',div('',txt('h1',t('brand')),txt('p',t('slogan')),btn(t('start'),()=>cont(x),'','arrow',true)),heroArt()),div('card center',txt('h3',t('progress')),ring(a.p),txt('small',t('done_of',{p:a.p})))));
+ v.append(div('stats',statCard(PLAYLISTS.length,t('sVideos'),'play','#7c3aed','videos'),statCard(allDocs().length,t('sPdf'),'pdf','#159a6e','library'),statCard(EXAMQ.length,t('sQ'),'q','#2f7de1','bank'),statCard(M.length,t('sSubj'),'book','#8b3fd0','subjects'),statCard((st._days||[]).length,t('sDays'),'clock','#0f9a8a','statistics')));
+ const active=div('card',cardHead(t('active'),btn(t('all'),()=>go('subjects'),'ghost','arrow',true)),div('tiles',M.map((x,k)=>{const i=info(x);return color(el('button',{className:'tile',onclick:()=>go('subject',k)},el('i',{},ic(ICONS[k])),txt('b',sn(k)),ring(i.p,'sm'),txt('small',t('lecN',{n:i.t}))),x.c)})));
+ const rec=div('card',cardHead(t('recent'),btn(t('all'),()=>go('lectures'),'ghost','arrow',true)));
+ const R0=ex.recent.filter(([k,i])=>M[k]?.S[i]).slice(0,3);
+ if(!R0.length)rec.append(empty(t('noRecent'),'play'));
+ R0.forEach(([k,i])=>rec.append(color(el('button',{className:'item',onclick:()=>go('stage',k,i)},el('span',{className:'thumb'},ic('play')),el('span',{},txt('b',tt(M[k].S[i][0])),txt('small',t('from',{s:sn(k)}))),txt('span',done(i,M[k])?'✅':'')),M[k].c)));
+ v.append(div('mid',active,rec),div('low',div('card',txt('h2',t('weekly')),chart()),examCard(),div('card',cardHead(t('achievements'),btn(t('all'),()=>go('statistics'),'ghost','arrow',true)),badges())));
+},
+subjects(v){v.append(head(t('subjects'),t('streak',{n:streak()})),div('grid',M.map(subjCard)))},
+subject(v,k,tab){
+ const x=M[k]||M[0];k=M.indexOf(x);tab=tab||'map';const a=info(x);
+ v.append(color(div('hero',div('',txt('h1',sn(k)),txt('p',t('lessons',{a:a.d,b:a.t})+' · '+t('qs',{a:a.q,b:a.qt})+' · '+xpT(a.xp)),btn(t('cont'),()=>cont(x),'','arrow',true)),ring(a.p)),x.c),
+ div('tabs',[['map','map'],['mat','mat'],['ref','refs'],['bank','examQ']].map(([id,l])=>color(btn(t(l),()=>go('subject',k,id),id===tab?'go':''),x.c))));
+ if(tab==='ref')return v.append(linkCard(k));
+ if(!x.S.length)return v.append(empty(t('noStages'),'book'));
+ if(tab==='mat')return v.append(...[origNote(),...x.S.map((s,i)=>material(k,i))].filter(Boolean));
+ x.S.forEach((s,i)=>{if(tab!=='bank'||s[4])v.append(stageRow(k,i))});
+},
+stage(v,k,i){
+ const x=M[k],s=x&&x.S[+i];i=+i;if(!s)return go('subjects');
+ v.append(btn(t('back')+': '+sn(k),()=>go('subject',k),'','left',true),head(t('stageN',{n:i+1})+': '+tt(s[0]),''));
+ if(!open(i,x))return v.append(empty(t('lockedD'),'clock',txt('h3','🔒 '+t('lockedT')),btn(t('unlock'),()=>{pref['u'+k+'-'+i]=1;savePref();render()},'go')));
+ ex.recent=[[k,i],...ex.recent.filter(r=>r[0]!==k||r[1]!==i)].slice(0,8);saveEx();
+ const note=origNote();if(note)v.append(note);
+ v.append(div('card',el('ul',{},s[2].map(z=>content('li',z))),txt('small',(s[4]||s[1]==='PDF'?t('source'):t('vids'))+tt(s[1])),x.R[0]?el('p',{},ext(x.R[0][1],tt(x.R[0][0]))):null));
+ if(done(i,x))v.append(txt('h3','✅ '+t('completed'),'sec'));
+ if(!s[3].length){const w='w'+key(i,0,x);v.append(txt('p',t('noQ')),btn(st[w]?t('unmark'):t('markDone'),()=>{if(st[w]){delete st[w];save()}else{st[w]=1;mark()}render()},'go'))}
+ else v.append(txt('h2',t('practice',{a:solved(i,x),b:s[3].length})+' ('+xpT(got(i,x))+')','sec'));
+ s[3].forEach((q,j)=>{const id=key(i,j,x),ok=st[id]?.p,why=el('small',{dir:'auto'}),box=div('card box',content('p',q.q,'q'),q.c?txt('pre',q.c):null);
+  q.o.forEach((o,n)=>box.append(el('button',{textContent:o,className:'opt'+(ok&&n===q.a?' ok':''),disabled:!!ok,onclick:e=>{const r=st[id]||(st[id]={});if(n===q.a){r.p=r.miss?5:10;mark(true);render()}else{r.miss=1;save();e.target.classList.add('no');e.target.disabled=true;why.textContent=t('retry')}}})));
+  if(ok)why.textContent=q.w;box.append(why);v.append(box)});
+ v.append(div('tabs',i<x.S.length-1?btn(t('nextStage'),()=>go('stage',k,i+1),'go','arrow',true):null,s[3].length?btn(t('replay'),()=>{s[3].forEach((_,j)=>delete st[key(i,j,x)]);save();render()},'','rotate'):null));
+},
+lectures(v){v.append(head(t('lectures'),lg()?t('origNote'):''));
+ M.forEach((x,k)=>{v.append(txt('h2',sn(k),'sec'));if(!x.S.length)v.append(empty(t('noStages'),'note'));x.S.forEach((s,i)=>{if(!s[4])v.append(material(k,i))})})},
+library(v){
+ const docs=allDocs(),match=d=>(libF.s==='all'||d.s===+libF.s)&&(libF.stage===null||d.stage===libF.stage);
+ const pick=(s,stage)=>{libF={s,stage,q:''};if(s!=='all')upTo={s:+s,stage:stage||''};render()};
+ const tree=el('nav',{className:'tree',ariaLabel:t('library')},btn(t('allDocs'),()=>pick('all',null),libF.s==='all'?'on':'','folder'));
+ M.forEach((x,k)=>{const det=el('details',{open:+libF.s===k&&libF.s!=='all'},color(el('summary',{},ic(ICONS[k]),txt('b',sn(k))),x.c));
+  const row=(label,stage)=>{const n=docs.filter(d=>d.s===k&&(stage===null||d.stage===stage)).length;const b=btn(label,()=>pick(k,stage),libF.s!=='all'&&+libF.s===k&&libF.stage===stage?'on':'');b.append(txt('span',String(n)));return b};
+  det.append(div('kids',row(t('allDocs'),null),x.S.filter(s=>!s[4]).map(s=>row(tt(s[0]),s[0])),row(noStageName(k),'')));tree.append(det)});
+ const file=el('input',{type:'file',accept:'application/pdf,.pdf',hidden:true,onchange:e=>addPdf(e.target.files[0],upTo.s,upTo.stage)});
+ const grid=div('docs'),fill=()=>{const list=docs.filter(d=>match(d)&&docTitle(d).toLowerCase().includes(libF.q.toLowerCase()));
+  grid.replaceChildren(...list.map(d=>color(el('article',{className:'doc'},el('button',{className:'sheet',ariaLabel:t('read')+': '+docTitle(d),onclick:()=>go('reader',d.id)},['','','','','',''].map(()=>el('i')),el('em',{textContent:'PDF'})),content('b',docTitle(d)),txt('small',sn(d.s)+' · '+lectureName(d)),div('acts',btn(t('read'),()=>go('reader',d.id),'go','book'),d.blob?ibtn(t('del'),'minus',async()=>{DOCS=DOCS.filter(z=>z!==d);try{await tx('readwrite',o=>o.delete(d.id))}catch(e){}render()}):null)),M[d.s].c)));
+  none.hidden=!!list.length};
+ const none=empty(t('libEmpty'),'pdf',btn(t('upload'),()=>file.click(),'go','plus'));
+ const stages=[['',t('noStage')],...M[upTo.s].S.filter(s=>!s[4]).map(s=>[s[0],tt(s[0])])];
+ const shelf=el('section',{className:'shelf'},div('crumbs',txt('span',t('library')),txt('span','/'),txt('span',libF.s==='all'?t('allDocs'):sn(+libF.s)),libF.stage!==null?[txt('span','/'),txt('span',libF.stage?tt(libF.stage):t('noStage'))]:null),
+  head(t('library'),t('libLocal')),
+  div('libtools',el('input',{type:'search',value:libF.q,placeholder:t('filterPh'),ariaLabel:t('filterPh'),oninput:e=>{libF.q=e.target.value;fill()}}),btn(t('upload'),()=>file.click(),'go','plus'),file,docMsg?el('p',{className:'err',textContent:t(docMsg),role:'alert'}):null),none,grid);
+ fill();v.append(div('lib',tree,shelf));
+},
+reader(v,id){readerPage(v,id)},
+videos(v){v.append(head(t('videos'),t('vidNote')),div('grid',PLAYLISTS.map(p=>color(div('card subj',playing===p.list?el('a',{href:'https://www.youtube.com/playlist?list='+p.list,target:'_blank',rel:'noopener',className:'btn go',textContent:'YouTube ↗'}):el('button',{className:'poster',onclick:()=>{playing=p.list;render()}},ic('play'),t('watch')),el('h3',{textContent:tt(p.name)}),txt('small',sn(p.k)),el('p',{},ext(p.url,t('openYt')))),M[p.k].c))))},
+bank(v){
+ const srcs=[...new Set(EXAMQ.filter(e=>bankF.k==='all'||e.k===+bankF.k).map(e=>M[e.k].S[e.i][0]))];
+ const list=EXAMQ.filter(e=>(bankF.k==='all'||e.k===+bankF.k)&&(bankF.src==='all'||M[e.k].S[e.i][0]===bankF.src)&&(!bankF.q||JSON.stringify(e).toLowerCase().includes(bankF.q))&&(bankF.k==='all'||!bankF.top&&bankF.top!==0||TOPICS.q[e.k+'.'+e.i+'.'+e.j]===+bankF.top)),n=Math.max(1,Math.ceil(list.length/15));
+ bankF.page=Math.min(bankF.page,n-1);
+ const turn=d=>{bankF.page+=d;render();scrollTo(0,0)};
+ const pager=()=>div('row sec',el('button',{disabled:!bankF.page,onclick:()=>turn(-1)},ic('left','flip'),t('prev')),txt('span',t('pageOf',{a:bankF.page+1,b:n})),el('button',{disabled:bankF.page>=n-1,onclick:()=>turn(1)},t('next'),ic('right','flip')));
+ v.append(head(t('bank'),t('count',{n:list.length})+(lg()?' · '+t('origNote'):'')),el('div',{className:'um-row'},el('input',{type:'search',value:bankF.q||'',placeholder:lg()?'Search, then press Enter':'ابحث في أسئلة المنصة ودوس Enter',onchange:ev=>{bankF.q=ev.target.value.trim().toLowerCase();bankF.page=0;render()}})),div('form',sel(t('subject'),[['all',t('allSubj')],...M.map((x,k)=>[k,sn(k)])],bankF.k,z=>{bankF={k:z,src:'all',page:0,q:bankF.q};render()}),sel(t('exam'),[['all',t('allExams')],...srcs.map(s=>[s,tt(s)])],bankF.src,z=>{bankF.src=z;bankF.page=0;render()}),bankF.k==='all'?el('small',{textContent:lg()?'Pick a subject to filter by topic':'اختار مادة عشان تفلتر بالموضوع'}):sel(lg()?'Topic (approximate)':'الموضوع (تصنيف تقريبي)',[['',lg()?'All topics':'كل المواضيع'],...TOPICS.names[+bankF.k].map((n,i)=>[i,n])],bankF.top??'',z=>{bankF.top=z===''?undefined:z;bankF.page=0;render()})));
+ list.slice(bankF.page*15,bankF.page*15+15).forEach(e=>{const id=e.k+'.'+e.i+'.'+e.j,s=shown.has(id);v.append(div('card box',txt('small',sn(e.k)+' · '+tt(M[e.k].S[e.i][0])+' · '+TOPICS.names[e.k][TOPICS.q[id]]),content('p',e.q.q,'q'),e.q.c?txt('pre',e.q.c):null,e.q.o.map((o,m)=>div('card opt'+(s&&m===e.q.a?' ok':''),o)),s?content('small',e.q.w):null,btn(s?t('hideAns'):t('showAns'),()=>{s?shown.delete(id):shown.add(id);render()},'ghost')))});
+ v.append(pager());
+},
+sheets(v){
+ v.append(head(t('sheets'),''));
+ const er=el('p',{className:'err',role:'alert'}),f=taskDraft;
+ v.append(el('form',{className:'card form',noValidate:true,onsubmit:e=>{e.preventDefault();if(!f.title.trim()){er.textContent=t('tErr');return}ex.tasks.push({title:f.title.trim(),s:+f.s,due:f.due,done:false});saveEx();taskDraft={title:'',s:f.s,due:''};render()}},el('label',{},t('tTitle'),el('input',{value:f.title,oninput:e=>f.title=e.target.value})),sel(t('subject'),M.map((x,k)=>[k,sn(k)]),f.s,z=>f.s=z),el('label',{},t('due'),el('input',{type:'date',value:f.due,oninput:e=>f.due=e.target.value})),el('button',{className:'go',textContent:t('add')}),er));
+ v.append(div('tabs',['fOpen','fDone','fAll'].map(k=>btn(t(k),()=>{taskF=k;render()},taskF===k?'go':''))));
+ const list=ex.tasks.filter(x=>taskF==='fAll'||x.done===(taskF==='fDone'));
+ if(!list.length)v.append(empty(t('noTask'),'task'));
+ list.forEach(x=>v.append(div('card box row',el('label',{className:'acts'},el('input',{type:'checkbox',checked:x.done,onchange:e=>{x.done=e.target.checked;saveEx();render()}}),div('',content('b',x.title),txt('small',sn(x.s)+(x.due?' · '+fmtDate(x.due):'')+(!x.done&&x.due&&x.due<day()?' · '+t('late'):'')))),ibtn(t('del'),'minus',()=>{ex.tasks.splice(ex.tasks.indexOf(x),1);saveEx();render()}))));
+},
+quiz(v){
+ v.append(head(t('quiz'),t('qSetup')));
+ const begin=list=>{QZ={list:[...list],pos:0,ans:[],end:false};for(let i=QZ.list.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[QZ.list[i],QZ.list[j]]=[QZ.list[j],QZ.list[i]]}render()};
+ if(!QZ){
+  v.append(div('card form',sel(t('subject'),[['all',t('allSubj')],...M.map((x,k)=>[k,sn(k)])],qzSet.k,z=>qzSet.k=z),sel(t('qNum'),[5,10,20,40].map(n=>[n,n]),qzSet.n,z=>qzSet.n=+z),btn(t('qStart'),()=>{begin(EXAMQ.filter(e=>qzSet.k==='all'||e.k===+qzSet.k));QZ.list.length=Math.min(QZ.list.length,qzSet.n);render()},'go')));
+  const h=div('card',txt('h2',t('history')));if(!ex.quiz.length)h.append(empty(t('noHist'),'check'));
+  ex.quiz.slice(0,6).forEach(r=>h.append(div('item row',txt('span',(r.k==='all'?t('allSubj'):sn(+r.k))+' · '+fmtDate(r.d)),txt('b',r.score+' / '+r.n))));return v.append(h)}
+ const score=()=>QZ.list.filter((e,i)=>QZ.ans[i]===e.q.a).length;
+ if(QZ.end){const s=score(),miss=QZ.list.filter((e,i)=>QZ.ans[i]!==e.q.a);
+  v.append(div('card center',ring(pct(s,QZ.list.length)),txt('h2',t('score',{a:s,b:QZ.list.length})),div('acts',btn(t('again'),()=>{QZ=null;render()},'go'),miss.length?btn(t('redo'),()=>begin(miss)):null)));
+  miss.forEach(e=>v.append(div('card box',content('p',e.q.q,'q'),e.q.c?txt('pre',e.q.c):null,div('card opt ok',e.q.o[e.q.a]),content('small',e.q.w))));return}
+ const e=QZ.list[QZ.pos],a=QZ.ans[QZ.pos],ans=a!==undefined,last=QZ.pos===QZ.list.length-1;
+ v.append(div('card box',div('row',txt('small',t('qAt',{a:QZ.pos+1,b:QZ.list.length})+' · '+sn(e.k)),btn(t('quit'),()=>{QZ=null;render()},'ghost')),bar(pct(QZ.pos+(ans?1:0),QZ.list.length)),content('p',e.q.q,'q'),e.q.c?txt('pre',e.q.c):null,
+  e.q.o.map((o,n)=>el('button',{className:'opt'+(ans&&n===e.q.a?' ok':ans&&n===a?' no':''),textContent:o,disabled:ans,onclick:()=>{QZ.ans[QZ.pos]=n;if(n===e.q.a)mark(true);else mark();render()}})),
+  ans?div('',txt('b',t(a===e.q.a?'correct':'wrong')),content('small',e.q.w),btn(last?t('finish'):t('next'),()=>{if(last){QZ.end=true;ex.quiz.unshift({d:day(),k:qzSet.k,score:score(),n:QZ.list.length});ex.quiz.length=Math.min(ex.quiz.length,20);saveEx()}else QZ.pos++;render()},'go','arrow',true)):null));
+},
+resources(v){v.append(head(t('resources'),''),div('grid',M.map((x,k)=>linkCard(k))))},
+statistics(v){const a=total();v.append(head(t('statistics'),t('streak',{n:streak()})),div('stats',statCard(a.xp,'XP','chart','#7c3aed','statistics'),statCard(Math.floor(a.xp/100)+1,t('yourLevel'),'check','#159a6e','statistics'),statCard(a.q+' / '+a.qt,t('solved'),'q','#2f7de1','quiz'),statCard(a.d+' / '+a.t,t('stagesDone'),'book','#e0731f','subjects')),
+ div('grid',div('card',txt('h2',t('subjProg')),M.map((x,k)=>color(div('sec',div('row',txt('b',sn(k)),txt('span',info(x).p+'%')),bar(info(x).p)),x.c))),div('card',txt('h2',t('weekly')),chart())),div('card sec',txt('h2',t('achievements')),badges()))},
+settings(v){
+ const n=el('input',{value:pref.name,placeholder:t('student')}),msg=el('small',{role:'status'});let sure=false;
+ const rs=btn(t('reset'),()=>{if(!sure){sure=true;rs.textContent=t('sure');return}st={};ex.quiz=[];ex.recent=[];save();saveEx();render()},'danger');
+ v.append(head(t('settings'),''),div('grid',
+  div('card',txt('h3',t('name')),el('form',{className:'form sec',onsubmit:e=>{e.preventDefault();pref.name=n.value.trim();savePref();render()}},el('label',{},t('name'),n),el('button',{className:'go',textContent:t('save')}),msg)),
+  div('card',txt('h3',t('language')),div('tabs',btn('العربية',()=>setLang('ar'),lg()?'':'go'),btn('English',()=>setLang('en'),lg()?'go':''))),
+  div('card',txt('h3',t('appearance')),div('tabs',btn(pref.theme==='dark'?t('light'):t('dark'),()=>{pref.theme=pref.theme==='dark'?'light':'dark';savePref();render()}),rs))));
+}};
+
+function material(k,i){const s=M[k].S[i];return el('details',{className:'card box'},el('summary',{textContent:(i+1)+'. '+tt(s[0])}),el('ul',{},s[2].map(z=>content('li',z))),txt('small',(s[4]||s[1]==='PDF'?t('source'):t('vids'))+tt(s[1])),btn(t('stageN',{n:i+1}),()=>go('stage',k,i),'ghost','arrow',true))}
+function linkCard(k){const x=M[k];return color(div('card subj',txt('h3',sn(k)),x.R.map(r=>el('p',{},ext(r[1],tt(r[0]),'')))),x.c)}
+
+/* ===== PDF reader ===== */
+const PDFJS='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';
+let libP,RD={id:null},paintNo=0,task=null,io=null;
+const loadLib=()=>libP||(libP=new Promise((ok,no)=>{if(window.pdfjsLib)return ok(window.pdfjsLib);const s=el('script',{src:PDFJS+'pdf.min.js',onload:()=>{window.pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS+'pdf.worker.min.js';ok(window.pdfjsLib)},onerror:()=>{libP=null;s.remove();no(new Error('cdn'))}});document.head.append(s)}));
+function readerPage(v,id){
+ const d=allDocs().find(x=>x.id===id),backBtn=btn(t('toLib'),()=>go('library'),'','left',true);
+ if(!d)return v.append(backBtn,empty(t('missing'),'pdf'));
+ if(RD.id!==id){if(RD.url&&d)URL.revokeObjectURL(RD.url);RD={id,page:ex.pages[id]||1,zoom:1,rot:0,side:true,doc:null,url:d.blob?URL.createObjectURL(d.blob):d.url}}
+ const stage=div('stagebox'),root=div('reader');
+ const bar_=div('rbar',ibtn(t('toLib'),'left',()=>go('library'),true),el('span',{className:'name',dir:'auto',textContent:docTitle(d),title:sn(d.s)+' · '+lectureName(d)}));
+ const fullB=ibtn(t('full'),'full',()=>{if(document.fullscreenElement)document.exitFullscreen();else if(root.requestFullscreen)root.requestFullscreen();else root.classList.toggle('max')});
+ root.append(bar_,div('rbody',stage));v.append(root);
+ const fit=()=>{if(root.isConnected)root.style.height=Math.max(420,innerHeight-root.getBoundingClientRect().top-scrollY-10)+'px';else removeEventListener('resize',fit)};fit();addEventListener('resize',fit);
+ if(d.drive){bar_.append(el('a',{className:'btn',href:'https://drive.google.com/uc?export=download&id='+d.drive,target:'_blank',rel:'noopener',title:t('download'),ariaLabel:t('download')},ic('down')),fullB);stage.append(el('iframe',{src:'https://drive.google.com/file/d/'+d.drive+'/preview',title:docTitle(d),allow:'fullscreen'}));return}
+ stage.append(el('p',{textContent:t('loading')}));
+ const native=()=>{if(!stage.isConnected)return;if(navigator.pdfViewerEnabled===false)bar_.append(ext(RD.url,t('download')));bar_.append(fullB);root.classList.add('native');stage.replaceChildren(el('iframe',{src:RD.url,title:docTitle(d),allow:'fullscreen'}))};
+ if(location.protocol==='file:'&&!d.blob)return native();
+ loadLib().then(async lib=>{
+  if(!RD.doc){const src=d.blob?{data:await d.blob.arrayBuffer()}:{url:d.url};RD.doc=await lib.getDocument(Object.assign(src,{cMapUrl:'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/cmaps/',cMapPacked:true})).promise}
+  if(!stage.isConnected||RD.id!==id)return;controls(d,root,bar_,stage,fullB)
+ }).catch(e=>{if(e.message==='cdn'||location.protocol==='file:')native();else if(stage.isConnected)stage.replaceChildren(el('p',{textContent:t('openFail')}))});
+}
+function controls(d,root,bar_,stage,fullB){
+ const doc=RD.doc,n=doc.numPages,num=el('input',{type:'number',min:1,max:n,ariaLabel:t('page'),onchange:e=>goto(+e.target.value)});
+ const zoomL=txt('small',''),thumbs=div('thumbs');thumbs.hidden=!RD.side;
+ const paint=async()=>{const my=++paintNo;task?.cancel();const pg=await doc.getPage(RD.page);if(my!==paintNo||!stage.isConnected)return;
+  const rot=(pg.rotate+RD.rot)%360,base=pg.getViewport({scale:1,rotation:rot}),scale=Math.max(.2,(stage.clientWidth-36)/base.width)*RD.zoom,vp=pg.getViewport({scale,rotation:rot}),r=window.devicePixelRatio||1;
+  const c=el('canvas',{width:Math.floor(vp.width*r),height:Math.floor(vp.height*r)});c.style.width=vp.width+'px';c.style.height=vp.height+'px';
+  task=pg.render({canvasContext:c.getContext('2d'),viewport:vp,transform:r!==1?[r,0,0,r,0,0]:null});
+  try{await task.promise}catch(e){return}if(my!==paintNo)return;stage.replaceChildren(c);zoomL.textContent=Math.round(RD.zoom*100)+'%'};
+ const sync=()=>{num.value=RD.page;prevB.disabled=RD.page<=1;nextB.disabled=RD.page>=n;[...thumbs.children].forEach((b,i)=>b.classList.toggle('on',i+1===RD.page))};
+ const goto=p=>{RD.page=Math.min(n,Math.max(1,Math.round(p)||1));ex.pages[d.id]=RD.page;saveEx();sync();stage.scrollTo(0,0);paint()};
+ const zoom=z=>{RD.zoom=Math.min(3,Math.max(.4,z));paint()};
+ const prevB=ibtn(t('prev'),'left',()=>goto(RD.page-1),true),nextB=ibtn(t('next'),'right',()=>goto(RD.page+1),true);
+ bar_.append(ibtn(t('thumbs'),'side',()=>{RD.side=!RD.side;thumbs.hidden=!RD.side;paint()}),prevB,num,txt('span','/ '+n),nextB,ibtn(t('zoomOut'),'minus',()=>zoom(RD.zoom-.2)),zoomL,ibtn(t('zoomIn'),'plus',()=>zoom(RD.zoom+.2)),ibtn(t('fit'),'fit',()=>zoom(1)),ibtn(t('rotate'),'rotate',()=>{RD.rot=(RD.rot+90)%360;paint()}),el('a',{className:'btn',href:RD.url,download:docTitle(d)+'.pdf',target:'_blank',rel:'noopener',title:t('download'),ariaLabel:t('download')},ic('down')),fullB);
+ stage.parentNode.prepend(thumbs);
+ io?.disconnect();
+ io=new IntersectionObserver(es=>es.forEach(async e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const pg=await doc.getPage(+e.target.dataset.n),vp=pg.getViewport({scale:100/pg.getViewport({scale:1}).width}),c=el('canvas',{width:vp.width,height:vp.height});e.target.prepend(c);pg.render({canvasContext:c.getContext('2d'),viewport:vp})}),{root:thumbs,rootMargin:'200px'});
+ for(let i=1;i<=n;i++){const b=el('button',{onclick:()=>goto(i),ariaLabel:t('page')+' '+i},txt('span',String(i)));b.dataset.n=i;thumbs.append(b);io.observe(b)}
+ RD.goto=goto;root.onfullscreenchange=()=>setTimeout(paint,80);
+ RD.page=Math.min(RD.page,n);sync();paint();
+}
+addEventListener('keydown',e=>{if((location.hash.startsWith('#reader'))&&RD.goto&&RD.doc&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)){const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d)RD.goto(RD.page+(lg()?d:-d))}});
+
+/* ===== shell, router, search ===== */
+const NAV=[['home','home'],['subjects','book'],['lectures','note'],['library','pdf'],['videos','play'],['bank','q'],['quiz','check'],['resources','folder'],['statistics','chart'],['settings','gear']];
+function notices(){const list=[];
+ if(!(st._days||[]).includes(day()))list.push([t('notYet'),()=>go('quiz')]);
+ nextExams().filter(e=>daysTo(e.date)<=7).forEach(e=>list.push([t('examSoon',{s:e.name})+' · '+fmtDate(e.date),()=>go('home')]));
+ 
+ return list}
+function shell(p){
+ const h=document.documentElement;h.lang=pref.lang;h.dir=lg()?'ltr':'rtl';h.dataset.theme=pref.theme;document.title=t('brand');
+ $('#bname').textContent=t('brand');$('#btag').textContent=t('tag');
+ const cur={subject:'subjects',stage:'subjects',reader:'library'}[p]||p;
+ $('#nav').replaceChildren(...NAV.map(([id,i])=>btn(t(id),()=>{document.body.classList.remove('nav');$('#scrim').hidden=true;$('#q').value='';go(id)},id===cur?'on':'',i)));
+ const a=total();$('#level').replaceChildren(txt('small',t('yourLevel')),txt('b',t('level',{n:Math.floor(a.xp/100)+1})+' · '+rank(a.p)),bar(a.xp%100),txt('small',xpT(a.xp)));
+ $('#avatar').textContent=userName().trim()[0];$('#hello').textContent=t('welcome');$('#uname').textContent=userName();
+ $('#q').placeholder=t('searchPh');$('#q').ariaLabel=t('search');$('#menu').ariaLabel=t('menu');$('#me').ariaLabel=t('settings');$('#nav').ariaLabel=t('menu');
+ const k=notices().length;$('#bell').ariaLabel=t('notifications')+' ('+k+')';$('#bell').replaceChildren(ic('bell'),k?txt('em',String(k)):'');
+ $('#ar').setAttribute('aria-pressed',!lg());$('#en').setAttribute('aria-pressed',!!lg());
+}
+let lastHash=null;
+function render(){
+ const raw=location.hash.slice(1)||'home',parts=raw.split('-'),p=pages[parts[0]]?parts[0]:'home',v=$('#v'),y=raw===lastHash?scrollY:0;
+ lastHash=raw;shell(p);$('#pop').hidden=true;
+ if(p!=='reader'){task?.cancel();paintNo++;io?.disconnect()}
+ if($('#q').value.trim())return search($('#q').value);
+ v.replaceChildren();
+ pages[p](v,p==='reader'?parts[1]:parts[1]===undefined?undefined:+parts[1],parts[2]);
+ scrollTo(0,y);
+}
+function setLang(l){pref.lang=l;savePref();docMsg='';render()}
+function search(q){
+ q=q.trim().toLowerCase();if(!q)return render();
+ const v=$('#v'),out=[],has=(...a)=>a.join(' ').toLowerCase().includes(q),leave=f=>()=>{$('#q').value='';f()};
+ M.forEach((x,k)=>{x.S.forEach((s,i)=>{if(has(...SUBJ[k],s[0],tt(s[0]),...s[2],...s[3].map(y=>y.q)))out.push(btn(sn(k)+': '+tt(s[0]),leave(()=>go('stage',k,i)),'stage'))});x.R.forEach(r=>{if(has(r[0],tt(r[0])))out.push(el('p',{},ext(r[1],tt(r[0]),'')))})});
+ allDocs().forEach(d=>{if(has(docTitle(d),...SUBJ[d.s]))out.push(btn('PDF: '+docTitle(d),leave(()=>go('reader',d.id)),'stage'))});
+ v.replaceChildren(head(t('results'),''),...(out.length?out:[empty(t('noResults'),'search')]));
+}
+$('#si').append(ic('search'));$('#menu').append(ic('menu'));
+$('#q').oninput=e=>search(e.target.value);
+const drawer=o=>{document.body.classList.toggle('nav',o);$('#scrim').hidden=!o};
+$('#menu').onclick=()=>drawer(true);$('#scrim').onclick=()=>drawer(false);
+$('#mode').onclick=()=>{pref.theme=pref.theme==='dark'?'light':'dark';savePref();render()};$('#ar').onclick=()=>setLang('ar');$('#en').onclick=()=>setLang('en');
+$('#me').onclick=()=>go('settings');
+$('#bell').onclick=e=>{e.stopPropagation();const n=$('#pop');n.hidden=!n.hidden;const list=notices();n.replaceChildren(txt('h3',t('notifications')),...(list.length?list.map(([m,f])=>btn(m,()=>{n.hidden=true;f()})):[txt('p',t('safe'))]))};
+addEventListener('click',e=>{if(!$('#pop').contains(e.target))$('#pop').hidden=true});
+addEventListener('keydown',e=>{if(e.key==='Escape'){drawer(false);$('#pop').hidden=true}});
+onhashchange=()=>{$('#q').value='';render()};
+render();
+docsReady.then(()=>{if(/^#(library|reader|home)?($|-)/.test(location.hash||'#'))render()});
+
+/* ===== private per-person cloud save ===== */
+(async()=>{try{
+ if(!window.claude)return;
+ const db=await claude.use('db'),user=await claude.use('user');if(!db||!user)return;
+ const ref=db.collection('data/users/'+await user.id()).doc('state');
+ const snap=await ref.get(),d=snap.exists?snap.data():null;
+ if(!d&&snap.metadata&&snap.metadata.fromCache)return;
+ let timer,chain=Promise.resolve();
+ const push=()=>{clearTimeout(timer);timer=setTimeout(()=>{chain=chain.then(async()=>{const t=Date.now();await ref.set({t,s:JSON.stringify({st,pref,ex})});localStorage.setItem('rt-synced',t)}).catch(e=>console.warn(e))},800)};
+ if(d&&d.t>+(localStorage.getItem('rt-synced')||0)){
+  const c=JSON.parse(d.s);st=Object.assign({},st,c.st);pref=Object.assign(pref,c.pref);ex=Object.assign(ex,c.ex);
+  localStorage.setItem('rt-synced',d.t);window.cloudSave=push;save();savePref();saveEx();render();
+ }else{window.cloudSave=push;push()}
+}catch(e){console.warn(e)}})();
+</script><link rel="stylesheet" href="upg.css"><script src="topics.js"></script>
+<script src="web_questions.js"></script><script src="web_mid.js"></script><script src="upg.js"></script><script src="cs213.js"></script><script src="logic.js"></script><script src="stat.js"></script><script src="cs.js"></script><script src="en.js"></script>
+<script>
+(()=>{const S=M[1].S,old=S.map((y,i)=>Object.assign(y,{id:i}));
+const secs=[['1'],['2',' - سلايدز',' - Slides',''],['2',' - شيت',' - Sheet','sheet'],['3'],['4'],['5'],['6'],['7'],['8'],['9']];
+const next=[...secs.map(([n,ar='',en='',id=''])=>{const y=['سكشن '+n+ar,'PDF',[],[]];y.id='sec'+n+id;AR_EN[y[0]]='Section '+n+en;return y}),...old.filter(y=>y[4])],tp={};
+const TQ=typeof TOPICS==='undefined'?{}:TOPICS.q;
+next.forEach((y,i)=>y[3].forEach((_,j)=>{const a='1.'+y.id+'.'+j;if(a in TQ)tp['1.'+i+'.'+j]=TQ[a]}));
+for(const a in TQ)if(a.startsWith('1.'))delete TQ[a];Object.assign(TQ,tp);
+EXAMQ.forEach(e=>{if(e.k===1){const i=next.findIndex(y=>y[3]===S[e.i][3]);if(i>-1)e.i=i}});
+S.splice(0,S.length,...next);
+// OOP: one stage per lecture PDF; existing summaries and questions move into the matching lecture
+{const O=M[0].S,had=O.map((y,i)=>Object.assign(y,{id:y.id??i}));
+const names=["Introduction", "C++ Structures", "C++ Pointers", "OOP I", "OOP II", "OOP III - Inheritance", "OOP IV - Virtual & Friend", "OOP V - Slicing & UML", "OOP VI - static & Copy", "Templates", "Recursion", "Backtracking", "STL I", "STL II", "STL III", "const Correctness", "Modern C++", "Exceptions", "OOP Models"];
+const src=['Introduction','Structures','Pointers','OOP I','OOP II','OOP III','Virtual & Friend','Slicing & UML','static, Copy, Destructors','Templates','Recursion','Backtracking + STL'];
+const lecs=names.map((n,i)=>{const o=had.find(y=>!y[4]&&y[0]===src[i]),y=['المحاضرة '+(i+1)+' - '+n,'PDF',o?o[2]:[],o?[...o[3]]:[]];y.id=o?o.id:'lec'+(i+1);AR_EN[y[0]]='Lecture '+(i+1)+' - '+n;return y});
+const next=[...lecs,...had.filter(y=>y[4]||!src.includes(y[0]))],TQ=typeof TOPICS==='undefined'?{}:TOPICS.q,tp={},moved=new Map();
+const to=(q,i,j)=>moved.set(q,[i,j]);
+next.forEach((y,i)=>y[3].forEach((q,j)=>to(q,i,j)));
+// STL and lambda questions go to the STL lectures, keeping saved answers
+const bt=lecs[11],all=bt[3].splice(3);
+all.forEach((q,n)=>{const t=[12,12,13,14][n]??11,y=lecs[t];y[3].push(q);const a=bt.id+'-'+(n+3),b=y.id+'-'+(y[3].length-1);if(st[a]&&!st[b])st[b]=st[a];to(q,t,y[3].length-1)});
+had.forEach((y,i)=>y[3].forEach((q,j)=>{const a='0.'+i+'.'+j,m=moved.get(q);if(m&&a in TQ)tp['0.'+m[0]+'.'+m[1]]=TQ[a]}));
+for(const a in TQ)if(a.startsWith('0.'))delete TQ[a];Object.assign(TQ,tp);
+EXAMQ.forEach(e=>{if(e.k===0){const m=moved.get(e.q);if(m){e.i=m[0];e.j=m[1]}}});
+O.splice(0,O.length,...next);save()}
+// Logic: one stage per lecture PDF; intro and midterm-review content join lectures 1 and 8
+{const O=M[2].S,had=O.map((y,i)=>Object.assign(y,{id:y.id??i}));
+const names=["Codes", "Logic Gates", "Boolean Functions", "Karnaugh Map", "Tabular Method", "NANDs & NORs", "Combinational Circuits", "Arithmetic Circuits", "Decoders & Encoders", "Multiplexers & Demultiplexers", "Latches & Flip Flops", "Sequential Analysis", "Sequential Design", "State Reduction", "Sequential Examples", "Registers", "Counters", "Ripple Counters"],src=["Codes", "Logic Gates", "Boolean Functions", "Karnaugh Map", "Tabular Method", "NANDs & NORs", "Combinational Circuits", "Arithmetic Circuits", "Decoders & Encoders", "Multiplexers", "Latches & Flip Flops", "Sequential Analysis", "Sequential Design", "State Reduction", "Sequential Examples", "Registers", "Counters", "Ripple Counters"],extra={'مقدمة':0,'مراجعة الميد':7},TQ=typeof TOPICS==='undefined'?{}:TOPICS.q,tp={},moved=new Map();
+const lecs=names.map((n,i)=>{const o=had.find(y=>!y[4]&&y[0]===src[i]),y=['المحاضرة '+(i+1)+' - '+n,'PDF',o?[...o[2]]:[],o?[...o[3]]:[]];y.id=o?o.id:'lec'+(i+1);AR_EN[y[0]]='Lecture '+(i+1)+' - '+n;return y});
+had.forEach(o=>{const i=o[4]?undefined:extra[o[0]];if(i===undefined)return;const y=lecs[i];y[2].push(...o[2]);o[3].forEach((q,j)=>{y[3].push(q);const a='2:'+o.id+'-'+j,b='2:'+y.id+'-'+(y[3].length-1);if(st[a]&&!st[b])st[b]=st[a]})});
+const next=[...lecs,...had.filter(y=>y[4]||!(src.includes(y[0])||y[0] in extra))];
+next.forEach((y,i)=>y[3].forEach((q,j)=>moved.set(q,[i,j])));
+had.forEach((y,i)=>y[3].forEach((q,j)=>{const a='2.'+i+'.'+j,m=moved.get(q);if(m&&a in TQ)tp['2.'+m[0]+'.'+m[1]]=TQ[a]}));
+for(const a in TQ)if(a.startsWith('2.'))delete TQ[a];Object.assign(TQ,tp);
+EXAMQ.forEach(e=>{if(e.k===2){const m=moved.get(e.q);if(m){e.i=m[0];e.j=m[1]}}});
+O.splice(0,O.length,...next);save()}
+// Web: one stage per lecture PDF (two courses); older stages stay as question sets
+{const O=M[3].S,had=O.map((y,i)=>Object.assign(y,{id:y.id??i})),TQ=typeof TOPICS==='undefined'?{}:TOPICS.q,tp={},moved=new Map();
+const lecs=[["Front End - المحاضرة 0: Course Overview", "Front End - Lecture 0: Course Overview"], ["Front End - المحاضرة 1: Internet Protocols", "Front End - Lecture 1: Internet Protocols"], ["Front End - المحاضرة 2: Architecture & HTML", "Front End - Lecture 2: Architecture & HTML"], ["Front End - المحاضرة 3: HTML DOM", "Front End - Lecture 3: HTML DOM"], ["Front End - المحاضرة 4: CSS", "Front End - Lecture 4: CSS"], ["Front End - المحاضرة 5: JavaScript 1", "Front End - Lecture 5: JavaScript 1"], ["Front End - المحاضرة 6: JavaScript 2 & AJAX", "Front End - Lecture 6: JavaScript 2 & AJAX"], ["Back End - المحاضرة 1: Intro to Backend", "Back End - Lecture 1: Intro to Backend"], ["Back End - المحاضرة 2: Python Essentials", "Back End - Lecture 2: Python Essentials"], ["Back End - المحاضرة 3: OOP & File Handling", "Back End - Lecture 3: OOP & File Handling"], ["Back End - المحاضرة 4: HTTP, URLs & Status Codes", "Back End - Lecture 4: HTTP, URLs & Status Codes"], ["Back End - المحاضرة 5: Getting Started with Django", "Back End - Lecture 5: Getting Started with Django"], ["Back End - المحاضرة 6: Apps, URLs & Views", "Back End - Lecture 6: Apps, URLs & Views"], ["Back End - المحاضرة 7: Templates & Dynamic Pages", "Back End - Lecture 7: Templates & Dynamic Pages"], ["Back End - المحاضرة 8: Models, Database & Admin", "Back End - Lecture 8: Models, Database & Admin"]].map(([ar,en],i)=>{const y=[ar,'PDF',[],[]];y.id='lec'+(i+1);AR_EN[ar]=en;return y});
+had.forEach(y=>{y[4]=1});
+const next=[...lecs,...had];
+next.forEach((y,i)=>y[3].forEach((q,j)=>moved.set(q,[i,j])));
+had.forEach((y,i)=>y[3].forEach((q,j)=>{const a='3.'+i+'.'+j,m=moved.get(q);if(a in TQ)tp['3.'+m[0]+'.'+m[1]]=TQ[a]}));
+for(const a in TQ)if(a.startsWith('3.'))delete TQ[a];Object.assign(TQ,tp);
+EXAMQ.forEach(e=>{if(e.k===3){const m=moved.get(e.q);if(m){e.i=m[0];e.j=m[1]}}});
+O.splice(0,O.length,...next)}
+const lib=pages.library;pages.library=(v,...r)=>{lib(v,...r);const shelf=v.querySelector('.shelf');if(libF.s!=='all'&&+libF.s===3&&shelf)shelf.append(txt('h2','External Study References'),div('card box',txt('h3','FCAI Summaries'),txt('small','External Resource (not a local PDF)'),txt('p','An additional external resource for studying and reviewing Web Technology.'),el('a',{href:'https://fcaisummaries.vercel.app/2nd-year/web?utm_source=chatgpt.com',target:'_blank',rel:'noopener noreferrer',className:'btn go',textContent:'Open External Reference'})))};
+// Web library: Front End / Back End headings
+{const prev=pages.library;pages.library=(v,...r)=>{prev(v,...r);const bs=[...(v.querySelectorAll('.tree details')[3]?.querySelectorAll('.kids button')||[])];
+for(const g of ['Front End','Back End']){const list=bs.filter(b=>b.firstChild.textContent.startsWith(g+' - '));if(!list.length)continue;
+list[0].before(el('h4',{textContent:g,dir:'ltr',style:'margin:10px 8px 4px;color:var(--mute)'}));
+list.forEach(b=>b.firstChild.textContent=b.firstChild.textContent.slice(g.length+3))}}}
+// Web references: rename the class summaries link (Web only)
+AR_EN['الويب سايت']='Website';M[3].R=M[3].R.map(r=>r[1].includes('fcaisummaries')?['الويب سايت',r[1]]:r);
+const secBtns=(k,i)=>{const n=M[k]?.S[i]?.[0],l=CATALOG.filter(d=>d.s===k&&d.stage===n);return l.length?div('acts',l.map(d=>btn(docTitle(d),()=>go('reader',d.id),'go','pdf'))):null};
+const stg=pages.stage;pages.stage=(v,k,i)=>{stg(v,k,i);const b=secBtns(+k,+i);if(b&&v.children[1])v.children[1].after(div('card box',b))};
+const mat=material;material=(k,i)=>{const e=mat(k,i),b=secBtns(k,i);if(b)e.append(b);return e};
+pages.sheets=pages.home;render()})();
+</script>
+</body></html>
